@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Kiosk">
+<meta name="theme-color" content="#b9bdc3">
+<title>Kiosk</title>
+<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows Ventura weather with a five-day forecast and two 24-hour world clocks, Ventura and Tel Aviv, on a plain gray background with black text. Built to stay on screen all day, like a wall clock or status display.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#b9bdc3;--ink:#000;--dim:#1f2328;--line:#7d838b;--accent:#000}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:var(--bg);color:var(--ink);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+body{font-family:"Red Hat Display",-apple-system,"Helvetica Neue",sans-serif;padding:max(24px,env(safe-area-inset-top)) max(32px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(32px,env(safe-area-inset-left))}
+#stage{position:relative;height:100%;transition:transform 2s ease,opacity 3s ease}
+body.night #stage{opacity:.45}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#clocks{position:absolute;top:0;right:0;display:flex;gap:40px;text-align:right}
+.clock .city{font-size:15px;font-weight:500;color:var(--dim);letter-spacing:.02em}
+.clock .time{font-size:56px;font-weight:700;line-height:1.05;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.clock .ampm{font-size:20px;font-weight:500;color:var(--dim);margin-left:4px}
+.clock .day{font-size:15px;color:var(--dim);margin-top:2px}
+.clock .day b{color:var(--accent);font-weight:700}
+.clock + .clock{padding-left:40px;border-left:1px solid var(--line)}
+#weather{position:absolute;top:0;left:0;max-width:52%}
+#weather .city{font-size:15px;font-weight:500;color:var(--dim);letter-spacing:.02em}
+#weather .now{display:flex;align-items:flex-start;gap:18px;margin-top:2px}
+#weather .temp{font-size:96px;font-weight:700;line-height:.95;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#weather .temp sup{font-size:40px;font-weight:500;vertical-align:top;position:relative;top:8px}
+#weather .cond{font-size:22px;font-weight:700;margin-top:10px}
+#weather .meta{font-size:15px;color:var(--dim);margin-top:4px;line-height:1.5}
+#weather .days{display:flex;gap:0;margin-top:22px}
+#weather .d{padding:0 20px;border-left:1px solid var(--line);text-align:center;min-width:92px}
+#weather .d:first-child{padding-left:0;border-left:0;text-align:left}
+#weather .d .n{font-size:15px;font-weight:500;color:var(--dim)}
+#weather .d .hl{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+#weather .d .hl span{font-weight:400;color:var(--dim);display:block}
+#weather .d .c{font-size:13px;color:var(--dim)}
+#weather .stamp{font-size:13px;color:var(--dim);margin-top:14px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="weather">
+    <div class="city">Ventura weather</div>
+    <div class="now"><div class="temp" id="w-temp">--</div><div><div class="cond" id="w-cond">Loading…</div><div class="meta" id="w-meta"></div></div></div>
+    <div class="days" id="w-days"></div>
+    <div class="stamp" id="w-stamp"></div>
+  </div>
+  <div id="clocks">
+    <div class="clock" id="c-ventura"><div class="city">Ventura</div><div class="time"></div><div class="day"></div></div>
+    <div class="clock" id="c-telaviv"><div class="city">Tel Aviv</div><div class="time"></div><div class="day"></div></div>
+  </div>
+</div>
+<script>
+(function(){
+  var zones=[
+    {id:'c-ventura',tz:'America/Los_Angeles',h12:false},
+    {id:'c-telaviv',tz:'Asia/Jerusalem',h12:false}
+  ];
+  function parts(d,tz,h12){
+    var o0=h12?{hour12:true}:{hourCycle:'h23'};var f=new Intl.DateTimeFormat('en-US',Object.assign(o0,{timeZone:tz,hour:'numeric',minute:'2-digit',weekday:'short',month:'short',day:'numeric',year:'numeric'}));
+    var o={};f.formatToParts(d).forEach(function(p){o[p.type]=p.value});return o;
+  }
+  function render(){
+    var now=new Date();
+    var home=parts(now,zones[0].tz,true);
+    zones.forEach(function(z){
+      var p=parts(now,z.tz,z.h12),el=document.getElementById(z.id);
+      var hr=z.h12?p.hour:('0'+p.hour).slice(-2);
+      el.querySelector('.time').innerHTML=hr+':'+p.minute+(z.h12?'<span class="ampm">'+(p.dayPeriod||'').toLowerCase()+'</span>':'');
+      var other=(p.day!==home.day);
+      var dayTxt=p.weekday+', '+p.month+' '+p.day;
+      el.querySelector('.day').innerHTML=other?'<b>'+dayTxt+'</b>':dayTxt;
+    });
+    // Night dimming, by Ventura time: 11pm to 6am
+    var vh=parseInt(new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',hour12:false}).format(now),10)%24;
+    document.body.className=(vh>=23||vh<6)?'night':'';
+  }
+  render();
+  setTimeout(function(){render();setInterval(render,60000)},(60-new Date().getSeconds())*1000+50);
+  // Catch up after the iPad wakes or the tab returns
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)render()});
+
+
+  // Weather: Open-Meteo (free, no key), Ventura, every 15 minutes
+  var WX='https://api.open-meteo.com/v1/forecast?latitude=34.2746&longitude=-119.2290'+
+    '&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,wind_direction_10m'+
+    '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset'+
+    '&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FLos_Angeles&forecast_days=5';
+  var CODES={0:'Clear',1:'Mostly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Freezing fog',
+    51:'Light drizzle',53:'Drizzle',55:'Heavy drizzle',56:'Freezing drizzle',57:'Freezing drizzle',
+    61:'Light rain',63:'Rain',65:'Heavy rain',66:'Freezing rain',67:'Freezing rain',
+    71:'Light snow',73:'Snow',75:'Heavy snow',77:'Snow grains',80:'Showers',81:'Showers',82:'Heavy showers',
+    85:'Snow showers',86:'Snow showers',95:'Thunderstorm',96:'Thunderstorm, hail',99:'Thunderstorm, hail'};
+  function cond(c){return CODES[c]||'—'}
+  function compass(d){return ['N','NE','E','SE','S','SW','W','NW'][Math.round(d/45)%8]}
+  function hm(iso){return iso.slice(11,16)}
+  function wdName(iso){var p=iso.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-US',{weekday:'short'})}
+  function setText(id,t){document.getElementById(id).textContent=t}
+  var lastOk=0;
+  function loadWeather(){
+    fetch(WX,{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(w){
+      var c=w.current,d=w.daily;
+      document.getElementById('w-temp').innerHTML=Math.round(c.temperature_2m)+'<sup>°</sup>';
+      setText('w-cond',cond(c.weather_code));
+      document.getElementById('w-meta').innerHTML=
+        'Feels like '+Math.round(c.apparent_temperature)+'° · Humidity '+Math.round(c.relative_humidity_2m)+'%<br>'+
+        'Wind '+compass(c.wind_direction_10m)+' '+Math.round(c.wind_speed_10m)+' mph · Sunrise '+hm(d.sunrise[0])+' · Sunset '+hm(d.sunset[0]);
+      var html='';
+      for(var i=0;i<d.time.length;i++){
+        var rain=d.precipitation_probability_max[i];
+        html+='<div class="d"><div class="n">'+(i===0?'Today':wdName(d.time[i]))+'</div>'+
+          '<div class="hl">'+Math.round(d.temperature_2m_max[i])+'° <span>'+Math.round(d.temperature_2m_min[i])+'°</span></div>'+
+          '<div class="c">'+cond(d.weather_code[i])+(rain>=20?'<br>'+rain+'% rain':'')+'</div></div>';
+      }
+      document.getElementById('w-days').innerHTML=html;
+      lastOk=Date.now();
+      setText('w-stamp','Updated '+new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date()));
+    }).catch(function(){
+      if(!lastOk){setText('w-cond','Weather unavailable')}
+      else{setText('w-stamp','Last updated '+Math.round((Date.now()-lastOk)/60000)+' min ago')}
+    });
+  }
+  loadWeather();
+  setInterval(loadWeather,15*60*1000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden&&Date.now()-lastOk>10*60*1000)loadWeather()});
+
+  // Burn-in protection: nudge everything a few pixels every 10 minutes
+  var stage=document.getElementById('stage');
+  setInterval(function(){
+    var x=Math.round(Math.random()*12-6),y=Math.round(Math.random()*12-6);
+    stage.style.transform='translate('+x+'px,'+y+'px)';
+  },600000);
+
+  // Full reload every 3 hours keeps old Safari fresh and picks up new versions
+  setTimeout(function(){location.reload()},3*60*60*1000);
+})();
+</script>
+</body>
+</html>
