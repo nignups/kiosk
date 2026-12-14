@@ -161,6 +161,17 @@ body.night #stage{opacity:.45}
   document.addEventListener('visibilitychange',function(){if(!document.hidden&&Date.now()-lastOk>10*60*1000)loadWeather()});
 
 
+
+  // Manual refresh: press and hold anywhere for 1.5 seconds (Home Screen apps have no pull-to-refresh)
+  var holdT=null;
+  function holdStart(){clearTimeout(holdT);holdT=setTimeout(function(){
+    document.body.style.opacity='.4';location.replace(location.pathname+'?r='+Date.now());
+  },1500)}
+  function holdEnd(){clearTimeout(holdT)}
+  document.addEventListener('touchstart',holdStart,{passive:true});
+  document.addEventListener('touchend',holdEnd);document.addEventListener('touchmove',holdEnd,{passive:true});
+  document.addEventListener('mousedown',holdStart);document.addEventListener('mouseup',holdEnd);
+
   // Burn-in protection: nudge everything a few pixels every 10 minutes
   var stage=document.getElementById('stage');
   setInterval(function(){
