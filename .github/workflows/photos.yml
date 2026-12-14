@@ -1,0 +1,38 @@
+name: Sync photos from iCloud shared album
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours
+  workflow_dispatch: {}       # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: photo-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r sync/requirements.txt
+      - name: Download new photos, sized for the iPad
+        run: python sync/icloud_album_sync.py -a sync/albums.txt -o photos --flat --width 1600 --height 1200 --quality 82 --debug
+      - run: python sync/make_index.py
+      - name: Commit changes and rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "photo-sync"
+          git config user.email "photo-sync@users.noreply.github.com"
+          git add photos
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Sync photos"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
