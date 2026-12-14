@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#b9bdc3">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows Ventura weather with a five-day forecast and two 24-hour world clocks, Ventura and Tel Aviv, and a rotating photo window, on a plain gray background with black text. Built to stay on screen all day, like a wall clock or status display.">
+<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows Ventura weather with a five-day forecast and two 24-hour world clocks, Ventura and Tel Aviv,, on a plain gray background with black text. Built to stay on screen all day, like a wall clock or status display.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,11 +48,6 @@ body.night #stage{opacity:.45}
 #weather .d .wi{display:block;margin:4px auto 2px}
 #weather .d:first-child .wi{margin-left:0}
 #weather .stamp{font-size:13px;color:var(--dim);margin-top:14px}
-#photo{position:absolute;left:0;right:0;bottom:0;top:372px;border-radius:14px;overflow:hidden;background:#a9adb3;display:none}
-#photo.on{display:block}
-#photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 2s ease}
-#photo img.show{opacity:1}
-#photo .cap{position:absolute;right:12px;bottom:10px;font-size:13px;color:#fff;background:rgba(0,0,0,.35);padding:3px 8px;border-radius:6px}
 </style>
 </head>
 <body>
@@ -63,7 +58,6 @@ body.night #stage{opacity:.45}
     <div class="days" id="w-days"></div>
     <div class="stamp" id="w-stamp"></div>
   </div>
-  <div id="photo"><img id="ph-a" alt=""><img id="ph-b" alt=""><div class="cap" id="ph-cap"></div></div>
   <div id="clocks">
     <div class="clock" id="c-ventura"><div class="city">Ventura</div><div class="time"></div><div class="day"></div></div>
     <div class="clock" id="c-telaviv"><div class="city">Tel Aviv</div><div class="time"></div><div class="day"></div></div>
@@ -166,34 +160,6 @@ body.night #stage{opacity:.45}
   setInterval(loadWeather,15*60*1000);
   document.addEventListener('visibilitychange',function(){if(!document.hidden&&Date.now()-lastOk>10*60*1000)loadWeather()});
 
-
-  // Photo window: rotates through photos/index.json (kept up to date by the GitHub sync job)
-  var photos=[],order=[],pi=0,front='ph-a';
-  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
-  function capFor(name){var m=/^(\d{4})(\d{2})(\d{2})-/.exec(name);if(!m)return'';
-    return new Date(+m[1],+m[2]-1,+m[3]).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}
-  function loadPhotos(){
-    fetch('photos/index.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
-      var list=(j&&j.photos)||[];
-      if(list.join('|')!==photos.join('|')){photos=list;order=shuffle(list.slice());pi=0}
-      document.getElementById('photo').className=photos.length?'on':'';
-      if(photos.length&&!document.getElementById(front).src)nextPhoto();
-    }).catch(function(){});
-  }
-  function nextPhoto(){
-    if(!order.length)return;
-    if(pi>=order.length){order=shuffle(photos.slice());pi=0}
-    var name=order[pi++],back=front==='ph-a'?'ph-b':'ph-a',img=document.getElementById(back);
-    img.onload=function(){
-      img.className='show';document.getElementById(front).className='';front=back;
-      var c=capFor(name),cap=document.getElementById('ph-cap');cap.textContent=c;cap.style.display=c?'':'none';
-    };
-    img.onerror=function(){setTimeout(nextPhoto,1000)};
-    img.src='photos/'+encodeURIComponent(name);
-  }
-  loadPhotos();
-  setInterval(nextPhoto,30000);
-  setInterval(loadPhotos,60*60*1000);
 
   // Burn-in protection: nudge everything a few pixels every 10 minutes
   var stage=document.getElementById('stage');
