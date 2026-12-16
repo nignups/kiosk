@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#b9bdc3">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows Ventura weather with a five-day forecast and four 24-hour world clocks (Ventura, New York, GMT and Tel Aviv) and the dollar-shekel exchange rate on a plain gray background with black text. Built to stay on screen all day, like a wall clock or status display.">
+<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows Ventura weather with a five-day forecast and four 24-hour world clocks (Ventura, New York, GMT and Tel Aviv) on a plain gray background with black text. Built to stay on screen all day, like a wall clock or status display.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,12 +53,6 @@ body.night #stage{opacity:.45}
 #weather .d .wi{display:block;margin:4px auto 2px}
 #weather .d:first-child .wi{margin-left:0}
 #weather .stamp{font-size:13px;color:var(--dim);margin-top:14px}
-#fx{position:absolute;right:0;top:300px;text-align:right;min-width:420px;border-top:1px solid var(--line);padding-top:14px}
-#fx .city{font-size:15px;font-weight:500;color:var(--dim)}
-#fx .rate{font-size:44px;font-weight:700;line-height:1.05;font-variant-numeric:tabular-nums}
-#fx .rate small{font-size:18px;font-weight:500;color:var(--dim);margin-left:6px}
-#fx .chg{font-size:15px;color:var(--dim);margin-top:2px}
-#fx .chg b{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -69,7 +63,6 @@ body.night #stage{opacity:.45}
     <div class="days" id="w-days"></div>
     <div class="stamp" id="w-stamp"></div>
   </div>
-  <div id="fx"><div class="city">Dollar to shekel</div><div class="rate" id="fx-rate">--</div><div class="chg" id="fx-chg"></div></div>
   <div id="clocks">
     <div class="clock" id="c-ventura"><div class="city">Ventura</div><div class="time"></div><div class="day"></div></div>
     <div class="clock" id="c-nyc"><div class="city">New York</div><div class="time"></div><div class="day"></div></div>
@@ -187,31 +180,6 @@ body.night #stage{opacity:.45}
   document.addEventListener('touchstart',holdStart,{passive:true});
   document.addEventListener('touchend',holdEnd);document.addEventListener('touchmove',holdEnd,{passive:true});
   document.addEventListener('mousedown',holdStart);document.addEventListener('mouseup',holdEnd);
-
-
-  // USD/ILS: Frankfurter (European Central Bank reference rates, weekdays), with a fallback
-  function ymd(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
-  function shortDate(iso){var p=iso.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-US',{month:'short',day:'numeric'})}
-  function showRate(r){document.getElementById('fx-rate').innerHTML='₪'+r.toFixed(3)+'<small>per $1</small>'}
-  function loadFx(){
-    var start=new Date();start.setDate(start.getDate()-14);
-    fetch('https://api.frankfurter.dev/v1/'+ymd(start)+'..?from=USD&to=ILS',{cache:'no-store'})
-    .then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(j){
-      var days=Object.keys(j.rates).sort();if(days.length<1)throw 'empty';
-      var last=days[days.length-1],now=j.rates[last].ILS;showRate(now);
-      if(days.length>1){
-        var prevDay=days[days.length-2],prev=j.rates[prevDay].ILS,pct=(now-prev)/prev*100;
-        var arrow=pct>0.005?'▲':(pct<-0.005?'▼':'■');
-        document.getElementById('fx-chg').innerHTML='<b>'+arrow+' '+(pct>0?'+':'')+pct.toFixed(2)+'%</b> from '+shortDate(prevDay)+' · ECB rate for '+shortDate(last);
-      }
-    }).catch(function(){
-      fetch('https://open.er-api.com/v6/latest/USD').then(function(r){return r.json()}).then(function(j){
-        if(j&&j.rates&&j.rates.ILS){showRate(j.rates.ILS);document.getElementById('fx-chg').textContent='Daily rate'}
-      }).catch(function(){document.getElementById('fx-chg').textContent='Rate unavailable'});
-    });
-  }
-  loadFx();
-  setInterval(loadFx,60*60*1000);
 
   // Burn-in protection: nudge everything a few pixels every 10 minutes
   var stage=document.getElementById('stage');
