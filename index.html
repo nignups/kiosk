@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#505156">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, today's date, a white analog clock with an orange second hand, world clocks for New York, GMT and Tel Aviv, and a dock of nine app shortcut slots.">
+<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, the latest BBC News headlines, today's date with a white analog clock with an orange second hand, world clocks for New York, GMT and Tel Aviv, and a dock of nine app shortcut slots.">
 <style>
 :root{--ink:#1c1c1e;--dim:rgba(40,40,46,.72);--faint:rgba(60,60,67,.45);--glass:rgba(244,245,247,.78);--edge:rgba(255,255,255,.85);--line:rgba(40,40,46,.18);--red:#ff3b30;--orange:#ff9f0a}
 *{box-sizing:border-box;margin:0}
@@ -27,7 +27,7 @@ body.night #stage,body.night #bg{opacity:.5}
 /* Widgets */
 .card{background:var(--glass);border:1px solid var(--edge);border-radius:28px;-webkit-backdrop-filter:blur(28px) saturate(40%);backdrop-filter:blur(28px) saturate(40%);box-shadow:0 10px 36px rgba(20,22,28,.22),inset 0 1px 0 rgba(255,255,255,.5);padding:22px 24px;overflow:hidden}
 .label{font-size:13px;font-weight:600;letter-spacing:.01em;color:var(--dim)}
-#widgets{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1.25fr) minmax(0,1fr);gap:20px}
+#widgets{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1.12fr);gap:20px}
 </style>
 </head>
 <body>
@@ -61,11 +61,30 @@ body.night #stage,body.night #bg{opacity:.5}
     <div><span class="label">Sunset</span><b id="w-sun">–</b></div>
   </div>
 </section>
+<style>
+#news{display:flex;flex-direction:column}
+#news .head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+#news .src{font-size:17px;font-weight:700}
+#news ol{list-style:none;padding:0;flex:1;min-height:0;overflow:hidden}
+#news li{padding:9px 0;border-top:1px solid var(--line)}
+#news li:first-child{border-top:0}
+#news .t{font-size:16px;font-weight:600;line-height:1.28;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#news .ago{font-size:12px;font-weight:500;color:var(--dim);margin-top:2px}
+</style>
+<section class="card" id="news">
+  <div class="head"><span class="src">BBC News</span><span class="label" id="n-upd"></span></div>
+  <ol id="n-list"><li><div class="t">Loading headlines…</div></li></ol>
+</section>
+
 
 <style>
 #clock{grid-row:1/3;grid-column:2;display:flex;flex-direction:column;align-items:center}
-#clock .label{align-self:flex-start;font-size:17px;color:var(--ink)}
-#analog{display:block;width:min(100%,330px);height:auto;flex:1;min-height:0;margin:6px 0 14px;filter:drop-shadow(0 6px 18px rgba(40,44,52,.25))}
+#clock .head{width:100%;display:flex;justify-content:space-between;align-items:flex-start}
+#clock .label{font-size:15px;color:var(--dim);margin-top:4px}
+#clock .wd{font-size:17px;font-weight:600;color:var(--red)}
+#clock .dm{font-size:34px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+#clock .dm span{font-weight:300}
+#analog{display:block;width:min(100%,300px);height:auto;flex:1;min-height:0;margin:6px 0 14px;filter:drop-shadow(0 6px 18px rgba(40,44,52,.25))}
 #analog .num{font-size:15px;font-weight:600;fill:#1c1c1e}
 #world{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);padding-top:14px}
 #world>div{text-align:center;padding:0 6px}
@@ -75,23 +94,12 @@ body.night #stage,body.night #bg{opacity:.5}
 #world .rel{font-size:12px;font-weight:500;color:var(--dim)}
 </style>
 <section class="card" id="clock">
-  <span class="label">Ventura</span>
+  <div class="head"><div><div class="wd" id="d-wd"></div><div class="dm" id="d-dm"></div></div><span class="label">Ventura</span></div>
   <svg id="analog" viewBox="0 0 200 200" aria-label="Ventura time"></svg>
   <div id="world"></div>
 </section>
 
-<style>
-#date{display:flex;flex-direction:column;justify-content:center}
-#date .wd{font-size:22px;font-weight:600;color:var(--red)}
-#date .dm{font-size:54px;font-weight:700;letter-spacing:-.025em;line-height:1.05;margin-top:2px}
-#date .dm span{font-weight:300}
-#date .sub{font-size:15px;font-weight:500;color:var(--dim);margin-top:8px}
-</style>
-<section class="card" id="date">
-  <div class="wd" id="d-wd"></div>
-  <div class="dm" id="d-dm"></div>
-  <div class="sub" id="d-sub"></div>
-</section>
+
 
 </div>
 
@@ -162,7 +170,6 @@ body.night #stage,body.night #bg{opacity:.5}
     var f=function(o){return new Intl.DateTimeFormat('en-GB',Object.assign({timeZone:TZ},o)).format(now)};
     $('d-wd').textContent=f({weekday:'long'});
     $('d-dm').innerHTML=f({day:'numeric'})+' <span>'+f({month:'long'})+'</span>';
-    $('d-sub').textContent=f({year:'numeric'});
     var vh=+new Intl.DateTimeFormat('en-US',{timeZone:TZ,hour:'numeric',hourCycle:'h23'}).format(now);
     document.body.className=(vh>=23||vh<6)?'night':'';
   }
@@ -221,6 +228,30 @@ body.night #stage,body.night #bg{opacity:.5}
   loadWeather();
   setInterval(loadWeather,15*60*1000);
   document.addEventListener('visibilitychange',function(){if(!document.hidden&&Date.now()-lastOk>10*60*1000)loadWeather()});
+
+  // ---------- BBC headlines: news/headlines.json, refreshed by a GitHub job every 30 minutes ----------
+  function ago(iso){if(!iso)return'';var m=Math.round((Date.now()-new Date(iso).getTime())/60000);
+    if(m<1)return'Just now';if(m<60)return m+' min ago';var h=Math.floor(m/60);if(h<24)return h+(h===1?' hour ago':' hours ago');
+    var d=Math.floor(h/24);return d+(d===1?' day ago':' days ago')}
+  function esc(t){return String(t).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  var news=[];
+  function drawNews(){
+    if(!news.length)return;
+    $('n-list').innerHTML=news.slice(0,8).map(function(n){
+      return '<li><div class="t">'+esc(n.title)+'</div><div class="ago">'+esc(ago(n.published))+'</div></li>';
+    }).join('');
+    // Drop any headline that would be cut off at the bottom of the card
+    var ol=$('n-list'),lim=ol.getBoundingClientRect().bottom,lis=ol.children;
+    for(var k=lis.length-1;k>0;k--){if(lis[k].getBoundingClientRect().bottom>lim+1)ol.removeChild(lis[k]);else break}
+  }
+  function loadNews(){
+    fetch('news/headlines.json?'+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(j){
+      news=(j&&j.items)||[];drawNews();
+    }).catch(function(){if(!news.length)$('n-list').innerHTML='<li><div class="t">Headlines unavailable</div></li>'});
+  }
+  loadNews();
+  setInterval(loadNews,5*60*1000);
+  setInterval(drawNews,60*1000);
 
   // ---------- Manual refresh: press and hold anywhere for 1.5 seconds ----------
   var holdT=null;
