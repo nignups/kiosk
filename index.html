@@ -9,51 +9,25 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#14236e">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows the current Ventura weather, today's day and date in large type, and an analog Ventura clock with a second hand, three 24-hour world clocks (New York, GMT and Tel Aviv) over a soft blue-violet abstract wave background with white text. Built to stay on screen all day, like a wall clock or status display.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@300;400;500;700&display=swap" rel="stylesheet">
+<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a soft blue-violet wave wallpaper. Shows Ventura weather, today's date, a white analog clock with an orange second hand, world clocks for New York, GMT and Tel Aviv, and a dock of nine app shortcut slots.">
 <style>
-:root{--ink:#fff;--dim:rgba(255,255,255,.74);--line:rgba(255,255,255,.28)}
+:root{--ink:#fff;--dim:rgba(255,255,255,.72);--faint:rgba(255,255,255,.5);--glass:rgba(255,255,255,.13);--edge:rgba(255,255,255,.22);--red:#ff453a;--orange:#ff9f0a}
 *{box-sizing:border-box;margin:0}
 html{background:#14236e}
-html,body{height:100%;color:var(--ink);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-body{font-family:"Red Hat Display",-apple-system,"Helvetica Neue",sans-serif;padding:max(28px,env(safe-area-inset-top)) max(36px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(36px,env(safe-area-inset-left));text-shadow:0 1px 14px rgba(5,8,40,.28)}
-#stage{position:relative;height:100%;transition:transform 2s ease,opacity 3s ease}
+html,body{height:100%;color:var(--ink);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased;padding:max(26px,env(safe-area-inset-top)) max(30px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(30px,env(safe-area-inset-left))}
+#stage{height:100%;display:flex;flex-direction:column;gap:20px;transition:transform 2s ease,opacity 3s ease}
 body.night #stage,body.night #bg{opacity:.5}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
-/* Background: original soft waves of light in blue, violet and rose */
-#bg{position:fixed;inset:-10%;z-index:-1;overflow:hidden;transition:opacity 3s ease;
-  background:linear-gradient(165deg,#1d3f93 0%,#16267a 34%,#0e1460 68%,#160c52 100%)}
+/* Wallpaper: soft waves of light in blue, violet and rose */
+#bg{position:fixed;inset:-10%;z-index:-1;overflow:hidden;transition:opacity 3s ease;background:linear-gradient(165deg,#1d3f93 0%,#16267a 34%,#0e1460 68%,#160c52 100%)}
 #bg i{position:absolute;display:block;border-radius:50%;-webkit-filter:blur(var(--b));filter:blur(var(--b))}
 
-#weather{position:absolute;top:0;left:0;max-width:56%}
-#weather .city{font-size:15px;font-weight:500;color:var(--dim);letter-spacing:.02em}
-#weather .now{display:flex;align-items:flex-start;gap:14px;margin-top:4px}
-#weather .now .wi{display:block;margin-top:2px;filter:drop-shadow(0 2px 10px rgba(5,8,40,.3))}
-#weather .temp{font-size:96px;font-weight:700;line-height:.95;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-#weather .temp sup{font-size:40px;font-weight:400;vertical-align:top;position:relative;top:8px}
-#weather .cond{font-size:22px;font-weight:700;margin-top:10px}
-#weather .meta{font-size:15px;color:var(--dim);margin-top:4px;line-height:1.55}
-
-#date{position:absolute;left:0;bottom:0;line-height:.98}
-#date .wd{font-size:42px;font-weight:300;letter-spacing:-.015em}
-#date .dm{font-size:42px;font-weight:700;letter-spacing:-.02em;margin-top:2px}
-#date .dm span{font-weight:300;color:var(--dim)}
-
-#clocks{position:absolute;top:0;right:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px;min-width:420px}
-.clock{padding:0 8px;border-left:1px solid var(--line);text-align:center}
-.clock .city{font-size:15px;font-weight:500;color:var(--dim);letter-spacing:.02em}
-.clock .time{font-size:36px;font-weight:700;line-height:1.05;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.clock .day{font-size:14px;color:var(--dim);margin-top:2px}
-.clock .day b{color:var(--ink);font-weight:700}
-.clock:nth-child(2){border-left:0}
-#c-ventura{grid-column:1/-1;text-align:right;padding:0 0 14px;border:0;border-bottom:2px solid var(--ink)}
-#c-ventura .city{font-size:18px;font-weight:700;color:var(--ink)}
-#c-ventura{display:flex;flex-direction:column;align-items:center;text-align:center}
-#analog{display:block;margin-top:6px;filter:drop-shadow(0 4px 18px rgba(5,8,40,.35))}
+/* Widgets */
+.card{background:var(--glass);border:1px solid var(--edge);border-radius:28px;-webkit-backdrop-filter:blur(28px) saturate(170%);backdrop-filter:blur(28px) saturate(170%);box-shadow:0 10px 40px rgba(4,6,40,.22);padding:22px 24px;overflow:hidden}
+.label{font-size:13px;font-weight:600;letter-spacing:.01em;color:var(--dim)}
+#widgets{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1.25fr) minmax(0,1fr);gap:20px}
 </style>
 </head>
 <body>
@@ -69,59 +43,105 @@ body.night #stage,body.night #bg{opacity:.5}
   <i style="--b:32px;left:6%;top:68%;width:58%;height:6%;background:#e6b8cf;opacity:.32;transform:rotate(-4deg)"></i>
 </div>
 <div id="stage">
-  <div id="weather">
-    <div class="city">Ventura weather</div>
-    <div class="now"><div id="w-icon"></div><div class="temp" id="w-temp">--</div><div><div class="cond" id="w-cond">Loading…</div><div class="meta" id="w-meta"></div></div></div>
+<div id="widgets">
+
+<style>
+#weather{display:flex;flex-direction:column}
+#weather .loc{font-size:17px;font-weight:600;display:flex;align-items:center;gap:6px}
+#weather .loc svg{opacity:.9}
+#weather .top{display:flex;align-items:flex-start;justify-content:space-between;margin-top:2px}
+#weather .temp{font-size:88px;font-weight:200;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+#weather .wi{display:block;filter:drop-shadow(0 2px 10px rgba(5,8,40,.25))}
+#weather .cond{font-size:17px;font-weight:600;margin-top:auto}
+#weather .hl{font-size:15px;font-weight:500;color:var(--dim);margin-top:2px}
+#weather .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--edge)}
+#weather .stats b{display:block;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:1px}
+</style>
+<section class="card" id="weather">
+  <div class="loc">Ventura <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M11 1 1 5.2l4.4 1.4L6.8 11z" fill="#fff"/></svg></div>
+  <div class="top"><div class="temp" id="w-temp">--°</div><div id="w-icon"></div></div>
+  <div class="cond" id="w-cond">Loading…</div>
+  <div class="hl" id="w-hl"></div>
+  <div class="stats">
+    <div><span class="label">Feels like</span><b id="w-feels">–</b></div>
+    <div><span class="label">Humidity</span><b id="w-hum">–</b></div>
+    <div><span class="label">Wind</span><b id="w-wind">–</b></div>
+    <div><span class="label">Sunset</span><b id="w-sun">–</b></div>
   </div>
-  <div id="date"><div class="wd" id="d-wd"></div><div class="dm" id="d-dm"></div></div>
-  <div id="clocks">
-    <div class="clock" id="c-ventura"><div class="city">Ventura</div><svg id="analog" viewBox="0 0 200 200" width="230" height="230" aria-label="Ventura time"><circle cx="100" cy="100" r="96" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/><g stroke="#fff" stroke-linecap="round"><line x1="100" y1="8" x2="100" y2="20" stroke-width="3.2" opacity="1" transform="rotate(0 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(6 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(12 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(18 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(24 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(30 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(36 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(42 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(48 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(54 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(60 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(66 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(72 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(78 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(84 100 100)"/><line x1="100" y1="8" x2="100" y2="20" stroke-width="3.2" opacity="1" transform="rotate(90 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(96 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(102 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(108 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(114 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(120 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(126 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(132 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(138 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(144 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(150 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(156 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(162 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(168 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(174 100 100)"/><line x1="100" y1="8" x2="100" y2="20" stroke-width="3.2" opacity="1" transform="rotate(180 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(186 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(192 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(198 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(204 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(210 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(216 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(222 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(228 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(234 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(240 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(246 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(252 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(258 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(264 100 100)"/><line x1="100" y1="8" x2="100" y2="20" stroke-width="3.2" opacity="1" transform="rotate(270 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(276 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(282 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(288 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(294 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(300 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(306 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(312 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(318 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(324 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(330 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(336 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(342 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(348 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(354 100 100)"/></g><g id="h-hand"><line x1="100" y1="112" x2="100" y2="52" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g><g id="m-hand"><line x1="100" y1="114" x2="100" y2="26" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></g><g id="s-hand"><line x1="100" y1="122" x2="100" y2="18" stroke="#ffb547" stroke-width="1.8" stroke-linecap="round"/><circle cx="100" cy="100" r="5" fill="#ffb547"/></g><circle cx="100" cy="100" r="2" fill="#14236e"/></svg></div>
-    <div class="clock" id="c-nyc"><div class="city">New York</div><div class="time"></div><div class="day"></div></div>
-    <div class="clock" id="c-gmt"><div class="city">GMT</div><div class="time"></div><div class="day"></div></div>
-    <div class="clock" id="c-telaviv"><div class="city">Tel Aviv</div><div class="time"></div><div class="day"></div></div>
-  </div>
+</section>
+
+<style>
+#clock{grid-row:1/3;grid-column:2;display:flex;flex-direction:column;align-items:center}
+#clock .label{align-self:flex-start;font-size:17px;color:var(--ink)}
+#analog{display:block;width:min(100%,330px);height:auto;flex:1;min-height:0;margin:6px 0 14px;filter:drop-shadow(0 8px 24px rgba(4,6,40,.35))}
+#analog .num{font-size:15px;font-weight:600;fill:#1c1c1e}
+#world{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--edge);padding-top:14px}
+#world>div{text-align:center;padding:0 6px}
+#world>div+div{border-left:1px solid var(--edge)}
+#world .city{font-size:15px;font-weight:600}
+#world .time{font-size:32px;font-weight:300;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.15}
+#world .rel{font-size:12px;font-weight:500;color:var(--dim)}
+</style>
+<section class="card" id="clock">
+  <span class="label">Ventura</span>
+  <svg id="analog" viewBox="0 0 200 200" aria-label="Ventura time"></svg>
+  <div id="world"></div>
+</section>
+
+<style>
+#date{display:flex;flex-direction:column;justify-content:center}
+#date .wd{font-size:22px;font-weight:600;color:var(--red);text-shadow:0 0 1px rgba(0,0,0,.1)}
+#date .dm{font-size:54px;font-weight:700;letter-spacing:-.025em;line-height:1.05;margin-top:2px}
+#date .dm span{font-weight:300}
+#date .sub{font-size:15px;font-weight:500;color:var(--dim);margin-top:8px}
+</style>
+<section class="card" id="date">
+  <div class="wd" id="d-wd"></div>
+  <div class="dm" id="d-dm"></div>
+  <div class="sub" id="d-sub"></div>
+</section>
+
 </div>
+
+<style>
+#dock{align-self:center;display:flex;gap:18px;padding:12px 16px;border-radius:30px}
+.app{width:64px;height:64px;border-radius:15px;display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--faint);background:rgba(255,255,255,.1);border:1.5px dashed rgba(255,255,255,.35);font-size:28px;font-weight:300;transition:transform .15s ease}
+.app:active{transform:scale(.92)}
+.app.set{border:0;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+</style>
+<nav class="card" id="dock" aria-label="Shortcuts"></nav>
+</div>
+
 <script>
 (function(){
-  var zones=[
-    {id:'c-nyc',tz:'America/New_York',h12:false},
-    {id:'c-gmt',tz:'Etc/GMT',h12:false},
-    {id:'c-telaviv',tz:'Asia/Jerusalem',h12:false}
-  ];
-  function parts(d,tz,h12){
-    var o0=h12?{hour12:true}:{hourCycle:'h23'};var f=new Intl.DateTimeFormat('en-US',Object.assign(o0,{timeZone:tz,hour:'numeric',minute:'2-digit',weekday:'short',month:'short',day:'numeric',year:'numeric'}));
-    var o={};f.formatToParts(d).forEach(function(p){o[p.type]=p.value});return o;
-  }
-  function render(){
-    var now=new Date();
-    var home=parts(now,'America/Los_Angeles',true);
-    zones.forEach(function(z){
-      var p=parts(now,z.tz,z.h12),el=document.getElementById(z.id);
-      var hr=z.h12?p.hour:('0'+p.hour).slice(-2);
-      el.querySelector('.time').innerHTML=hr+':'+p.minute+(z.h12?'<span class="ampm">'+(p.dayPeriod||'').toLowerCase()+'</span>':'');
-      var other=(p.day!==home.day);
-      var dayTxt=p.weekday+', '+p.month+' '+p.day;
-      el.querySelector('.day').innerHTML=other?'<b>'+dayTxt+'</b>':dayTxt;
-    });
-    // Big date, Ventura time: Wednesday / 16 December
-    var wd=new Intl.DateTimeFormat('en-GB',{timeZone:'America/Los_Angeles',weekday:'long'}).format(now);
-    var dd=new Intl.DateTimeFormat('en-GB',{timeZone:'America/Los_Angeles',day:'numeric'}).format(now);
-    var mm=new Intl.DateTimeFormat('en-GB',{timeZone:'America/Los_Angeles',month:'long'}).format(now);
-    document.getElementById('d-wd').textContent=wd;
-    document.getElementById('d-dm').innerHTML=dd+' <span>'+mm+'</span>';
-    // Night dimming, by Ventura time: 11pm to 6am
-    var vh=parseInt(new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',hour12:false}).format(now),10)%24;
-    document.body.className=(vh>=23||vh<6)?'night':'';
-  }
-  render();
-  setTimeout(function(){render();setInterval(render,60000)},(60-new Date().getSeconds())*1000+50);
-  // Catch up after the iPad wakes or the tab returns
-  document.addEventListener('visibilitychange',function(){if(!document.hidden)render()});
+  var TZ='America/Los_Angeles';
+  function $(id){return document.getElementById(id)}
 
+  // ---------- Dock: nine shortcut slots (fill in url, color and glyph later) ----------
+  var APPS=[{},{},{},{},{},{},{},{},{}];
+  $('dock').innerHTML=APPS.map(function(a,i){
+    if(!a.url)return '<span class="app" title="Empty slot '+(i+1)+'">+</span>';
+    return '<a class="app set" href="'+a.url+'" style="background:'+a.color+'" title="'+a.name+'">'+a.glyph+'</a>';
+  }).join('');
 
-  // Analog Ventura clock with a ticking second hand
-  var hmsF=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'numeric',second:'numeric',hourCycle:'h23'});
-  var hH=document.getElementById('h-hand'),mH=document.getElementById('m-hand'),sH=document.getElementById('s-hand');
+  // ---------- Analog clock: white face, black hands, orange second hand ----------
+  var svg='<circle cx="100" cy="100" r="98" fill="#fff"/>';
+  for(var i=0;i<60;i++){
+    if(i%5===0)continue;
+    svg+='<line x1="100" y1="7" x2="100" y2="11" stroke="#8e8e93" stroke-width="1" transform="rotate('+(i*6)+' 100 100)"/>';
+  }
+  for(var n=1;n<=12;n++){
+    var ang=n*30*Math.PI/180,x=100+Math.sin(ang)*80,y=100-Math.cos(ang)*80;
+    svg+='<text class="num" x="'+x.toFixed(1)+'" y="'+(y+5.2).toFixed(1)+'" text-anchor="middle">'+n+'</text>';
+  }
+  svg+='<g id="h-hand"><rect x="97" y="52" width="6" height="52" rx="3" fill="#1c1c1e"/></g>'+
+       '<g id="m-hand"><rect x="98" y="22" width="4" height="82" rx="2" fill="#1c1c1e"/></g>'+
+       '<circle cx="100" cy="100" r="5" fill="#1c1c1e"/>'+
+       '<g id="s-hand"><rect x="99.25" y="16" width="1.5" height="104" rx=".75" fill="#ff9500"/><circle cx="100" cy="100" r="3.4" fill="#ff9500"/></g>'+
+       '<circle cx="100" cy="100" r="1.4" fill="#fff"/>';
+  $('analog').innerHTML=svg;
+  var hmsF=new Intl.DateTimeFormat('en-US',{timeZone:TZ,hour:'numeric',minute:'numeric',second:'numeric',hourCycle:'h23'});
+  var hH=$('h-hand'),mH=$('m-hand'),sH=$('s-hand');
   function tick(){
     var o={};hmsF.formatToParts(new Date()).forEach(function(p){o[p.type]=+p.value});
     var h=o.hour%12,m=o.minute,sec=o.second;
@@ -131,19 +151,43 @@ body.night #stage,body.night #bg{opacity:.5}
   }
   tick();
   setTimeout(function(){tick();setInterval(tick,1000)},1000-new Date().getMilliseconds()+20);
-  document.addEventListener('visibilitychange',function(){if(!document.hidden)tick()});
 
-  // Weather: Open-Meteo (free, no key), Ventura, every 15 minutes
+  // ---------- World clocks, date, night dimming (every minute) ----------
+  var WORLD=[{name:'New York',tz:'America/New_York'},{name:'GMT',tz:'Etc/GMT'},{name:'Tel Aviv',tz:'Asia/Jerusalem'}];
+  function offsetMin(tz,d){ // minutes ahead of UTC
+    var o={};new Intl.DateTimeFormat('en-US',{timeZone:tz,year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(d).forEach(function(p){o[p.type]=+p.value});
+    return Math.round((Date.UTC(o.year,o.month-1,o.day,o.hour,o.minute)-d.getTime())/60000);
+  }
+  function ymdIn(tz,d){return new Intl.DateTimeFormat('en-CA',{timeZone:tz}).format(d)}
+  function render(){
+    var now=new Date(),home=ymdIn(TZ,now),homeOff=offsetMin(TZ,now);
+    $('world').innerHTML=WORLD.map(function(w){
+      var t=new Intl.DateTimeFormat('en-GB',{timeZone:w.tz,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(now);
+      var diff=(offsetMin(w.tz,now)-homeOff)/60,day=ymdIn(w.tz,now);
+      var dayWord=day>home?'Tomorrow':(day<home?'Yesterday':'Today');
+      return '<div><div class="city">'+w.name+'</div><div class="time">'+t+'</div><div class="rel">'+dayWord+', '+(diff>=0?'+':'')+diff+'h</div></div>';
+    }).join('');
+    var f=function(o){return new Intl.DateTimeFormat('en-GB',Object.assign({timeZone:TZ},o)).format(now)};
+    $('d-wd').textContent=f({weekday:'long'});
+    $('d-dm').innerHTML=f({day:'numeric'})+' <span>'+f({month:'long'})+'</span>';
+    $('d-sub').textContent=f({year:'numeric'});
+    var vh=+new Intl.DateTimeFormat('en-US',{timeZone:TZ,hour:'numeric',hourCycle:'h23'}).format(now);
+    document.body.className=(vh>=23||vh<6)?'night':'';
+  }
+  render();
+  setTimeout(function(){render();setInterval(render,60000)},(60-new Date().getSeconds())*1000+50);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden){tick();render()}});
+
+  // ---------- Weather: Open-Meteo (free, no key), every 15 minutes ----------
   var WX='https://api.open-meteo.com/v1/forecast?latitude=34.2746&longitude=-119.2290'+
     '&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,is_day,wind_speed_10m,wind_direction_10m'+
-    '&daily=sunrise,sunset'+
+    '&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset'+
     '&wind_speed_unit=kmh&timezone=America%2FLos_Angeles&forecast_days=1';
   var CODES={0:'Clear',1:'Mostly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Freezing fog',
     51:'Light drizzle',53:'Drizzle',55:'Heavy drizzle',56:'Freezing drizzle',57:'Freezing drizzle',
     61:'Light rain',63:'Rain',65:'Heavy rain',66:'Freezing rain',67:'Freezing rain',
     71:'Light snow',73:'Snow',75:'Heavy snow',77:'Snow grains',80:'Showers',81:'Showers',82:'Heavy showers',
     85:'Snow showers',86:'Snow showers',95:'Thunderstorm',96:'Thunderstorm, hail',99:'Thunderstorm, hail'};
-
   // Weather icons: original flat SVGs in the spirit of the macOS set
   var SUN='#ffc21a',DROP='#2f86ff',CLOUD='#ffffff',CLOUD2='#e9ecf0';
   function cloud(x,y,s,f){return '<g transform="translate('+x+' '+y+') scale('+s+')" fill="'+(f||CLOUD)+'"><circle cx="22" cy="26" r="12"/><circle cx="36" cy="22" r="15"/><circle cx="48" cy="30" r="10"/><rect x="10" y="26" width="48" height="14" rx="7"/></g>'}
@@ -165,32 +209,28 @@ body.night #stage,body.night #bg{opacity:.5}
     else b=cloud(0,14,1);
     return '<svg class="wi" width="'+px+'" height="'+px+'" viewBox="0 0 64 64" aria-hidden="true">'+b+'</svg>';
   }
-  function cond(c){return CODES[c]||'—'}
+
   function compass(d){return ['N','NE','E','SE','S','SW','W','NW'][Math.round(d/45)%8]}
-  function hm(iso){return iso.slice(11,16)}
-  function setText(id,t){document.getElementById(id).textContent=t}
   var lastOk=0;
   function loadWeather(){
     fetch(WX,{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(w){
       var c=w.current,d=w.daily;
-      document.getElementById('w-icon').innerHTML=icon(c.weather_code,c.is_day!==0,96);
-      document.getElementById('w-temp').innerHTML=Math.round(c.temperature_2m)+'<sup>°</sup>';
-      setText('w-cond',cond(c.weather_code));
-      document.getElementById('w-meta').innerHTML=
-        'Feels like '+Math.round(c.apparent_temperature)+'° · Humidity '+Math.round(c.relative_humidity_2m)+'%<br>'+
-        'Wind '+compass(c.wind_direction_10m)+' '+Math.round(c.wind_speed_10m)+' km/h<br>Sunrise '+hm(d.sunrise[0])+' · Sunset '+hm(d.sunset[0]);
+      $('w-icon').innerHTML=icon(c.weather_code,c.is_day!==0,84);
+      $('w-temp').textContent=Math.round(c.temperature_2m)+'°';
+      $('w-cond').textContent=CODES[c.weather_code]||'';
+      $('w-hl').textContent='H:'+Math.round(d.temperature_2m_max[0])+'°  L:'+Math.round(d.temperature_2m_min[0])+'°';
+      $('w-feels').textContent=Math.round(c.apparent_temperature)+'°';
+      $('w-hum').textContent=Math.round(c.relative_humidity_2m)+'%';
+      $('w-wind').textContent=Math.round(c.wind_speed_10m)+' '+compass(c.wind_direction_10m);
+      $('w-sun').textContent=d.sunset[0].slice(11,16);
       lastOk=Date.now();
-    }).catch(function(){
-      if(!lastOk){setText('w-cond','Weather unavailable')}
-    });
+    }).catch(function(){if(!lastOk)$('w-cond').textContent='Weather unavailable'});
   }
   loadWeather();
   setInterval(loadWeather,15*60*1000);
   document.addEventListener('visibilitychange',function(){if(!document.hidden&&Date.now()-lastOk>10*60*1000)loadWeather()});
 
-
-
-  // Manual refresh: press and hold anywhere for 1.5 seconds (Home Screen apps have no pull-to-refresh)
+  // ---------- Manual refresh: press and hold anywhere for 1.5 seconds ----------
   var holdT=null;
   function holdStart(){clearTimeout(holdT);holdT=setTimeout(function(){
     document.body.style.opacity='.4';location.replace(location.pathname+'?r='+Date.now());
@@ -200,14 +240,11 @@ body.night #stage,body.night #bg{opacity:.5}
   document.addEventListener('touchend',holdEnd);document.addEventListener('touchmove',holdEnd,{passive:true});
   document.addEventListener('mousedown',holdStart);document.addEventListener('mouseup',holdEnd);
 
-  // Burn-in protection: nudge everything a few pixels every 10 minutes
-  var stage=document.getElementById('stage');
+  // ---------- Burn-in protection and periodic full reload ----------
+  var stage=$('stage');
   setInterval(function(){
-    var x=Math.round(Math.random()*12-6),y=Math.round(Math.random()*12-6);
-    stage.style.transform='translate('+x+'px,'+y+'px)';
+    stage.style.transform='translate('+Math.round(Math.random()*10-5)+'px,'+Math.round(Math.random()*10-5)+'px)';
   },600000);
-
-  // Full reload every 3 hours keeps old Safari fresh and picks up new versions
   setTimeout(function(){location.reload()},3*60*60*1000);
 })();
 </script>
