@@ -27,7 +27,7 @@ body.night #stage,body.night #bg{opacity:.5}
 /* Widgets */
 .card{background:var(--glass);border:1px solid var(--edge);border-radius:28px;-webkit-backdrop-filter:blur(28px) saturate(40%);backdrop-filter:blur(28px) saturate(40%);box-shadow:0 10px 36px rgba(20,22,28,.22),inset 0 1px 0 rgba(255,255,255,.5);padding:22px 24px;overflow:hidden}
 .label{font-size:13px;font-weight:600;letter-spacing:.01em;color:var(--dim)}
-#widgets{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1.12fr);gap:20px}
+#widgets{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr) minmax(0,2.24fr);gap:20px}
 </style>
 </head>
 <body>
@@ -38,29 +38,31 @@ body.night #stage,body.night #bg{opacity:.5}
 <div id="widgets">
 
 <style>
-#weather{display:flex;flex-direction:column}
-#weather .loc{font-size:17px;font-weight:600;display:flex;align-items:center;gap:6px}
-#weather .loc svg{opacity:.9}
-#weather .top{display:flex;align-items:flex-start;justify-content:space-between;margin-top:2px}
-#weather .temp{font-size:88px;font-weight:200;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+#weather{display:grid;grid-template-columns:auto auto minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);column-gap:14px;align-items:center;padding:16px 22px}
+#weather .loc{grid-column:1/-1;font-size:15px;font-weight:600;display:flex;align-items:center;gap:5px}
+#weather .temp{font-size:58px;font-weight:200;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 #weather .wi{display:block;filter:drop-shadow(0 2px 6px rgba(40,44,52,.35))}
-#weather .cond{font-size:17px;font-weight:600;margin-top:auto}
-#weather .hl{font-size:15px;font-weight:500;color:var(--dim);margin-top:2px}
-#weather .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
-#weather .stats b{display:block;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:1px}
+#weather .info{min-width:0}
+#weather .cond{font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#weather .hl{font-size:14px;font-weight:500;color:var(--dim);margin-top:1px}
+#weather .stats{font-size:13px;font-weight:500;color:var(--dim);margin-top:3px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style>
 <section class="card" id="weather">
-  <div class="loc">Ventura <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M11 1 1 5.2l4.4 1.4L6.8 11z" fill="#1c1c1e"/></svg></div>
-  <div class="top"><div class="temp" id="w-temp">--°</div><div id="w-icon"></div></div>
-  <div class="cond" id="w-cond">Loading…</div>
-  <div class="hl" id="w-hl"></div>
-  <div class="stats">
-    <div><span class="label">Feels like</span><b id="w-feels">–</b></div>
-    <div><span class="label">Humidity</span><b id="w-hum">–</b></div>
-    <div><span class="label">Wind</span><b id="w-wind">–</b></div>
-    <div><span class="label">Sunset</span><b id="w-sun">–</b></div>
+  <div class="loc">Ventura <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M11 1 1 5.2l4.4 1.4L6.8 11z" fill="#1c1c1e"/></svg></div>
+  <div class="temp" id="w-temp">--°</div>
+  <div id="w-icon"></div>
+  <div class="info">
+    <div class="cond" id="w-cond">Loading…</div>
+    <div class="hl" id="w-hl"></div>
+    <div class="stats" id="w-stats"></div>
   </div>
 </section>
+
+<style>
+#tbd{display:flex;align-items:center;justify-content:center;border-style:dashed;border-color:rgba(40,40,46,.25)}
+#tbd span{font-size:15px;font-weight:500;color:var(--faint)}
+</style>
+<section class="card" id="tbd"><span>New card · content to come</span></section>
 <style>
 #photo{position:relative;padding:0;background:#d9dbdf}
 #photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 2s ease}
@@ -77,7 +79,7 @@ body.night #stage,body.night #bg{opacity:.5}
 
 
 <style>
-#clock{grid-row:1/3;grid-column:2;display:flex;flex-direction:column;align-items:center}
+#clock{grid-row:1/4;grid-column:2;display:flex;flex-direction:column;align-items:center}
 #clock .head{width:100%;display:flex;justify-content:space-between;align-items:flex-start}
 #clock .label{font-size:15px;color:var(--dim);margin-top:4px}
 #clock .wd{font-size:17px;font-weight:600;color:var(--red)}
@@ -213,14 +215,11 @@ body.night #stage,body.night #bg{opacity:.5}
   function loadWeather(){
     fetch(WX,{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(w){
       var c=w.current,d=w.daily;
-      $('w-icon').innerHTML=icon(c.weather_code,c.is_day!==0,84);
+      $('w-icon').innerHTML=icon(c.weather_code,c.is_day!==0,58);
       $('w-temp').textContent=Math.round(c.temperature_2m)+'°';
       $('w-cond').textContent=CODES[c.weather_code]||'';
       $('w-hl').textContent='H:'+Math.round(d.temperature_2m_max[0])+'°  L:'+Math.round(d.temperature_2m_min[0])+'°';
-      $('w-feels').textContent=Math.round(c.apparent_temperature)+'°';
-      $('w-hum').textContent=Math.round(c.relative_humidity_2m)+'%';
-      $('w-wind').textContent=Math.round(c.wind_speed_10m)+' '+compass(c.wind_direction_10m);
-      $('w-sun').textContent=d.sunset[0].slice(11,16);
+      $('w-stats').innerHTML='Feels like '+Math.round(c.apparent_temperature)+'° · Humidity '+Math.round(c.relative_humidity_2m)+'%<br>Wind '+compass(c.wind_direction_10m)+' '+Math.round(c.wind_speed_10m)+' km/h · Sunset '+d.sunset[0].slice(11,16);
       lastOk=Date.now();
     }).catch(function(){if(!lastOk)$('w-cond').textContent='Weather unavailable'});
   }
