@@ -5,64 +5,75 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Kiosk">
-<meta name="theme-color" content="#b9bdc3">
+<meta name="theme-color" content="#14236e">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows Ventura weather with a five-day forecast and four 24-hour world clocks (Ventura, New York, GMT and Tel Aviv) on a plain gray background with black text. Built to stay on screen all day, like a wall clock or status display.">
+<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows the current Ventura weather, today's day and date in large type, and four 24-hour world clocks (Ventura, New York, GMT and Tel Aviv) over a soft blue-violet abstract wave background with white text. Built to stay on screen all day, like a wall clock or status display.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#b9bdc3;--ink:#000;--dim:#1f2328;--line:#7d838b;--accent:#000}
+:root{--ink:#fff;--dim:rgba(255,255,255,.74);--line:rgba(255,255,255,.28)}
 *{box-sizing:border-box;margin:0}
-html,body{height:100%;background:var(--bg);color:var(--ink);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-body{font-family:"Red Hat Display",-apple-system,"Helvetica Neue",sans-serif;padding:max(24px,env(safe-area-inset-top)) max(32px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(32px,env(safe-area-inset-left))}
+html{background:#14236e}
+html,body{height:100%;color:var(--ink);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+body{font-family:"Red Hat Display",-apple-system,"Helvetica Neue",sans-serif;padding:max(28px,env(safe-area-inset-top)) max(36px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(36px,env(safe-area-inset-left));text-shadow:0 1px 14px rgba(5,8,40,.28)}
 #stage{position:relative;height:100%;transition:transform 2s ease,opacity 3s ease}
-body.night #stage{opacity:.45}
+body.night #stage,body.night #bg{opacity:.5}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
-#clocks{position:absolute;top:0;right:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px;min-width:420px;text-align:right}
+/* Background: original soft waves of light in blue, violet and rose */
+#bg{position:fixed;inset:-10%;z-index:-1;overflow:hidden;transition:opacity 3s ease;
+  background:linear-gradient(165deg,#1d3f93 0%,#16267a 34%,#0e1460 68%,#160c52 100%)}
+#bg i{position:absolute;display:block;border-radius:50%;-webkit-filter:blur(var(--b));filter:blur(var(--b))}
+
+#weather{position:absolute;top:0;left:0;max-width:56%}
+#weather .city{font-size:15px;font-weight:500;color:var(--dim);letter-spacing:.02em}
+#weather .now{display:flex;align-items:flex-start;gap:14px;margin-top:4px}
+#weather .now .wi{display:block;margin-top:2px;filter:drop-shadow(0 2px 10px rgba(5,8,40,.3))}
+#weather .temp{font-size:96px;font-weight:700;line-height:.95;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#weather .temp sup{font-size:40px;font-weight:400;vertical-align:top;position:relative;top:8px}
+#weather .cond{font-size:22px;font-weight:700;margin-top:10px}
+#weather .meta{font-size:15px;color:var(--dim);margin-top:4px;line-height:1.55}
+
+#date{position:absolute;left:0;bottom:0;line-height:.98}
+#date .wd{font-size:84px;font-weight:300;letter-spacing:-.015em}
+#date .dm{font-size:84px;font-weight:700;letter-spacing:-.02em;margin-top:4px}
+#date .dm span{font-weight:300;color:var(--dim)}
+
+#clocks{position:absolute;top:0;right:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px;min-width:420px}
+.clock{padding:0 8px;border-left:1px solid var(--line);text-align:center}
 .clock .city{font-size:15px;font-weight:500;color:var(--dim);letter-spacing:.02em}
 .clock .time{font-size:36px;font-weight:700;line-height:1.05;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .clock .day{font-size:14px;color:var(--dim);margin-top:2px}
-.clock{padding:0 8px;border-left:1px solid var(--line);text-align:center}
+.clock .day b{color:var(--ink);font-weight:700}
 .clock:nth-child(2){border-left:0}
-#c-ventura{grid-column:1/-1;text-align:right;margin:0;padding:0 0 14px;border:0;border-bottom:2px solid var(--ink)}
+#c-ventura{grid-column:1/-1;text-align:right;padding:0 0 14px;border:0;border-bottom:2px solid var(--ink)}
 #c-ventura .city{font-size:18px;font-weight:700;color:var(--ink)}
 #c-ventura .time{font-size:104px;line-height:.95;letter-spacing:-.02em}
-#c-ventura .day{font-size:18px;font-weight:500;color:var(--ink)}
-.clock .day b{color:var(--accent);font-weight:700}
-.clock{padding:0 0 0 32px}
-#weather{position:absolute;top:0;left:0;max-width:52%}
-#weather .city{font-size:15px;font-weight:500;color:var(--dim);letter-spacing:.02em}
-#weather .now{display:flex;align-items:flex-start;gap:14px;margin-top:2px}
-#weather .temp{font-size:96px;font-weight:700;line-height:.95;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-#weather .temp sup{font-size:40px;font-weight:500;vertical-align:top;position:relative;top:8px}
-#weather .cond{font-size:22px;font-weight:700;margin-top:10px}
-#weather .meta{font-size:15px;color:var(--dim);margin-top:4px;line-height:1.5}
-#weather .days{display:flex;gap:0;margin-top:22px}
-#weather .d{padding:0 20px;border-left:1px solid var(--line);text-align:center;min-width:92px}
-#weather .d:first-child{padding-left:0;border-left:0;text-align:left}
-#weather .d .n{font-size:15px;font-weight:500;color:var(--dim)}
-#weather .d .hl{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
-#weather .d .hl span{font-weight:400;color:var(--dim);display:block}
-#weather .d .c{font-size:13px;color:var(--dim)}
-#weather .now .wi{display:block;margin-top:2px}
-#weather .d .wi{display:block;margin:4px auto 2px}
-#weather .d:first-child .wi{margin-left:0}
-#weather .stamp{font-size:13px;color:var(--dim);margin-top:14px}
+#c-ventura .day{display:none}
 </style>
 </head>
 <body>
+<div id="bg" aria-hidden="true">
+  <i style="--b:70px;left:-12%;top:4%;width:85%;height:24%;background:#6f9fe2;opacity:.55;transform:rotate(-11deg)"></i>
+  <i style="--b:45px;left:28%;top:26%;width:62%;height:9%;background:#9fd4ee;opacity:.32;transform:rotate(-7deg)"></i>
+  <i style="--b:90px;left:40%;top:38%;width:70%;height:34%;background:#0a1690;opacity:.7;transform:rotate(-9deg)"></i>
+  <i style="--b:60px;left:-6%;top:52%;width:70%;height:16%;background:#4a63c9;opacity:.45;transform:rotate(-6deg)"></i>
+  <i style="--b:80px;left:-10%;top:76%;width:62%;height:22%;background:#cf9fbd;opacity:.5;transform:rotate(-5deg)"></i>
+  <i style="--b:90px;left:60%;top:78%;width:55%;height:26%;background:#6b4ec2;opacity:.45;transform:rotate(-8deg)"></i>
+  <i style="--b:28px;left:2%;top:17%;width:72%;height:5%;background:#b4cff4;opacity:.32;transform:rotate(-10deg)"></i>
+  <i style="--b:55px;left:-4%;top:40%;width:80%;height:12%;background:#3c5bd0;opacity:.5;transform:rotate(-7deg)"></i>
+  <i style="--b:32px;left:6%;top:68%;width:58%;height:6%;background:#e6b8cf;opacity:.32;transform:rotate(-4deg)"></i>
+</div>
 <div id="stage">
   <div id="weather">
     <div class="city">Ventura weather</div>
     <div class="now"><div id="w-icon"></div><div class="temp" id="w-temp">--</div><div><div class="cond" id="w-cond">Loading…</div><div class="meta" id="w-meta"></div></div></div>
-    <div class="days" id="w-days"></div>
-    <div class="stamp" id="w-stamp"></div>
   </div>
+  <div id="date"><div class="wd" id="d-wd"></div><div class="dm" id="d-dm"></div></div>
   <div id="clocks">
     <div class="clock" id="c-ventura"><div class="city">Ventura</div><div class="time"></div><div class="day"></div></div>
     <div class="clock" id="c-nyc"><div class="city">New York</div><div class="time"></div><div class="day"></div></div>
@@ -93,6 +104,12 @@ body.night #stage{opacity:.45}
       var dayTxt=p.weekday+', '+p.month+' '+p.day;
       el.querySelector('.day').innerHTML=other?'<b>'+dayTxt+'</b>':dayTxt;
     });
+    // Big date, Ventura time: Wednesday / 16 December
+    var wd=new Intl.DateTimeFormat('en-GB',{timeZone:'America/Los_Angeles',weekday:'long'}).format(now);
+    var dd=new Intl.DateTimeFormat('en-GB',{timeZone:'America/Los_Angeles',day:'numeric'}).format(now);
+    var mm=new Intl.DateTimeFormat('en-GB',{timeZone:'America/Los_Angeles',month:'long'}).format(now);
+    document.getElementById('d-wd').textContent=wd;
+    document.getElementById('d-dm').innerHTML=dd+' <span>'+mm+'</span>';
     // Night dimming, by Ventura time: 11pm to 6am
     var vh=parseInt(new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',hour12:false}).format(now),10)%24;
     document.body.className=(vh>=23||vh<6)?'night':'';
@@ -106,8 +123,8 @@ body.night #stage{opacity:.45}
   // Weather: Open-Meteo (free, no key), Ventura, every 15 minutes
   var WX='https://api.open-meteo.com/v1/forecast?latitude=34.2746&longitude=-119.2290'+
     '&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,is_day,wind_speed_10m,wind_direction_10m'+
-    '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset'+
-    '&wind_speed_unit=kmh&timezone=America%2FLos_Angeles&forecast_days=5';
+    '&daily=sunrise,sunset'+
+    '&wind_speed_unit=kmh&timezone=America%2FLos_Angeles&forecast_days=1';
   var CODES={0:'Clear',1:'Mostly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Freezing fog',
     51:'Light drizzle',53:'Drizzle',55:'Heavy drizzle',56:'Freezing drizzle',57:'Freezing drizzle',
     61:'Light rain',63:'Rain',65:'Heavy rain',66:'Freezing rain',67:'Freezing rain',
@@ -138,7 +155,6 @@ body.night #stage{opacity:.45}
   function cond(c){return CODES[c]||'—'}
   function compass(d){return ['N','NE','E','SE','S','SW','W','NW'][Math.round(d/45)%8]}
   function hm(iso){return iso.slice(11,16)}
-  function wdName(iso){var p=iso.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-US',{weekday:'short'})}
   function setText(id,t){document.getElementById(id).textContent=t}
   var lastOk=0;
   function loadWeather(){
@@ -150,19 +166,9 @@ body.night #stage{opacity:.45}
       document.getElementById('w-meta').innerHTML=
         'Feels like '+Math.round(c.apparent_temperature)+'° · Humidity '+Math.round(c.relative_humidity_2m)+'%<br>'+
         'Wind '+compass(c.wind_direction_10m)+' '+Math.round(c.wind_speed_10m)+' km/h<br>Sunrise '+hm(d.sunrise[0])+' · Sunset '+hm(d.sunset[0]);
-      var html='';
-      for(var i=0;i<d.time.length;i++){
-        var rain=d.precipitation_probability_max[i];
-        html+='<div class="d"><div class="n">'+(i===0?'Today':wdName(d.time[i]))+'</div>'+
-          icon(d.weather_code[i],true,40)+'<div class="hl">'+Math.round(d.temperature_2m_max[i])+'° <span>'+Math.round(d.temperature_2m_min[i])+'°</span></div>'+
-          '<div class="c">'+cond(d.weather_code[i])+(rain>=20?'<br>'+rain+'% rain':'')+'</div></div>';
-      }
-      document.getElementById('w-days').innerHTML=html;
       lastOk=Date.now();
-      setText('w-stamp','Updated '+new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date()));
     }).catch(function(){
       if(!lastOk){setText('w-cond','Weather unavailable')}
-      else{setText('w-stamp','Last updated '+Math.round((Date.now()-lastOk)/60000)+' min ago')}
     });
   }
   loadWeather();
