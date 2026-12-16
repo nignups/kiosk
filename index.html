@@ -23,14 +23,18 @@ body{font-family:"Red Hat Display",-apple-system,"Helvetica Neue",sans-serif;pad
 body.night #stage{opacity:.45}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
-#clocks{position:absolute;top:0;right:0;display:grid;grid-template-columns:auto auto;column-gap:0;row-gap:18px;text-align:right}
+#clocks{position:absolute;top:0;right:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px;min-width:420px;text-align:right}
 .clock .city{font-size:15px;font-weight:500;color:var(--dim);letter-spacing:.02em}
-.clock .time{font-size:56px;font-weight:700;line-height:1.05;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.clock .ampm{font-size:20px;font-weight:500;color:var(--dim);margin-left:4px}
-.clock .day{font-size:15px;color:var(--dim);margin-top:2px}
+.clock .time{font-size:36px;font-weight:700;line-height:1.05;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.clock .day{font-size:14px;color:var(--dim);margin-top:2px}
+.clock{padding:0 8px;border-left:1px solid var(--line);text-align:center}
+.clock:nth-child(2){border-left:0}
+#c-ventura{grid-column:1/-1;text-align:right;margin:0;padding:0 0 14px;border:0;border-bottom:2px solid var(--ink)}
+#c-ventura .city{font-size:18px;font-weight:700;color:var(--ink)}
+#c-ventura .time{font-size:104px;line-height:.95;letter-spacing:-.02em}
+#c-ventura .day{font-size:18px;font-weight:500;color:var(--ink)}
 .clock .day b{color:var(--accent);font-weight:700}
 .clock{padding:0 0 0 32px}
-.clock:nth-child(odd){padding:0 32px 0 0;border-right:1px solid var(--line)}
 #weather{position:absolute;top:0;left:0;max-width:52%}
 #weather .city{font-size:15px;font-weight:500;color:var(--dim);letter-spacing:.02em}
 #weather .now{display:flex;align-items:flex-start;gap:14px;margin-top:2px}
