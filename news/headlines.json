@@ -1,0 +1,66 @@
+{
+ "source": "BBC News",
+ "feed": "https://feeds.bbci.co.uk/news/rss.xml?edition=uk",
+ "items": [
+  {
+   "title": "New BBC licence fee plan for every household set out by culture secretary",
+   "published": "2026-12-16T21:27:42+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "What does the new BBC funding plan mean for you?",
+   "published": "2026-12-16T16:00:47+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+   "published": "2026-12-16T22:31:12+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Man who plotted terror attacks jailed for 20 years",
+   "published": "2026-12-16T18:44:57+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "published": "2026-12-16T20:46:34+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
+   "published": "2026-12-16T20:24:22+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+   "published": "2026-12-16T19:41:08+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Travelodge criticised for ending bookings for rough sleepers",
+   "published": "2026-12-16T14:12:01+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
+   "published": "2026-12-16T16:56:12+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
+   "published": "2026-12-16T15:33:19+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Ex-MP guilty of sexually assaulting woman",
+   "published": "2026-12-16T17:53:35+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "How much money will the BBC get from the new licence fee?",
+   "published": "2026-12-16T17:30:17+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss"
+  }
+ ]
+}
