@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#14236e">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows the current Ventura weather, today's day and date in large type, and four 24-hour world clocks (Ventura, New York, GMT and Tel Aviv) over a soft blue-violet abstract wave background with white text. Built to stay on screen all day, like a wall clock or status display.">
+<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows the current Ventura weather, today's day and date in large type, and an analog Ventura clock with a second hand, three 24-hour world clocks (New York, GMT and Tel Aviv) over a soft blue-violet abstract wave background with white text. Built to stay on screen all day, like a wall clock or status display.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,8 +52,8 @@ body.night #stage,body.night #bg{opacity:.5}
 .clock:nth-child(2){border-left:0}
 #c-ventura{grid-column:1/-1;text-align:right;padding:0 0 14px;border:0;border-bottom:2px solid var(--ink)}
 #c-ventura .city{font-size:18px;font-weight:700;color:var(--ink)}
-#c-ventura .time{font-size:104px;line-height:.95;letter-spacing:-.02em}
-#c-ventura .day{display:none}
+#c-ventura{display:flex;flex-direction:column;align-items:flex-end}
+#analog{display:block;margin-top:6px;filter:drop-shadow(0 4px 18px rgba(5,8,40,.35))}
 </style>
 </head>
 <body>
@@ -75,7 +75,7 @@ body.night #stage,body.night #bg{opacity:.5}
   </div>
   <div id="date"><div class="wd" id="d-wd"></div><div class="dm" id="d-dm"></div></div>
   <div id="clocks">
-    <div class="clock" id="c-ventura"><div class="city">Ventura</div><div class="time"></div><div class="day"></div></div>
+    <div class="clock" id="c-ventura"><div class="city">Ventura</div><svg id="analog" viewBox="0 0 200 200" width="230" height="230" aria-label="Ventura time"><circle cx="100" cy="100" r="96" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/><g stroke="#fff" stroke-linecap="round"><line x1="100" y1="8" x2="100" y2="20" stroke-width="3.2" opacity="1" transform="rotate(0 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(6 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(12 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(18 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(24 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(30 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(36 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(42 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(48 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(54 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(60 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(66 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(72 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(78 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(84 100 100)"/><line x1="100" y1="8" x2="100" y2="20" stroke-width="3.2" opacity="1" transform="rotate(90 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(96 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(102 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(108 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(114 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(120 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(126 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(132 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(138 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(144 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(150 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(156 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(162 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(168 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(174 100 100)"/><line x1="100" y1="8" x2="100" y2="20" stroke-width="3.2" opacity="1" transform="rotate(180 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(186 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(192 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(198 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(204 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(210 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(216 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(222 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(228 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(234 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(240 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(246 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(252 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(258 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(264 100 100)"/><line x1="100" y1="8" x2="100" y2="20" stroke-width="3.2" opacity="1" transform="rotate(270 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(276 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(282 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(288 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(294 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(300 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(306 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(312 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(318 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(324 100 100)"/><line x1="100" y1="8" x2="100" y2="17" stroke-width="2" opacity="1" transform="rotate(330 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(336 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(342 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(348 100 100)"/><line x1="100" y1="9.5" x2="100" y2="13" stroke-width="0.8" opacity=".55" transform="rotate(354 100 100)"/></g><g id="h-hand"><line x1="100" y1="112" x2="100" y2="52" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g><g id="m-hand"><line x1="100" y1="114" x2="100" y2="26" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></g><g id="s-hand"><line x1="100" y1="122" x2="100" y2="18" stroke="#ffb547" stroke-width="1.8" stroke-linecap="round"/><circle cx="100" cy="100" r="5" fill="#ffb547"/></g><circle cx="100" cy="100" r="2" fill="#14236e"/></svg></div>
     <div class="clock" id="c-nyc"><div class="city">New York</div><div class="time"></div><div class="day"></div></div>
     <div class="clock" id="c-gmt"><div class="city">GMT</div><div class="time"></div><div class="day"></div></div>
     <div class="clock" id="c-telaviv"><div class="city">Tel Aviv</div><div class="time"></div><div class="day"></div></div>
@@ -84,7 +84,6 @@ body.night #stage,body.night #bg{opacity:.5}
 <script>
 (function(){
   var zones=[
-    {id:'c-ventura',tz:'America/Los_Angeles',h12:false},
     {id:'c-nyc',tz:'America/New_York',h12:false},
     {id:'c-gmt',tz:'Etc/GMT',h12:false},
     {id:'c-telaviv',tz:'Asia/Jerusalem',h12:false}
@@ -95,7 +94,7 @@ body.night #stage,body.night #bg{opacity:.5}
   }
   function render(){
     var now=new Date();
-    var home=parts(now,zones[0].tz,true);
+    var home=parts(now,'America/Los_Angeles',true);
     zones.forEach(function(z){
       var p=parts(now,z.tz,z.h12),el=document.getElementById(z.id);
       var hr=z.h12?p.hour:('0'+p.hour).slice(-2);
@@ -119,6 +118,20 @@ body.night #stage,body.night #bg{opacity:.5}
   // Catch up after the iPad wakes or the tab returns
   document.addEventListener('visibilitychange',function(){if(!document.hidden)render()});
 
+
+  // Analog Ventura clock with a ticking second hand
+  var hmsF=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'numeric',second:'numeric',hourCycle:'h23'});
+  var hH=document.getElementById('h-hand'),mH=document.getElementById('m-hand'),sH=document.getElementById('s-hand');
+  function tick(){
+    var o={};hmsF.formatToParts(new Date()).forEach(function(p){o[p.type]=+p.value});
+    var h=o.hour%12,m=o.minute,sec=o.second;
+    hH.setAttribute('transform','rotate('+(h*30+m*0.5)+' 100 100)');
+    mH.setAttribute('transform','rotate('+(m*6+sec*0.1)+' 100 100)');
+    sH.setAttribute('transform','rotate('+(sec*6)+' 100 100)');
+  }
+  tick();
+  setTimeout(function(){tick();setInterval(tick,1000)},1000-new Date().getMilliseconds()+20);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)tick()});
 
   // Weather: Open-Meteo (free, no key), Ventura, every 15 minutes
   var WX='https://api.open-meteo.com/v1/forecast?latitude=34.2746&longitude=-119.2290'+
