@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#b9bdc3">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows Ventura weather with a five-day forecast and two 24-hour world clocks, Ventura and Tel Aviv,, on a plain gray background with black text. Built to stay on screen all day, like a wall clock or status display.">
+<meta name="claude:search" content="A full-screen information kiosk page for a tablet in landscape. Shows Ventura weather with a five-day forecast and four 24-hour world clocks (Ventura, New York, GMT and Tel Aviv) on a plain gray background with black text. Built to stay on screen all day, like a wall clock or status display.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,13 +23,14 @@ body{font-family:"Red Hat Display",-apple-system,"Helvetica Neue",sans-serif;pad
 body.night #stage{opacity:.45}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
-#clocks{position:absolute;top:0;right:0;display:flex;gap:40px;text-align:right}
+#clocks{position:absolute;top:0;right:0;display:grid;grid-template-columns:auto auto;column-gap:0;row-gap:18px;text-align:right}
 .clock .city{font-size:15px;font-weight:500;color:var(--dim);letter-spacing:.02em}
 .clock .time{font-size:56px;font-weight:700;line-height:1.05;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .clock .ampm{font-size:20px;font-weight:500;color:var(--dim);margin-left:4px}
 .clock .day{font-size:15px;color:var(--dim);margin-top:2px}
 .clock .day b{color:var(--accent);font-weight:700}
-.clock + .clock{padding-left:40px;border-left:1px solid var(--line)}
+.clock{padding:0 0 0 32px}
+.clock:nth-child(odd){padding:0 32px 0 0;border-right:1px solid var(--line)}
 #weather{position:absolute;top:0;left:0;max-width:52%}
 #weather .city{font-size:15px;font-weight:500;color:var(--dim);letter-spacing:.02em}
 #weather .now{display:flex;align-items:flex-start;gap:14px;margin-top:2px}
@@ -60,6 +61,8 @@ body.night #stage{opacity:.45}
   </div>
   <div id="clocks">
     <div class="clock" id="c-ventura"><div class="city">Ventura</div><div class="time"></div><div class="day"></div></div>
+    <div class="clock" id="c-nyc"><div class="city">New York</div><div class="time"></div><div class="day"></div></div>
+    <div class="clock" id="c-gmt"><div class="city">GMT</div><div class="time"></div><div class="day"></div></div>
     <div class="clock" id="c-telaviv"><div class="city">Tel Aviv</div><div class="time"></div><div class="day"></div></div>
   </div>
 </div>
@@ -67,6 +70,8 @@ body.night #stage{opacity:.45}
 (function(){
   var zones=[
     {id:'c-ventura',tz:'America/Los_Angeles',h12:false},
+    {id:'c-nyc',tz:'America/New_York',h12:false},
+    {id:'c-gmt',tz:'Etc/GMT',h12:false},
     {id:'c-telaviv',tz:'Asia/Jerusalem',h12:false}
   ];
   function parts(d,tz,h12){
