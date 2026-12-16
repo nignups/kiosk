@@ -255,6 +255,7 @@ body.night #stage,body.night #bg{opacity:.5}
   loadPhotos();
   setInterval(nextPhoto,30000);
   setInterval(loadPhotos,30*60*1000);
+  setInterval(function(){if(!photos.length)loadPhotos()},60*1000); // while empty, check every minute
 
   // ---------- Manual refresh: press and hold anywhere for 1.5 seconds ----------
   var holdT=null;
