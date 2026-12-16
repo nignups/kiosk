@@ -1,0 +1,32 @@
+{
+  "albums": {
+    "047xEkjl3elfGiocCrcbgxSRA": {
+      "208315FA-B85F-4649-B809-D7E2CCC2A6BA": {
+        "checksum": "AYBucZ1UOYvPm5/1FaAyo4epjvHh",
+        "file": "20210601-141134_IMG_8908.jpg",
+        "settings": "v2/1600x1200/fit/False/black/82/medium/gps=False"
+      },
+      "45D9743D-4FF4-4DAA-83E1-4DF95D0FFCDE": {
+        "checksum": "ATZb6fgljQLJ7MkMHmTro8ioizt2",
+        "file": "20201127-120224_IMG_7485.jpg",
+        "settings": "v2/1600x1200/fit/False/black/82/medium/gps=False"
+      },
+      "5EBBC90F-899F-4670-86E6-AD64BADC1F6A": {
+        "checksum": "ASYRBuN2k7NAfqr3wFkTWaVr7t0v",
+        "file": "20210903-140938_2BDCF573-63A9-4525-A1D0-886F5FA005F4.jpg",
+        "settings": "v2/1600x1200/fit/False/black/82/medium/gps=False"
+      },
+      "93F7DB66-E5A7-470C-928A-262B9ABBF8C0": {
+        "checksum": "Aenp1XPbepp8WhZPnP95xtMH9/83",
+        "file": "20201122-122816_IMG_7465.jpg",
+        "settings": "v2/1600x1200/fit/False/black/82/medium/gps=False"
+      },
+      "EEA3B727-8BFE-46DE-AE01-A0B2B348E0D9": {
+        "checksum": "ARZKlXzJzh1fKJzd/MhYv7V/bJeJ",
+        "file": "20250322-132648_IMG_5088.jpg",
+        "settings": "v2/1600x1200/fit/False/black/82/medium/gps=False"
+      }
+    }
+  },
+  "version": 1
+}
