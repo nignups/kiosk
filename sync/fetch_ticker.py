@@ -53,11 +53,6 @@ SOURCES = [
         ("html", "https://lite.cnn.com/", r'<li[^>]*class="card--lite"[^>]*>\s*<a[^>]*>(.*?)</a>'),
         ("html", "https://lite.cnn.com/", r"<li[^>]*>\s*<a[^>]*>(.*?)</a>"),
     ]),
-    ("MS NOW (MSNBC)", [
-        ("html", "https://www.ms.now/", r"<h1[^>]*>(.*?)</h1>"),
-        ("html", "https://www.ms.now/", r"<h2[^>]*>(.*?)</h2>"),
-        ("rss", "https://www.ms.now/feed"),
-    ]),
 ]
 
 old = {}

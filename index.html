@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#505156">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album, today's date with a white analog clock with an orange second hand, world clocks for New York, GMT and Tel Aviv, and a scrolling news ticker with lead headlines from six news sites.">
+<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album, today's date with a dark analog clock with a metal bezel and a sweeping orange second hand, world clocks for New York, GMT and Tel Aviv, and a scrolling news ticker with lead headlines from six news sites.">
 <style>
 :root{--ink:#1c1c1e;--dim:rgba(40,40,46,.72);--faint:rgba(60,60,67,.45);--glass:rgba(244,245,247,.78);--edge:rgba(255,255,255,.85);--line:rgba(40,40,46,.18);--red:#ff3b30;--orange:#ff9f0a}
 *{box-sizing:border-box;margin:0}
@@ -102,9 +102,10 @@ body.night #stage,body.night #bg{opacity:.5}
 #clock .wd{font-size:15px;font-weight:600;color:var(--red)}
 #clock .dm{font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.15;white-space:nowrap}
 #clock .dm span{font-weight:300}
-#analog{display:block;height:100%;width:auto;max-height:250px;aspect-ratio:1/1;align-self:center;filter:drop-shadow(0 6px 18px rgba(40,44,52,.25))}
-#analog .num{font-size:15px;font-weight:600;fill:#1c1c1e}
-#analog .city{font-size:10px;font-weight:600;fill:#8e8e93;letter-spacing:.04em}
+#analog{display:block;height:100%;width:auto;max-height:250px;aspect-ratio:1/1;align-self:center;filter:drop-shadow(0 6px 16px rgba(20,22,28,.35))}
+#analog .city{font-size:9.5px;font-weight:600;fill:#8e8e93;letter-spacing:.12em}
+#s-hand{transform-origin:100px 100px;transform-box:view-box}
+@keyframes sweep{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 #world{margin-top:auto}
 #world>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)}
 #world .city{font-size:14px;font-weight:600}
@@ -147,22 +148,25 @@ body.night #stage,body.night #bg{opacity:.5}
   var TZ='America/Los_Angeles';
   function $(id){return document.getElementById(id)}
 
-  // ---------- Analog clock: white face, black hands, orange second hand ----------
-  var svg='<circle cx="100" cy="100" r="98" fill="#ffffff"/>';
+  // ---------- Analog clock: dark face, metal bezel, tapered hands, sweeping second hand ----------
+  var svg='<defs>'+
+    '<linearGradient id="bez" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f5f7"/><stop offset=".45" stop-color="#b9bdc3"/><stop offset=".55" stop-color="#9ea2a9"/><stop offset="1" stop-color="#e3e5e8"/></linearGradient>'+
+    '<radialGradient id="sink" cx="50%" cy="46%" r="52%"><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>'+
+    '</defs>'+
+    '<circle cx="100" cy="100" r="99.5" fill="url(#bez)"/>'+
+    '<circle cx="100" cy="100" r="93" fill="#8e9299"/>'+
+    '<circle cx="100" cy="100" r="92" fill="#1c1c1e"/>'+
+    '<circle cx="100" cy="100" r="92" fill="url(#sink)"/>';
   for(var i=0;i<60;i++){
-    if(i%5===0)continue;
-    svg+='<line x1="100" y1="7" x2="100" y2="11" stroke="#8e8e93" stroke-width="1" transform="rotate('+(i*6)+' 100 100)"/>';
+    var major=i%5===0,quarter=i%15===0;
+    svg+='<line x1="100" y1="'+(quarter?13:(major?14:15))+'" x2="100" y2="'+(quarter?31:(major?27:19))+'" stroke="'+(major?'#fff':'#8e8e93')+'" stroke-width="'+(quarter?4.5:(major?3:1))+'" stroke-linecap="round" transform="rotate('+(i*6)+' 100 100)"/>';
   }
-  for(var n=1;n<=12;n++){
-    var ang=n*30*Math.PI/180,x=100+Math.sin(ang)*80,y=100-Math.cos(ang)*80;
-    svg+='<text class="num" x="'+x.toFixed(1)+'" y="'+(y+5.2).toFixed(1)+'" text-anchor="middle">'+n+'</text>';
-  }
-  svg+='<text class="city" x="100" y="138" text-anchor="middle">VENTURA</text>';
-  svg+='<g id="h-hand"><rect x="97" y="52" width="6" height="52" rx="3" fill="#1c1c1e"/></g>'+
-       '<g id="m-hand"><rect x="98" y="22" width="4" height="82" rx="2" fill="#1c1c1e"/></g>'+
-       '<circle cx="100" cy="100" r="5" fill="#1c1c1e"/>'+
-       '<g id="s-hand"><rect x="99.25" y="16" width="1.5" height="104" rx=".75" fill="#ff9500"/><circle cx="100" cy="100" r="3.4" fill="#ff9500"/></g>'+
-       '<circle cx="100" cy="100" r="1.4" fill="#ffffff"/>';
+  svg+='<text class="city" x="100" y="140" text-anchor="middle">VENTURA</text>'+
+       '<g id="h-hand"><path d="M96.6 112 L98.3 52 L100 47 L101.7 52 L103.4 112 Z" fill="#fff"/></g>'+
+       '<g id="m-hand"><path d="M97.6 115 L99.1 25 L100 20 L100.9 25 L102.4 115 Z" fill="#fff"/></g>'+
+       '<circle cx="100" cy="100" r="5.5" fill="#fff"/>'+
+       '<g id="s-hand"><rect x="99.3" y="15" width="1.4" height="113" rx=".7" fill="#ff9500"/><circle cx="100" cy="122" r="4.6" fill="#ff9500"/><circle cx="100" cy="100" r="3.4" fill="#ff9500"/></g>'+
+       '<circle cx="100" cy="100" r="1.3" fill="#1c1c1e"/>';
   $('analog').innerHTML=svg;
   var hmsF=new Intl.DateTimeFormat('en-US',{timeZone:TZ,hour:'numeric',minute:'numeric',second:'numeric',hourCycle:'h23'});
   var hH=$('h-hand'),mH=$('m-hand'),sH=$('s-hand');
@@ -171,10 +175,17 @@ body.night #stage,body.night #bg{opacity:.5}
     var h=o.hour%12,m=o.minute,sec=o.second;
     hH.setAttribute('transform','rotate('+(h*30+m*0.5)+' 100 100)');
     mH.setAttribute('transform','rotate('+(m*6+sec*0.1)+' 100 100)');
-    sH.setAttribute('transform','rotate('+(sec*6)+' 100 100)');
   }
-  tick();
+  // The second hand sweeps with a CSS animation (smooth and cheap); re-synced to the clock regularly
+  function syncSweep(){
+    var o={};hmsF.formatToParts(new Date()).forEach(function(p){o[p.type]=+p.value});
+    sH.style.animation='none';void sH.getBoundingClientRect();
+    sH.style.animation='sweep 60s linear infinite';sH.style.animationDelay='-'+(o.second+new Date().getMilliseconds()/1000).toFixed(2)+'s';
+  }
+  tick();syncSweep();
   setTimeout(function(){tick();setInterval(tick,1000)},1000-new Date().getMilliseconds()+20);
+  setInterval(syncSweep,10*60*1000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)syncSweep()});
 
   // ---------- World clocks, date, night dimming (every minute) ----------
   var WORLD=[{name:'New York',tz:'America/New_York'},{name:'GMT',tz:'Etc/GMT'},{name:'Tel Aviv',tz:'Asia/Jerusalem'}];
