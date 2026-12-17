@@ -59,8 +59,9 @@ body.night #stage,body.night #bg{opacity:.5}
 </section>
 
 <style>
-#tbd{display:flex;align-items:center;justify-content:center;border-style:dashed;border-color:rgba(40,40,46,.25)}
-#tbd span{font-size:15px;font-weight:500;color:var(--faint)}
+#tbd,.ph{display:flex;align-items:center;justify-content:center;border-style:dashed;border-color:rgba(40,40,46,.25)}
+#tbd2{grid-row:3;grid-column:2}
+#tbd span,.ph span{font-size:15px;font-weight:500;color:var(--faint)}
 </style>
 <section class="card" id="tbd"><span>New card · content to come</span></section>
 <style>
@@ -79,26 +80,30 @@ body.night #stage,body.night #bg{opacity:.5}
 
 
 <style>
-#clock{grid-row:1/4;grid-column:2;display:flex;flex-direction:column;align-items:center}
-#clock .head{width:100%;display:flex;justify-content:space-between;align-items:flex-start}
-#clock .label{font-size:15px;color:var(--dim);margin-top:4px}
-#clock .wd{font-size:17px;font-weight:600;color:var(--red)}
-#clock .dm{font-size:34px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+#clock{grid-row:1/3;grid-column:2;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:18px;padding:18px 22px}
+#clock .side{display:flex;flex-direction:column;min-width:0}
+#clock .wd{font-size:15px;font-weight:600;color:var(--red)}
+#clock .dm{font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.15;white-space:nowrap}
 #clock .dm span{font-weight:300}
-#analog{display:block;width:min(100%,300px);height:auto;flex:1;min-height:0;margin:6px 0 14px;filter:drop-shadow(0 6px 18px rgba(40,44,52,.25))}
+#analog{display:block;height:100%;width:auto;max-height:250px;aspect-ratio:1/1;align-self:center;filter:drop-shadow(0 6px 18px rgba(40,44,52,.25))}
 #analog .num{font-size:15px;font-weight:600;fill:#1c1c1e}
-#world{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);padding-top:14px}
-#world>div{text-align:center;padding:0 6px}
-#world>div+div{border-left:1px solid var(--line)}
-#world .city{font-size:15px;font-weight:600}
-#world .time{font-size:32px;font-weight:300;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.15}
-#world .rel{font-size:12px;font-weight:500;color:var(--dim)}
+#analog .city{font-size:10px;font-weight:600;fill:#8e8e93;letter-spacing:.04em}
+#world{margin-top:auto}
+#world>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)}
+#world .city{font-size:14px;font-weight:600}
+#world .time{font-size:24px;font-weight:300;letter-spacing:-.01em;font-variant-numeric:tabular-nums;grid-row:1/3;grid-column:2;align-self:center}
+#world .rel{font-size:11px;font-weight:500;color:var(--dim)}
 </style>
 <section class="card" id="clock">
-  <div class="head"><div><div class="wd" id="d-wd"></div><div class="dm" id="d-dm"></div></div><span class="label">Ventura</span></div>
+  <div class="side">
+    <div class="wd" id="d-wd"></div>
+    <div class="dm" id="d-dm"></div>
+    <div id="world"></div>
+  </div>
   <svg id="analog" viewBox="0 0 200 200" aria-label="Ventura time"></svg>
-  <div id="world"></div>
 </section>
+
+<section class="card ph" id="tbd2"><span>New card · content to come</span></section>
 
 
 
@@ -135,6 +140,7 @@ body.night #stage,body.night #bg{opacity:.5}
     var ang=n*30*Math.PI/180,x=100+Math.sin(ang)*80,y=100-Math.cos(ang)*80;
     svg+='<text class="num" x="'+x.toFixed(1)+'" y="'+(y+5.2).toFixed(1)+'" text-anchor="middle">'+n+'</text>';
   }
+  svg+='<text class="city" x="100" y="138" text-anchor="middle">VENTURA</text>';
   svg+='<g id="h-hand"><rect x="97" y="52" width="6" height="52" rx="3" fill="#1c1c1e"/></g>'+
        '<g id="m-hand"><rect x="98" y="22" width="4" height="82" rx="2" fill="#1c1c1e"/></g>'+
        '<circle cx="100" cy="100" r="5" fill="#1c1c1e"/>'+
