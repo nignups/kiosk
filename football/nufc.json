@@ -1,0 +1,28 @@
+{
+ "next": {
+  "date": "2026-12-19T12:30Z",
+  "league": "eng.1",
+  "home": "Brentford",
+  "away": "Newcastle",
+  "homeId": "337",
+  "homeScore": null,
+  "awayScore": null,
+  "state": "pre",
+  "completed": false,
+  "detail": "12/19 - 7:30 AM EST",
+  "competition": "Premier League"
+ },
+ "last": {
+  "date": "2026-12-12T15:00Z",
+  "league": "eng.1",
+  "home": "Ipswich",
+  "away": "Newcastle",
+  "homeId": "373",
+  "homeScore": 0,
+  "awayScore": 3,
+  "state": "post",
+  "completed": true,
+  "detail": "FT",
+  "competition": "Premier League"
+ }
+}
