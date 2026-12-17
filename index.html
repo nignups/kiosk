@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#505156">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album, today's date with a white analog clock with an orange second hand, world clocks for New York, GMT and Tel Aviv, and a dock of nine app shortcut slots.">
+<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album, today's date with a white analog clock with an orange second hand, world clocks for New York, GMT and Tel Aviv, and a scrolling news ticker with lead headlines from six news sites.">
 <style>
 :root{--ink:#1c1c1e;--dim:rgba(40,40,46,.72);--faint:rgba(60,60,67,.45);--glass:rgba(244,245,247,.78);--edge:rgba(255,255,255,.85);--line:rgba(40,40,46,.18);--red:#ff3b30;--orange:#ff9f0a}
 *{box-sizing:border-box;margin:0}
@@ -127,25 +127,25 @@ body.night #stage,body.night #bg{opacity:.5}
 </div>
 
 <style>
-#dock{align-self:center;display:flex;gap:18px;padding:12px 16px;border-radius:30px}
-.app{width:64px;height:64px;border-radius:15px;display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--faint);background:rgba(255,255,255,.5);border:1.5px dashed rgba(40,40,46,.28);font-size:28px;font-weight:300;transition:transform .15s ease}
-.app:active{transform:scale(.92)}
-.app.set{border:0;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+#ticker{display:flex;align-items:stretch;padding:0;border-radius:20px;height:58px;flex:none}
+#ticker .tag{flex:none;display:flex;align-items:center;padding:0 18px;background:#ff3b30;color:#fff;font-size:14px;font-weight:800;letter-spacing:.04em;border-radius:20px 0 0 20px}
+#ticker .view{flex:1;min-width:0;overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+#ticker .run{position:absolute;top:0;bottom:0;left:0;display:flex;align-items:center;white-space:nowrap;will-change:transform}
+#ticker .it{font-size:18px;font-weight:500;padding-right:44px}
+#ticker .it b{font-weight:800;color:#c4271f;margin-right:8px}
+#ticker .it::after{content:'•';color:var(--faint);margin-left:44px;font-weight:700}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 </style>
-<nav class="card" id="dock" aria-label="Shortcuts"></nav>
+<section class="card" id="ticker" aria-label="Headlines">
+  <div class="tag">HEADLINES</div>
+  <div class="view"><div class="run" id="tk-run"><span class="it">Loading headlines…</span></div></div>
+</section>
 </div>
 
 <script>
 (function(){
   var TZ='America/Los_Angeles';
   function $(id){return document.getElementById(id)}
-
-  // ---------- Dock: nine shortcut slots (fill in url, color and glyph later) ----------
-  var APPS=[{},{},{},{},{},{},{},{},{}];
-  $('dock').innerHTML=APPS.map(function(a,i){
-    if(!a.url)return '<span class="app" title="Empty slot '+(i+1)+'">+</span>';
-    return '<a class="app set" href="'+a.url+'" style="background:'+a.color+'" title="'+a.name+'">'+a.glyph+'</a>';
-  }).join('');
 
   // ---------- Analog clock: white face, black hands, orange second hand ----------
   var svg='<circle cx="100" cy="100" r="98" fill="#ffffff"/>';
@@ -285,6 +285,23 @@ body.night #stage,body.night #bg{opacity:.5}
   loadNufc();
   setInterval(loadNufc,15*60*1000);
   setInterval(drawNufc,60*1000);
+
+  // ---------- Ticker: ticker/headlines.json, refreshed every 20 minutes by a GitHub job ----------
+  var tkKey='';
+  function drawTicker(items){
+    var key=JSON.stringify(items);if(key===tkKey)return;tkKey=key;
+    var one=items.map(function(i){return '<span class="it"><b>'+esc(i.source)+'</b>'+esc(i.title)+'</span>'}).join('');
+    var run=$('tk-run');run.style.animation='none';run.innerHTML=one+one; // two copies for a seamless loop
+    var half=run.scrollWidth/2,speed=70; // pixels per second
+    void run.offsetWidth;run.style.animation='tick '+Math.round(half/speed)+'s linear infinite';
+  }
+  function loadTicker(){
+    fetch('ticker/headlines.json?'+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(j){
+      if(j&&j.items&&j.items.length)drawTicker(j.items);
+    }).catch(function(){});
+  }
+  loadTicker();
+  setInterval(loadTicker,10*60*1000);
 
   // ---------- Photos: rotates through photos/index.json, kept up to date by the GitHub sync job ----------
   var photos=[],order=[],pi=0,front='ph-a';
