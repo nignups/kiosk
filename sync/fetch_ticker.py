@@ -100,10 +100,18 @@ elif "Forex" in old:
 
 if not items:
     sys.exit("No headlines found; keeping the previous file")
-new = json.dumps({"items": items}, ensure_ascii=False, indent=1)
-if OUT.exists() and OUT.read_text(encoding="utf-8") == new:
+prev_items = None
+if OUT.exists():
+    try:
+        prev = json.loads(OUT.read_text(encoding="utf-8"))
+        prev_items, prev_updated = prev.get("items"), prev.get("updated")
+    except Exception:
+        prev_updated = None
+if items == prev_items:
     print("No change")
 else:
+    # "updated" records when the ticker's content last changed, in UTC
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text(new, encoding="utf-8")
-    print("Saved")
+    OUT.write_text(json.dumps({"updated": stamp, "items": items}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("Saved, updated", stamp)
