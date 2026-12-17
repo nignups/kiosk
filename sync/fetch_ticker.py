@@ -87,6 +87,22 @@ for name, ways in SOURCES:
     else:
         print(f"{name}: nothing found")
 
+# Forex: dollar to shekel, European Central Bank reference rate (fallback: open.er-api.com)
+rate = None
+for url, path in (("https://api.frankfurter.dev/v1/latest?from=USD&to=ILS", ("rates", "ILS")),
+                  ("https://open.er-api.com/v6/latest/USD", ("rates", "ILS"))):
+    try:
+        data = json.loads(fetch(url))
+        rate = float(data[path[0]][path[1]])
+        break
+    except Exception as exc:
+        print(f"Forex via {url}: {exc}")
+if rate:
+    items.append({"source": "Forex", "title": f"$1 = NIS {rate:.2f}"})
+    print(f"Forex: $1 = NIS {rate:.2f}")
+elif "Forex" in old:
+    items.append(old["Forex"])
+
 if not items:
     sys.exit("No headlines found; keeping the previous file")
 new = json.dumps({"items": items}, ensure_ascii=False, indent=1)
