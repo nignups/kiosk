@@ -65,7 +65,7 @@ body.night #stage,body.night #bg{opacity:.5}
 </style>
 <style>
 #nufc{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);column-gap:16px;align-items:center;padding:16px 22px}
-#nufc .mark{display:block;filter:drop-shadow(0 2px 4px rgba(0,0,0,.2))}
+#nufc .mark{display:block;width:88px;height:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.15))}
 #nufc .col{min-width:0;padding-left:16px;border-left:1px solid var(--line)}
 #nufc .k{font-size:12px;font-weight:600;color:var(--dim);margin-bottom:3px;display:flex;align-items:center;gap:6px}
 #nufc .m{font-size:16px;font-weight:600;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -77,11 +77,7 @@ body.night #stage,body.night #bg{opacity:.5}
 #nufc .W{background:#34c759}#nufc .D{background:#8e8e93}#nufc .L{background:#ff3b30}
 </style>
 <section class="card" id="nufc">
-  <svg class="mark" width="40" height="48" viewBox="0 0 40 48" aria-label="Newcastle United">
-    <defs><clipPath id="shield"><path d="M3 3h34v20c0 12-8 19-17 23C11 42 3 35 3 23z"/></clipPath></defs>
-    <g clip-path="url(#shield)"><rect width="40" height="48" fill="#fff"/><rect x="3" width="6.8" height="48" fill="#111"/><rect x="16.6" width="6.8" height="48" fill="#111"/><rect x="30.2" width="6.8" height="48" fill="#111"/></g>
-    <path d="M3 3h34v20c0 12-8 19-17 23C11 42 3 35 3 23z" fill="none" stroke="#111" stroke-width="2"/>
-  </svg>
+  <img class="mark" src="football/nufc-crest.png" width="88" height="88" alt="Newcastle United">
   <div class="col" id="nu-next"><div class="k">Next game</div><div class="m">–</div></div>
   <div class="col" id="nu-last"><div class="k">Last result</div><div class="m">–</div></div>
 </section>
