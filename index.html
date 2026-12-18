@@ -11,7 +11,7 @@
 <title>Kiosk</title>
 <meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album, today's date with a dark analog clock with a metal bezel and a sweeping orange second hand, world clocks for New York, GMT and Tel Aviv, and a scrolling news ticker with lead headlines from six news sites.">
 <style>
-:root{--ink:#1c1c1e;--dim:rgba(40,40,46,.72);--faint:rgba(60,60,67,.45);--glass:rgba(244,245,247,.78);--edge:rgba(255,255,255,.85);--line:rgba(40,40,46,.18);--red:#ff3b30;--orange:#ff9f0a}
+:root{--ink:#1c1c1e;--dim:rgba(40,40,46,.72);--faint:rgba(60,60,67,.45);--glass:rgba(240,241,244,.86);--edge:rgba(255,255,255,.85);--line:rgba(40,40,46,.18);--red:#ff3b30;--orange:#ff9f0a}
 *{box-sizing:border-box;margin:0}
 html{background:#a6a7ac}
 html,body{height:100%;color:var(--ink);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
@@ -25,7 +25,7 @@ body.night #stage,body.night #bg{opacity:.5}
 #bg svg{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:overlay;opacity:.28}
 
 /* Widgets */
-.card{background:var(--glass);border:1px solid var(--edge);border-radius:28px;-webkit-backdrop-filter:blur(28px) saturate(40%);backdrop-filter:blur(28px) saturate(40%);box-shadow:0 10px 36px rgba(20,22,28,.22),inset 0 1px 0 rgba(255,255,255,.5);padding:22px 24px;overflow:hidden}
+.card{background:var(--glass);border:1px solid var(--edge);border-radius:28px;box-shadow:0 10px 36px rgba(20,22,28,.22),inset 0 1px 0 rgba(255,255,255,.5);padding:22px 24px;overflow:hidden}
 .label{font-size:13px;font-weight:600;letter-spacing:.01em;color:var(--dim)}
 #widgets{flex:1;min-height:0;display:grid;grid-template-columns:var(--lw,minmax(0,1fr)) minmax(0,1fr);grid-template-rows:repeat(12,minmax(0,1fr));column-gap:20px;row-gap:0}
 /* Left: weather 1/3, photo 2/3 (square). Right: clock 1/2, Newcastle 1/4, empty 1/4. Margins make the 20px gaps. */
@@ -107,9 +107,11 @@ body.night #stage,body.night #bg{opacity:.5}
 #clock .wd{font-size:15px;font-weight:600;color:var(--red)}
 #clock .dm{font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.15;white-space:nowrap}
 #clock .dm span{font-weight:300}
-#analog{display:block;height:100%;width:auto;max-height:250px;aspect-ratio:1/1;align-self:center;filter:drop-shadow(0 6px 16px rgba(20,22,28,.35))}
+#analog,#sec{grid-column:2;grid-row:1;display:block;height:100%;width:auto;max-height:250px;aspect-ratio:1/1;align-self:center}
 #analog .city{font-size:9.5px;font-weight:600;fill:#8e8e93;letter-spacing:.12em}
-#s-hand{transform-origin:100px 100px;transform-box:view-box}
+#analog{filter:drop-shadow(0 6px 16px rgba(20,22,28,.35))}
+#sec{position:relative;z-index:1;-webkit-transform:translateZ(0);will-change:transform;pointer-events:none}
+body.night #sec,body.night #ticker .run{-webkit-animation-play-state:paused;animation-play-state:paused}
 @keyframes sweep{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 #world{margin-top:auto}
 #world>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)}
@@ -124,6 +126,7 @@ body.night #stage,body.night #bg{opacity:.5}
     <div id="world"></div>
   </div>
   <svg id="analog" viewBox="0 0 200 200" aria-label="Ventura time"></svg>
+  <svg id="sec" viewBox="0 0 200 200" aria-hidden="true"><rect x="99.3" y="15" width="1.4" height="113" rx=".7" fill="#ff9500"/><circle cx="100" cy="122" r="4.6" fill="#ff9500"/><circle cx="100" cy="100" r="3.4" fill="#ff9500"/><circle cx="100" cy="100" r="1.3" fill="#1c1c1e"/></svg>
 </section>
 
 <style>
@@ -191,18 +194,17 @@ body.night #stage,body.night #bg{opacity:.5}
        '<g id="h-hand"><path d="M96.6 112 L98.3 52 L100 47 L101.7 52 L103.4 112 Z" fill="#fff"/></g>'+
        '<g id="m-hand"><path d="M97.6 115 L99.1 25 L100 20 L100.9 25 L102.4 115 Z" fill="#fff"/></g>'+
        '<circle cx="100" cy="100" r="5.5" fill="#fff"/>'+
-       '<g id="s-hand"><rect x="99.3" y="15" width="1.4" height="113" rx=".7" fill="#ff9500"/><circle cx="100" cy="122" r="4.6" fill="#ff9500"/><circle cx="100" cy="100" r="3.4" fill="#ff9500"/></g>'+
-       '<circle cx="100" cy="100" r="1.3" fill="#1c1c1e"/>';
+       '';
   $('analog').innerHTML=svg;
   var hmsF=new Intl.DateTimeFormat('en-US',{timeZone:TZ,hour:'numeric',minute:'numeric',second:'numeric',hourCycle:'h23'});
-  var hH=$('h-hand'),mH=$('m-hand'),sH=$('s-hand');
+  var hH=$('h-hand'),mH=$('m-hand'),sH=$('sec');
   function tick(){
     var o={};hmsF.formatToParts(new Date()).forEach(function(p){o[p.type]=+p.value});
     var h=o.hour%12,m=o.minute,sec=o.second;
     hH.setAttribute('transform','rotate('+(h*30+m*0.5)+' 100 100)');
     mH.setAttribute('transform','rotate('+(m*6+sec*0.1)+' 100 100)');
   }
-  // The second hand sweeps with a CSS animation (smooth and cheap); re-synced to the clock regularly
+  // The second hand is its own layer, swept by a CSS animation the GPU moves without redrawing the dial; paused at night; re-synced to the clock regularly
   function syncSweep(){
     var o={};hmsF.formatToParts(new Date()).forEach(function(p){o[p.type]=+p.value});
     sH.style.animation='none';void sH.getBoundingClientRect();
