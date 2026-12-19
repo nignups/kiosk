@@ -1,15 +1,15 @@
 {
  "next": {
-  "date": "2026-12-19T12:30Z",
+  "date": "2026-12-26T20:00Z",
   "league": "eng.1",
-  "home": "Brentford",
-  "away": "Newcastle",
-  "homeId": "337",
-  "homeScore": 1,
-  "awayScore": 3,
-  "state": "in",
+  "home": "Newcastle",
+  "away": "Man City",
+  "homeId": "361",
+  "homeScore": null,
+  "awayScore": null,
+  "state": "pre",
   "completed": false,
-  "detail": "53'",
+  "detail": "12/26 - 3:00 PM EST",
   "competition": "Premier League"
  },
  "last": {
