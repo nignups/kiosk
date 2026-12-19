@@ -5,11 +5,11 @@
   "home": "Brentford",
   "away": "Newcastle",
   "homeId": "337",
-  "homeScore": null,
-  "awayScore": null,
-  "state": "pre",
+  "homeScore": 1,
+  "awayScore": 0,
+  "state": "in",
   "completed": false,
-  "detail": "12/19 - 7:30 AM EST",
+  "detail": "19'",
   "competition": "Premier League"
  },
  "last": {
