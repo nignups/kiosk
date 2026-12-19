@@ -13,13 +13,13 @@
   "competition": "Premier League"
  },
  "last": {
-  "date": "2026-12-12T15:00Z",
+  "date": "2026-12-19T12:30Z",
   "league": "eng.1",
-  "home": "Ipswich",
+  "home": "Brentford",
   "away": "Newcastle",
-  "homeId": "373",
-  "homeScore": 0,
-  "awayScore": 3,
+  "homeId": "337",
+  "homeScore": 1,
+  "awayScore": 4,
   "state": "post",
   "completed": true,
   "detail": "FT",
