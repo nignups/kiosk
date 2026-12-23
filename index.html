@@ -178,7 +178,7 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
 </section>
 
 <style>
-/* Buttons: Refresh, News, and two empty slots for later */
+/* Buttons: Refresh, News, Duet (runs the iPad Shortcut named "Duet", which opens the Duet Display app), one empty slot */
 #tbd2{display:flex;align-items:center;padding:12px 14px}
 #tbd2 .apps{flex:1;display:flex;justify-content:space-around;gap:10px}
 #tbd2 .app{flex:1 1 0;max-width:60px;display:block;padding:0;border:0;background:none;font:inherit;color:var(--ink);text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none;transition:transform .15s ease}
@@ -189,12 +189,14 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
 #tbd2 .nm{display:block;margin-top:5px;font-size:11px;font-weight:500;color:var(--dim);white-space:nowrap}
 #tbd2 .refresh{background:linear-gradient(180deg,#5ac8fa,#0a84ff)}
 #tbd2 .news{background:linear-gradient(180deg,#4a4a52,#1c1c1e)}
+#tbd2 .duet{background:linear-gradient(180deg,#34d1bf,#0f8f84)}
+#tbd2 a.app{text-decoration:none}
 #tbd2 .blank .ic{background:rgba(255,255,255,.45);border:1.5px dashed rgba(40,40,46,.28);box-shadow:none}
 </style>
 <section class="card" id="tbd2" aria-label="Buttons"><div class="apps">
   <button class="app" id="bt-refresh" type="button"><span class="ic refresh"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></svg></span><span class="nm">Refresh</span></button>
   <button class="app" id="bt-news" type="button"><span class="ic news"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M7 8.5h10M7 12h4.5M7 15.5h4.5"/><rect x="13.5" y="11.5" width="3.5" height="4.5" fill="#fff" stroke="none"/></svg></span><span class="nm" id="bt-news-nm">News</span></button>
-  <span class="app blank"><span class="ic"></span><span class="nm">&nbsp;</span></span>
+  <a class="app" href="shortcuts://run-shortcut?name=Duet"><span class="ic duet"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="12" height="9" rx="1.5"/><path d="M6 17.5h5M8.5 14v3.5"/><rect x="16" y="7" width="5.5" height="10" rx="1.2"/></svg></span><span class="nm">Duet</span></a>
   <span class="app blank"><span class="ic"></span><span class="nm">&nbsp;</span></span>
 </div></section>
 
