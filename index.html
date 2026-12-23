@@ -123,18 +123,20 @@ body.night #stage,body.night #bg{opacity:.5}
 #news .nhd{display:flex;align-items:flex-end;gap:10px;padding-bottom:7px;border-bottom:3px double rgba(26,26,26,.75);margin-bottom:12px}
 #news .nhd b{font-family:ui-serif,"New York",Georgia,serif;font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1}
 #news .nhd span{margin-left:auto;text-align:right;font-size:10.5px;font-weight:600;line-height:1.35;color:#6b6b70;text-transform:uppercase;letter-spacing:.06em}
-#news .ngrid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));column-gap:0;row-gap:14px}
+#news .ngrid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));column-gap:0;row-gap:16px}
 #news .nempty{grid-column:1/-1;align-self:center;text-align:center;font-size:14px;color:var(--dim)}
-#news .sec{min-height:0;min-width:0;overflow:hidden;display:flex;flex-direction:column;padding:0 12px;border-left:1px solid rgba(26,26,26,.12)}
-#news .sec:nth-child(3n+1){border-left:0;padding-left:0}
-#news .sec:nth-child(3n){padding-right:0}
-#news .sn{flex:none;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding-top:5px;border-top:3px solid currentColor;margin-bottom:7px}
+#news .sec{min-height:0;min-width:0;overflow:hidden;display:flex;flex-direction:column;padding:0 14px;border-left:1px solid rgba(26,26,26,.12)}
+#news .sec.israel{grid-row:1/3}
+#news .sec.israel{border-left:0;padding-left:0}
+#news .sec.uk,#news .sec.nufc{padding-right:0}
+#news .sn{flex:none;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding-top:6px;border-top:3px solid currentColor;margin-bottom:8px}
 #news .t{font-family:ui-serif,"New York",Georgia,serif;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
-#news .lead .t{font-size:17px;font-weight:700;line-height:1.2;-webkit-line-clamp:4}
-#news .it{padding-top:6px;margin-top:6px;border-top:1px solid rgba(26,26,26,.12)}
-#news .it .t{font-size:13.5px;font-weight:500;line-height:1.25;-webkit-line-clamp:2}
-#news .m{font-size:9.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:#8a8a8f;margin-top:3px}
-#news .israel .sn{color:#0b5ed7}#news .mideast .sn{color:#b5651d}#news .uspol .sn{color:#1d3c78}
+#news .lead .t{font-size:19px;font-weight:700;line-height:1.2;-webkit-line-clamp:4}
+#news .it{padding-top:8px;margin-top:8px;border-top:1px solid rgba(26,26,26,.12)}
+#news .it .t{font-size:15.5px;font-weight:500;line-height:1.25;-webkit-line-clamp:3}
+#news .m{font-size:10px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:#9a9a9f;margin-top:3px}
+#news .quiet{font-size:14px;font-style:italic;color:#9a9a9f;font-family:ui-serif,"New York",Georgia,serif}
+#news .israel .sn{color:#0b5ed7}#news .uspol .sn{color:#1d3c78}
 #news .uk .sn{color:#c8102e}#news .football .sn{color:#1a8f3c}#news .nufc .sn{color:#1a1a1a}
 </style>
 
@@ -374,11 +376,13 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
     var nd=new Date(),fmt=function(o,d){return new Intl.DateTimeFormat('en-GB',Object.assign({timeZone:TZ},o)).format(d)};
     $('nw-upd').innerHTML=esc(fmt({weekday:'long',day:'numeric',month:'long'},nd))+(j&&j.updated?'<br>Updated '+fmt({hour:'2-digit',minute:'2-digit',hourCycle:'h23'},new Date(j.updated)):'');
     if(!secs.length){$('nw-grid').innerHTML='<div class="nempty">No headlines yet</div>';return}
-    $('nw-grid').innerHTML=secs.map(function(sec){var it=sec.items||[],a=it[0]||{};
-      var meta=function(i){return '<div class="m">'+esc(i.source||'')+(i.time?' · '+ago(i.time):'')+'</div>'};
+    var fresh=function(i){return i.time&&Date.now()-new Date(i.time)<=2*3600*1000}; // nothing older than 2 hours
+    $('nw-grid').innerHTML=secs.map(function(sec){var it=(sec.items||[]).filter(fresh),n=sec.id==='israel'?5:3,a=it[0];
+      var meta=function(i){return '<div class="m">'+esc(i.source||'')+' · '+ago(i.time)+'</div>'};
       return '<div class="sec '+esc(sec.id)+'"><div class="sn">'+esc(sec.name)+'</div>'+
-        '<div class="lead"><div class="t">'+esc(a.title||'')+'</div>'+meta(a)+'</div>'+
-        it.slice(1,4).map(function(i){return '<div class="it"><div class="t">'+esc(i.title)+'</div>'+meta(i)+'</div>'}).join('')+'</div>';
+        (a?'<div class="lead"><div class="t">'+esc(a.title)+'</div>'+meta(a)+'</div>'+
+          it.slice(1,n).map(function(i){return '<div class="it"><div class="t">'+esc(i.title)+'</div>'+meta(i)+'</div>'}).join('')
+          :'<div class="quiet">Nothing new in the last two hours</div>')+'</div>';
     }).join('');
   }
   var newsData=null;

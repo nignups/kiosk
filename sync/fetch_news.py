@@ -19,7 +19,6 @@ SECTIONS = [
         ("BBC", "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"),
         ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"),
         ("Guardian", "https://www.theguardian.com/world/middleeast/rss"),
-        ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
     ]),
     ("uspol", "US Politics", [
         ("New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"),
@@ -128,12 +127,6 @@ for sid, name, feeds in SECTIONS:
                 seen.add(k)
                 picked.append(i)
         depth += 1
-    # The lead story should carry a picture when one of the picks has it
-    if picked and not picked[0].get("image"):
-        for n, i in enumerate(picked[1:3], 1):
-            if i.get("image"):
-                picked.insert(0, picked.pop(n))
-                break
     taken_links.update(i["link"] for i in picked)
     sections.append({"id": sid, "name": name, "items": picked})
     for i in picked:
