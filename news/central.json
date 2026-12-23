@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23T21:42:34Z",
+ "updated": "2026-12-23T21:54:15Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Ex-Netanyahu aide, embroiled in Bibileaks affair, drops U.K. ambassador bid",
+     "title": "Anti-government rioters set fires, throw stones in southern Israel; 14 minors arrested",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/2026-12-23/ty-article/.premium/ex-netanyahu-aide-embroiled-in-bibileaks-affair-drops-u-k-ambassador-bid/000001a2-a44d-da91-afeb-ecdfa5770000",
-     "time": "2026-12-23T19:51:02Z",
-     "image": "https://img.haarets.co.il/bs/0000019c-2026-d899-af9d-ed7f57e70002/b7/be/7ce1012b40e8986d23faf765a090/452295.jpg?width=108&height=81"
+     "link": "https://www.haaretz.com/israel-news/2026-12-23/ty-article/.premium/right-wing-rioters-set-fires-throw-stones-in-south-israel-14-minors-arrested/000001a2-a49b-de81-a5e2-a59bf9f30000",
+     "time": "2026-12-23T21:44:58Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-a49b-de81-a5e2-a59bfad10000/5a/f7/eacf65894cae898a044abd26f698/whatsapp-image-2026-12-23-at-22-18-20.jpeg?width=108&height=81"
     },
     {
      "title": "Yair Golan tours Jerusalem with police chiefs, stresses freedom of worship ahead of Christmas",
@@ -113,13 +113,49 @@
      "link": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
      "time": "2026-12-23T19:54:29Z",
      "image": "https://i.guim.co.uk/img/media/05cd2466bea4b88f39f4530f5d21cb190750eeaa/0_0_6254_5002/master/6254.jpg?width=700&quality=85&auto=format&fit=max&s=278eae80e7a3145d212ef9de3dcc590d"
+    },
+    {
+     "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T21:39:20Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png"
     }
    ]
   },
   {
    "id": "nufc",
    "name": "Newcastle United",
-   "items": []
+   "items": [
+    {
+     "title": "Five players Newcastle United could target for January transfer to ease 1437 minute burden",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/transfer-news/five-players-newcastle-united-could-35094761",
+     "time": "2026-12-23T19:00:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35095488.ece/ALTERNATES/s615/0_Archie-Brown.jpg"
+    },
+    {
+     "title": "Newcastle latest: Burn could miss Boxing Day match against Man City",
+     "source": "Sky Sports",
+     "link": "https://www.skysports.com/football/live-blog/11678/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+     "time": "2026-12-23T15:00:00Z",
+     "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
+    },
+    {
+     "title": "'Faster than a brown bear' - Barnes and Newcastle's rapid attack",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cm799nvgrx9do?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T18:50:38Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16dd/live/5fc66fe0-fe38-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+     "title": "Brentford 1-4 Newcastle United: Premier League – as it happened",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
+     "time": "2026-12-19T14:41:49Z",
+     "image": "https://i.guim.co.uk/img/media/fd22351dd3bb9b6ea78430777fd59bdf543d39fd/84_8_1623_1298/master/1623.jpg?width=700&quality=85&auto=format&fit=max&s=f1f086250489675455784ae02c4b5985"
+    }
+   ]
   }
  ]
 }
