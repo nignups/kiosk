@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#505156">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album that swipes over to a News page of headlines for Israel, the Middle East, the UK, UK sport, football and Newcastle United, today's date with a dark analog clock with a metal bezel and a sweeping orange second hand, world clocks for New York, GMT and Tel Aviv, and the next three reminders from a Reminders list.">
+<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album that swipes over to a News page of headlines for Israel, the Middle East, the UK, UK sport, football and Newcastle United, today's date with a dark analog clock with a metal bezel and a sweeping orange second hand, world clocks for New York, GMT and Tel Aviv, and buttons to refresh the page and switch to the news.">
 <style>
 :root{--ink:#1c1c1e;--dim:rgba(40,40,46,.72);--faint:rgba(60,60,67,.45);--glass:rgba(240,241,244,.86);--edge:rgba(255,255,255,.85);--line:rgba(40,40,46,.18);--red:#ff3b30;--orange:#ff9f0a}
 *{box-sizing:border-box;margin:0}
@@ -178,22 +178,25 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
 </section>
 
 <style>
-/* Reminders: the next three open reminders in the Haaretz list (reminders/haaretz.json, sent by a Shortcut) */
-#tbd2{padding:12px 16px}
-#tbd2 .hd{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#ff9500;margin-bottom:4px}
-#tbd2 .hd .n{margin-left:auto;font-size:11px;font-weight:500;color:var(--faint)}
-#tbd2 .r{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:8px;align-items:baseline;padding:4px 0;border-top:1px solid var(--line)}
-#tbd2 .r:first-of-type{border-top:0}
-#tbd2 .dot{width:11px;height:11px;border-radius:50%;border:1.5px solid #ff9500;align-self:center}
-#tbd2 .t{font-size:13px;font-weight:600;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#tbd2 .d{grid-column:2;font-size:11px;font-weight:500;color:var(--dim)}
-#tbd2 .d.late{color:var(--red)}
-#tbd2 .none{font-size:13px;font-weight:500;color:var(--dim);padding:6px 0 2px}
+/* Buttons: Refresh, News, and two empty slots for later */
+#tbd2{display:flex;align-items:center;padding:12px 14px}
+#tbd2 .apps{flex:1;display:flex;justify-content:space-around;gap:10px}
+#tbd2 .app{flex:1 1 0;max-width:60px;display:block;padding:0;border:0;background:none;font:inherit;color:var(--ink);text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none;transition:transform .15s ease}
+#tbd2 .app:active{transform:scale(.92)}
+#tbd2 .ic{display:block;position:relative;border-radius:23%;box-shadow:0 3px 10px rgba(20,22,28,.25),inset 0 1px 0 rgba(255,255,255,.3)}
+#tbd2 .ic:before{content:"";display:block;padding-top:100%}
+#tbd2 .ic svg{position:absolute;left:22%;top:22%;width:56%;height:56%}
+#tbd2 .nm{display:block;margin-top:5px;font-size:11px;font-weight:500;color:var(--dim);white-space:nowrap}
+#tbd2 .refresh{background:linear-gradient(180deg,#5ac8fa,#0a84ff)}
+#tbd2 .news{background:linear-gradient(180deg,#4a4a52,#1c1c1e)}
+#tbd2 .blank .ic{background:rgba(255,255,255,.45);border:1.5px dashed rgba(40,40,46,.28);box-shadow:none}
 </style>
-<section class="card" id="tbd2" aria-label="Haaretz reminders">
-  <div class="hd"><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="#ff9500"/><path d="M5 5h6M5 8h6M5 11h4" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg>Haaretz<span class="n" id="rm-n"></span></div>
-  <div id="rm-list"><div class="none">Loading…</div></div>
-</section>
+<section class="card" id="tbd2" aria-label="Buttons"><div class="apps">
+  <button class="app" id="bt-refresh" type="button"><span class="ic refresh"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></svg></span><span class="nm">Refresh</span></button>
+  <button class="app" id="bt-news" type="button"><span class="ic news"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M7 8.5h10M7 12h4.5M7 15.5h4.5"/><rect x="13.5" y="11.5" width="3.5" height="4.5" fill="#fff" stroke="none"/></svg></span><span class="nm" id="bt-news-nm">News</span></button>
+  <span class="app blank"><span class="ic"></span><span class="nm">&nbsp;</span></span>
+  <span class="app blank"><span class="ic"></span><span class="nm">&nbsp;</span></span>
+</div></section>
 
 
 
@@ -358,6 +361,7 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
   var track=$('ph-track'),pane=0,dots=document.querySelectorAll('#photo .dots i'),backT;
   function goPane(n){pane=n;track.style.transform='translateX('+(n?-50:0)+'%)';
     for(var k=0;k<dots.length;k++)dots[k].className=k===n?'on':'';
+    $('bt-news-nm').textContent=n?'Photos':'News';
     clearTimeout(backT);if(n)backT=setTimeout(function(){goPane(0)},3*60*1000);}
   (function(){var x0=null,y0=0,dx=0,w=1,horiz=null,box=$('photo');
     box.addEventListener('touchstart',function(e){var t=e.touches[0];x0=t.clientX;y0=t.clientY;dx=0;horiz=null;w=box.offsetWidth||1},{passive:true});
@@ -369,6 +373,9 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
       if(horiz&&Math.abs(dx)>w*0.18)goPane(dx<0?1:0);else goPane(pane);x0=null},{passive:true});
     box.addEventListener('click',function(){if(!('ontouchstart' in window))goPane(pane?0:1)}); // desktop testing
   })();
+
+  $('bt-news').addEventListener('click',function(){goPane(pane?0:1)});
+  $('bt-refresh').addEventListener('click',function(){document.body.style.opacity='.4';location.replace(location.pathname+'?r='+Date.now())});
 
   // ---------- News Central: news/central.json, refreshed every 30 minutes by a GitHub job ----------
   function ago(iso){if(!iso)return'';var m=Math.round((Date.now()-new Date(iso))/60000);
@@ -396,31 +403,6 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
   setInterval(loadNews,10*60*1000);
   setInterval(function(){if(newsData)drawNews(newsData)},5*60*1000);
 
-  // ---------- Reminders: reminders/haaretz.json, written by a Shortcut from the Reminders app ----------
-  function remDue(iso){
-    if(!iso)return null;var d=new Date(iso);if(isNaN(d))return null;
-    var allDay=!/T\d/.test(iso)||/T00:00(:00)?/.test(iso);
-    var t=allDay?'':' · '+new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(d);
-    var late=allDay?ymdIn(TZ,d)<ymdIn(TZ,new Date()):d<new Date();
-    return {txt:dayLabel(d)+t,late:late};
-  }
-  var rem=null;
-  function drawRem(){
-    if(!rem)return;
-    var all=(rem.items||[]).filter(function(i){return i&&i.title&&!i.done});
-    all.sort(function(a,b){var x=a.due?new Date(a.due).getTime():Infinity,y=b.due?new Date(b.due).getTime():Infinity;return x-y});
-    var top=all.slice(0,3);
-    $('rm-n').textContent=all.length>3?'+'+(all.length-3)+' more':'';
-    $('rm-list').innerHTML=top.length?top.map(function(i){var d=remDue(i.due);
-      return '<div class="r"><span class="dot"></span><div class="t">'+esc(i.title)+'</div>'+(d?'<div class="d'+(d.late?' late':'')+'">'+esc(d.txt)+'</div>':'')+'</div>';
-    }).join(''):'<div class="none">No reminders</div>';
-  }
-  function loadRem(){
-    fetch('reminders/haaretz.json?'+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(j){rem=j;drawRem()}).catch(function(){if(!rem)$('rm-list').innerHTML='<div class="none">Reminders unavailable</div>'});
-  }
-  loadRem();
-  setInterval(loadRem,5*60*1000);
-  setInterval(drawRem,60*1000);
   setInterval(loadNufc,15*60*1000);
   setInterval(drawNufc,60*1000);
 
