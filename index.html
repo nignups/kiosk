@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#505156">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album that swipes over to a News Central page of headlines for Israel, the Middle East, the UK, UK sport, football and Newcastle United, today's date with a dark analog clock with a metal bezel and a sweeping orange second hand, world clocks for New York, GMT and Tel Aviv, and the next three reminders from a Reminders list.">
+<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album that swipes over to a News page of headlines for Israel, the Middle East, the UK, UK sport, football and Newcastle United, today's date with a dark analog clock with a metal bezel and a sweeping orange second hand, world clocks for New York, GMT and Tel Aviv, and the next three reminders from a Reminders list.">
 <style>
 :root{--ink:#1c1c1e;--dim:rgba(40,40,46,.72);--faint:rgba(60,60,67,.45);--glass:rgba(240,241,244,.86);--edge:rgba(255,255,255,.85);--line:rgba(40,40,46,.18);--red:#ff3b30;--orange:#ff9f0a}
 *{box-sizing:border-box;margin:0}
@@ -112,7 +112,7 @@ body.night #stage,body.night #bg{opacity:.5}
   <div class="cap" id="ph-cap"></div>
   </div>
   <div class="slide" id="news">
-    <div class="nhd"><b>News Central</b><span id="nw-upd"></span></div>
+    <div class="nhd"><b>News</b><span id="nw-upd"></span></div>
     <div class="ngrid" id="nw-grid"><div class="nempty">Loading headlines…</div></div>
   </div>
   </div>
@@ -129,11 +129,10 @@ body.night #stage,body.night #bg{opacity:.5}
 #news .sec:nth-child(3n+1){border-left:0;padding-left:0}
 #news .sec:nth-child(3n){padding-right:0}
 #news .sn{flex:none;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding-top:5px;border-top:3px solid currentColor;margin-bottom:7px}
-#news .pic{position:static;opacity:1;transition:none;flex:none;display:block;width:100%;height:84px;object-fit:cover;border-radius:6px;background:#e4e2dd;margin-bottom:6px}
 #news .t{font-family:ui-serif,"New York",Georgia,serif;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
-#news .lead .t{font-size:15px;font-weight:700;line-height:1.2;-webkit-line-clamp:3}
+#news .lead .t{font-size:17px;font-weight:700;line-height:1.2;-webkit-line-clamp:4}
 #news .it{padding-top:6px;margin-top:6px;border-top:1px solid rgba(26,26,26,.12)}
-#news .it .t{font-size:13px;font-weight:500;line-height:1.25;-webkit-line-clamp:2}
+#news .it .t{font-size:13.5px;font-weight:500;line-height:1.25;-webkit-line-clamp:2}
 #news .m{font-size:9.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:#8a8a8f;margin-top:3px}
 #news .israel .sn{color:#0b5ed7}#news .mideast .sn{color:#b5651d}#news .uspol .sn{color:#1d3c78}
 #news .uk .sn{color:#c8102e}#news .football .sn{color:#1a8f3c}#news .nufc .sn{color:#1a1a1a}
@@ -350,7 +349,7 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
   }
   loadNufc();
 
-  // ---------- Photo area: swipe between photos and News Central; back to photos after 3 idle minutes ----------
+  // ---------- Photo area: swipe between photos and News (glance only, nothing is tappable); back to photos after 3 idle minutes ----------
   var track=$('ph-track'),pane=0,dots=document.querySelectorAll('#photo .dots i'),backT;
   function goPane(n){pane=n;track.style.transform='translateX('+(n?-50:0)+'%)';
     for(var k=0;k<dots.length;k++)dots[k].className=k===n?'on':'';
@@ -378,9 +377,8 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
     $('nw-grid').innerHTML=secs.map(function(sec){var it=sec.items||[],a=it[0]||{};
       var meta=function(i){return '<div class="m">'+esc(i.source||'')+(i.time?' · '+ago(i.time):'')+'</div>'};
       return '<div class="sec '+esc(sec.id)+'"><div class="sn">'+esc(sec.name)+'</div>'+
-        (a.image?'<img class="pic" src="'+esc(a.image)+'" alt="" onerror="this.style.display=\'none\'">':'')+
         '<div class="lead"><div class="t">'+esc(a.title||'')+'</div>'+meta(a)+'</div>'+
-        it.slice(1,a.image?3:4).map(function(i){return '<div class="it"><div class="t">'+esc(i.title)+'</div>'+meta(i)+'</div>'}).join('')+'</div>';
+        it.slice(1,4).map(function(i){return '<div class="it"><div class="t">'+esc(i.title)+'</div>'+meta(i)+'</div>'}).join('')+'</div>';
     }).join('');
   }
   var newsData=null;
