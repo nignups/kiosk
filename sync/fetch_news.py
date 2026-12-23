@@ -17,7 +17,6 @@ SECTIONS = [
     ("israel", "Israel", [
         ("Times of Israel", "https://www.timesofisrael.com/feed/"),
         ("Haaretz", "https://www.haaretz.com/srv/haaretz-latest-headlines"),
-        ("Ynetnews", "https://www.ynetnews.com/Integration/StoryRss3089.xml"),
         ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"),
     ]),
     ("mideast", "Middle East", [
@@ -41,7 +40,6 @@ SECTIONS = [
     ("nufc", "Newcastle United", [
         ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/teams/newcastle-united/rss.xml"),
         ("Chronicle", "https://www.chroniclelive.co.uk/all-about/newcastle-united-fc?service=rss"),
-        ("Guardian", "https://www.theguardian.com/football/newcastleunited/rss"),
     ]),
 ]
 

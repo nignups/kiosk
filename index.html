@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#505156">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album, today's date with a dark analog clock with a metal bezel and a sweeping orange second hand, world clocks for New York, GMT and Tel Aviv, and the next three reminders from a Reminders list.">
+<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album that swipes over to a News Central page of headlines for Israel, the Middle East, the UK, UK sport, football and Newcastle United, today's date with a dark analog clock with a metal bezel and a sweeping orange second hand, world clocks for New York, GMT and Tel Aviv, and the next three reminders from a Reminders list.">
 <style>
 :root{--ink:#1c1c1e;--dim:rgba(40,40,46,.72);--faint:rgba(60,60,67,.45);--glass:rgba(240,241,244,.86);--edge:rgba(255,255,255,.85);--line:rgba(40,40,46,.18);--red:#ff3b30;--orange:#ff9f0a}
 *{box-sizing:border-box;margin:0}
@@ -91,6 +91,13 @@ body.night #stage,body.night #bg{opacity:.5}
 </section>
 <style>
 #photo{position:relative;padding:0;background:#d9dbdf}
+/* Two panels, swiped sideways: photos, then News Central */
+#photo .track{position:absolute;top:0;bottom:0;left:0;width:200%;display:flex;transition:transform .45s cubic-bezier(.25,.8,.3,1);will-change:transform}
+#photo .track.drag{transition:none}
+#photo .slide{position:relative;width:50%;height:100%;overflow:hidden}
+#photo .dots{position:absolute;left:50%;bottom:10px;z-index:5;display:flex;gap:7px;padding:5px 8px;border-radius:10px;background:rgba(0,0,0,.25);-webkit-transform:translateX(-50%);transform:translateX(-50%)}
+#photo .dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.45)}
+#photo .dots i.on{background:#fff}
 #photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 2s ease}
 #photo img.show{opacity:1}
 #photo .cap{position:absolute;left:0;right:0;bottom:0;padding:28px 20px 14px;font-size:14px;font-weight:600;color:#fff;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.45));text-shadow:0 1px 6px rgba(0,0,0,.3);opacity:0;transition:opacity 2s ease}
@@ -98,10 +105,38 @@ body.night #stage,body.night #bg{opacity:.5}
 #photo .empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:500;color:var(--dim)}
 </style>
 <section class="card" id="photo">
+  <div class="track" id="ph-track">
+  <div class="slide">
   <div class="empty" id="ph-empty">Photos are syncing…</div>
   <img id="ph-a" alt=""><img id="ph-b" alt="">
   <div class="cap" id="ph-cap"></div>
+  </div>
+  <div class="slide" id="news">
+    <div class="nhd"><b>News Central</b><span id="nw-upd"></span></div>
+    <div class="ngrid" id="nw-grid"><div class="nempty">Loading headlines…</div></div>
+  </div>
+  </div>
+  <div class="dots" aria-hidden="true"><i class="on"></i><i></i></div>
 </section>
+<style>
+#news{background:#eceef1;padding:16px 18px 30px;display:flex;flex-direction:column}
+#news .nhd{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+#news .nhd b{font-size:20px;font-weight:800;letter-spacing:-.02em}
+#news .nhd span{margin-left:auto;font-size:11px;font-weight:500;color:var(--faint)}
+#news .ngrid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));gap:10px}
+#news .nempty{grid-column:1/-1;align-self:center;text-align:center;font-size:14px;color:var(--dim)}
+#news .sec{min-height:0;overflow:hidden;background:#fff;border-radius:16px;padding:10px 12px;box-shadow:0 1px 3px rgba(20,22,28,.08)}
+#news .sn{font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;display:flex;align-items:center;gap:6px}
+#news .sn:before{content:"";width:8px;height:8px;border-radius:2px;background:currentColor}
+#news .lead{display:flex;gap:9px;margin-bottom:5px}
+#news .lead img{flex:none;width:74px;height:50px;object-fit:cover;border-radius:7px;background:#e3e5e8}
+#news .lead .t{font-size:13.5px;font-weight:700;line-height:1.22;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#news .it{padding:4px 0;border-top:1px solid rgba(40,40,46,.1)}
+#news .it .t{font-size:12px;font-weight:500;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#news .m{font-size:10px;font-weight:500;color:var(--faint);margin-top:1px}
+#news .israel .sn{color:#0b5ed7}#news .mideast .sn{color:#b5651d}#news .uk .sn{color:#c8102e}
+#news .sport .sn{color:#1a8f3c}#news .football .sn{color:#6a3fb5}#news .nufc .sn{color:#1c1c1e}
+</style>
 
 
 <style>
@@ -313,6 +348,44 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
     fetch('football/nufc.json?'+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(j){nufc=j;drawNufc()}).catch(function(){});
   }
   loadNufc();
+
+  // ---------- Photo area: swipe between photos and News Central; back to photos after 3 idle minutes ----------
+  var track=$('ph-track'),pane=0,dots=document.querySelectorAll('#photo .dots i'),backT;
+  function goPane(n){pane=n;track.style.transform='translateX('+(n?-50:0)+'%)';
+    for(var k=0;k<dots.length;k++)dots[k].className=k===n?'on':'';
+    clearTimeout(backT);if(n)backT=setTimeout(function(){goPane(0)},3*60*1000);}
+  (function(){var x0=null,y0=0,dx=0,w=1,horiz=null,box=$('photo');
+    box.addEventListener('touchstart',function(e){var t=e.touches[0];x0=t.clientX;y0=t.clientY;dx=0;horiz=null;w=box.offsetWidth||1},{passive:true});
+    box.addEventListener('touchmove',function(e){if(x0===null)return;var t=e.touches[0];dx=t.clientX-x0;
+      if(horiz===null&&(Math.abs(dx)>8||Math.abs(t.clientY-y0)>8))horiz=Math.abs(dx)>Math.abs(t.clientY-y0);
+      if(horiz){e.preventDefault();track.className='track drag';
+        var off=-pane*w+dx;off=Math.max(-w,Math.min(0,off));track.style.transform='translateX('+off/2/w*100+'%)';}},{passive:false});
+    box.addEventListener('touchend',function(){if(x0===null)return;track.className='track';
+      if(horiz&&Math.abs(dx)>w*0.18)goPane(dx<0?1:0);else goPane(pane);x0=null},{passive:true});
+    box.addEventListener('click',function(){if(!('ontouchstart' in window))goPane(pane?0:1)}); // desktop testing
+  })();
+
+  // ---------- News Central: news/central.json, refreshed every 30 minutes by a GitHub job ----------
+  function ago(iso){if(!iso)return'';var m=Math.round((Date.now()-new Date(iso))/60000);
+    return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'}
+  var newsKey='';
+  function drawNews(j){
+    var secs=(j&&j.sections)||[];
+    if(j&&j.updated)$('nw-upd').textContent='Updated '+new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(j.updated));
+    if(!secs.length){$('nw-grid').innerHTML='<div class="nempty">No headlines yet</div>';return}
+    $('nw-grid').innerHTML=secs.map(function(sec){var it=sec.items||[],a=it[0]||{};
+      return '<div class="sec '+esc(sec.id)+'"><div class="sn">'+esc(sec.name)+'</div>'+
+        '<div class="lead">'+(a.image?'<img src="'+esc(a.image)+'" alt="" loading="lazy">':'')+'<div><div class="t">'+esc(a.title||'')+'</div><div class="m">'+esc(a.source||'')+(a.time?' · '+ago(a.time):'')+'</div></div></div>'+
+        it.slice(1,4).map(function(i){return '<div class="it"><div class="t">'+esc(i.title)+'</div><div class="m">'+esc(i.source)+(i.time?' · '+ago(i.time):'')+'</div></div>'}).join('')+'</div>';
+    }).join('');
+  }
+  var newsData=null;
+  function loadNews(){
+    fetch('news/central.json?'+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(j){newsData=j;drawNews(j)}).catch(function(){if(!newsData)$('nw-grid').innerHTML='<div class="nempty">Headlines unavailable</div>'});
+  }
+  loadNews();
+  setInterval(loadNews,10*60*1000);
+  setInterval(function(){if(newsData)drawNews(newsData)},5*60*1000);
 
   // ---------- Reminders: reminders/haaretz.json, written by a Shortcut from the Reminders app ----------
   function remDue(iso){
