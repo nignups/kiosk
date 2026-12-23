@@ -1,13 +1,4 @@
 {
- "updated": "2026-12-23T22:13:40Z",
- "items": [
-  {
-   "title": "Test reminder from setup",
-   "due": "2026-12-24T09:00:00-08:00"
-  },
-  {
-   "title": "Second test, no due date",
-   "due": ""
-  }
- ]
+ "updated": "2026-12-23T22:14:20Z",
+ "items": []
 }
