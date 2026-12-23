@@ -1,0 +1,57 @@
+name: Receive Haaretz reminders from the Shortcut
+
+# The iPhone Shortcut posts the open reminders of the "Haaretz" list here, as lines of
+# "title||due" (due is ISO 8601, or empty). This writes them to reminders/haaretz.json.
+on:
+  repository_dispatch:
+    types: [reminders]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: reminders
+  cancel-in-progress: false
+
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write reminders/haaretz.json
+        env:
+          PAYLOAD: ${{ toJSON(github.event.client_payload) }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib
+          from datetime import datetime, timezone
+          p = json.loads(os.environ.get("PAYLOAD") or "null") or {}
+          text = p.get("list") or ""
+          items = []
+          for line in str(text).replace("\r", "\n").split("\n"):
+              line = line.strip()
+              if not line:
+                  continue
+              title, _, due = line.rpartition("||") if "||" in line else (line, "", "")
+              title, due = title.strip(), due.strip()
+              if title:
+                  items.append({"title": title[:200], "due": due[:40]})
+          out = {"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "items": items}
+          pathlib.Path("reminders").mkdir(exist_ok=True)
+          pathlib.Path("reminders/haaretz.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+          print(len(items), "reminders")
+          PY
+      - name: Commit if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "reminders"
+          git config user.email "reminders@users.noreply.github.com"
+          git add reminders
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update Haaretz reminders"
+          git pull --rebase -q
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
