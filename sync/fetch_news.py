@@ -9,18 +9,15 @@ from datetime import datetime, timezone
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"
 OUT = pathlib.Path("news/central.json")
-PER_SECTION = 5
-MAX_AGE_H = 72  # ignore stories older than this
+PER_SECTION = 8
+MAX_AGE_H = 2  # Simon: no headline more than 2 hours old (the page also re-checks)
 MEDIA = "{http://search.yahoo.com/mrss/}"
 
 SECTIONS = [
-    ("israel", "Israel", [
-        ("Times of Israel", "https://www.timesofisrael.com/feed/"),
+    ("israel", "Israel & Middle East", [
         ("Haaretz", "https://www.haaretz.com/srv/haaretz-latest-headlines"),
-        ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"),
-    ]),
-    ("mideast", "Middle East", [
         ("BBC", "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"),
+        ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"),
         ("Guardian", "https://www.theguardian.com/world/middleeast/rss"),
         ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
     ]),
@@ -93,7 +90,7 @@ def read_feed(source, url):
         d = when(it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date"))
         if not title or len(title) < 12:
             continue
-        if d and (now - d).total_seconds() > MAX_AGE_H * 3600:
+        if not d or (now - d).total_seconds() > MAX_AGE_H * 3600:
             continue
         out.append({"title": title, "source": source, "link": link,
                     "time": d.strftime("%Y-%m-%dT%H:%M:%SZ") if d else None, "image": image(it)})
@@ -137,12 +134,8 @@ for sid, name, feeds in SECTIONS:
             if i.get("image"):
                 picked.insert(0, picked.pop(n))
                 break
-    if picked:
-        taken_links.update(i["link"] for i in picked)
-        sections.append({"id": sid, "name": name, "items": picked})
-    elif sid in old:
-        print(f"{name}: kept previous headlines")
-        sections.append(old[sid])
+    taken_links.update(i["link"] for i in picked)
+    sections.append({"id": sid, "name": name, "items": picked})
     for i in picked:
         print("   ", i["source"], "|", i["title"])
 
