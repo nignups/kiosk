@@ -24,14 +24,15 @@ SECTIONS = [
         ("Guardian", "https://www.theguardian.com/world/middleeast/rss"),
         ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
     ]),
+    ("uspol", "US Politics", [
+        ("New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"),
+        ("Politico", "https://rss.politico.com/politics-news.xml"),
+        ("NPR", "https://feeds.npr.org/1014/rss.xml"),
+    ]),
     ("uk", "UK", [
         ("BBC", "https://feeds.bbci.co.uk/news/uk/rss.xml"),
         ("Guardian", "https://www.theguardian.com/uk-news/rss"),
         ("Sky News", "https://feeds.skynews.com/feeds/rss/uk.xml"),
-    ]),
-    ("sport", "UK Sport", [
-        ("BBC Sport", "https://feeds.bbci.co.uk/sport/rss.xml"),
-        ("Guardian", "https://www.theguardian.com/uk/sport/rss"),
     ]),
     ("football", "Football", [
         ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
@@ -114,8 +115,6 @@ for sid, name, feeds in SECTIONS:
     for source, url in feeds:
         try:
             items = read_feed(source, url)
-            if sid == "sport":  # football has its own sections
-                items = [i for i in items if "/football" not in i["link"]]
             print(f"{name} / {source}: {len(items)} items")
             lists.append(items)
         except Exception as exc:
