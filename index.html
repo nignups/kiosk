@@ -94,7 +94,7 @@ body.night #stage,body.night #bg{opacity:.5}
 /* Two panels, swiped sideways: photos, then News Central */
 #photo .track{position:absolute;top:0;bottom:0;left:0;width:200%;display:flex;transition:transform .45s cubic-bezier(.25,.8,.3,1);will-change:transform}
 #photo .track.drag{transition:none}
-#photo .slide{position:relative;width:50%;height:100%;overflow:hidden}
+#photo .slide{position:relative;flex:none;min-width:0;width:50%;height:100%;overflow:hidden}
 #photo .dots{position:absolute;left:50%;bottom:10px;z-index:5;display:flex;gap:7px;padding:5px 8px;border-radius:10px;background:rgba(0,0,0,.25);-webkit-transform:translateX(-50%);transform:translateX(-50%)}
 #photo .dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.45)}
 #photo .dots i.on{background:#fff}
@@ -119,23 +119,24 @@ body.night #stage,body.night #bg{opacity:.5}
   <div class="dots" aria-hidden="true"><i class="on"></i><i></i></div>
 </section>
 <style>
-#news{background:#eceef1;padding:16px 18px 30px;display:flex;flex-direction:column}
-#news .nhd{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
-#news .nhd b{font-size:20px;font-weight:800;letter-spacing:-.02em}
-#news .nhd span{margin-left:auto;font-size:11px;font-weight:500;color:var(--faint)}
-#news .ngrid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));gap:10px}
+#news{background:#f7f6f3;color:#1a1a1a;padding:16px 20px 30px;display:flex;flex-direction:column}
+#news .nhd{display:flex;align-items:flex-end;gap:10px;padding-bottom:7px;border-bottom:3px double rgba(26,26,26,.75);margin-bottom:12px}
+#news .nhd b{font-family:ui-serif,"New York",Georgia,serif;font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1}
+#news .nhd span{margin-left:auto;text-align:right;font-size:10.5px;font-weight:600;line-height:1.35;color:#6b6b70;text-transform:uppercase;letter-spacing:.06em}
+#news .ngrid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));column-gap:0;row-gap:14px}
 #news .nempty{grid-column:1/-1;align-self:center;text-align:center;font-size:14px;color:var(--dim)}
-#news .sec{min-height:0;overflow:hidden;background:#fff;border-radius:16px;padding:10px 12px;box-shadow:0 1px 3px rgba(20,22,28,.08)}
-#news .sn{font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;display:flex;align-items:center;gap:6px}
-#news .sn:before{content:"";width:8px;height:8px;border-radius:2px;background:currentColor}
-#news .lead{display:flex;gap:9px;margin-bottom:5px}
-#news .lead img{flex:none;width:74px;height:50px;object-fit:cover;border-radius:7px;background:#e3e5e8}
-#news .lead .t{font-size:13.5px;font-weight:700;line-height:1.22;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-#news .it{padding:4px 0;border-top:1px solid rgba(40,40,46,.1)}
-#news .it .t{font-size:12px;font-weight:500;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#news .m{font-size:10px;font-weight:500;color:var(--faint);margin-top:1px}
-#news .israel .sn{color:#0b5ed7}#news .mideast .sn{color:#b5651d}#news .uk .sn{color:#c8102e}
-#news .sport .sn{color:#1a8f3c}#news .football .sn{color:#6a3fb5}#news .nufc .sn{color:#1c1c1e}
+#news .sec{min-height:0;min-width:0;overflow:hidden;display:flex;flex-direction:column;padding:0 12px;border-left:1px solid rgba(26,26,26,.12)}
+#news .sec:nth-child(3n+1){border-left:0;padding-left:0}
+#news .sec:nth-child(3n){padding-right:0}
+#news .sn{flex:none;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding-top:5px;border-top:3px solid currentColor;margin-bottom:7px}
+#news .pic{position:static;opacity:1;transition:none;flex:none;display:block;width:100%;height:84px;object-fit:cover;border-radius:6px;background:#e4e2dd;margin-bottom:6px}
+#news .t{font-family:ui-serif,"New York",Georgia,serif;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+#news .lead .t{font-size:15px;font-weight:700;line-height:1.2;-webkit-line-clamp:3}
+#news .it{padding-top:6px;margin-top:6px;border-top:1px solid rgba(26,26,26,.12)}
+#news .it .t{font-size:13px;font-weight:500;line-height:1.25;-webkit-line-clamp:2}
+#news .m{font-size:9.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:#8a8a8f;margin-top:3px}
+#news .israel .sn{color:#0b5ed7}#news .mideast .sn{color:#b5651d}#news .uspol .sn{color:#1d3c78}
+#news .uk .sn{color:#c8102e}#news .football .sn{color:#1a8f3c}#news .nufc .sn{color:#1a1a1a}
 </style>
 
 
@@ -371,12 +372,15 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
   var newsKey='';
   function drawNews(j){
     var secs=(j&&j.sections)||[];
-    if(j&&j.updated)$('nw-upd').textContent='Updated '+new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(j.updated));
+    var nd=new Date(),fmt=function(o,d){return new Intl.DateTimeFormat('en-GB',Object.assign({timeZone:TZ},o)).format(d)};
+    $('nw-upd').innerHTML=esc(fmt({weekday:'long',day:'numeric',month:'long'},nd))+(j&&j.updated?'<br>Updated '+fmt({hour:'2-digit',minute:'2-digit',hourCycle:'h23'},new Date(j.updated)):'');
     if(!secs.length){$('nw-grid').innerHTML='<div class="nempty">No headlines yet</div>';return}
     $('nw-grid').innerHTML=secs.map(function(sec){var it=sec.items||[],a=it[0]||{};
+      var meta=function(i){return '<div class="m">'+esc(i.source||'')+(i.time?' · '+ago(i.time):'')+'</div>'};
       return '<div class="sec '+esc(sec.id)+'"><div class="sn">'+esc(sec.name)+'</div>'+
-        '<div class="lead">'+(a.image?'<img src="'+esc(a.image)+'" alt="" loading="lazy">':'')+'<div><div class="t">'+esc(a.title||'')+'</div><div class="m">'+esc(a.source||'')+(a.time?' · '+ago(a.time):'')+'</div></div></div>'+
-        it.slice(1,4).map(function(i){return '<div class="it"><div class="t">'+esc(i.title)+'</div><div class="m">'+esc(i.source)+(i.time?' · '+ago(i.time):'')+'</div></div>'}).join('')+'</div>';
+        (a.image?'<img class="pic" src="'+esc(a.image)+'" alt="" onerror="this.style.display=\'none\'">':'')+
+        '<div class="lead"><div class="t">'+esc(a.title||'')+'</div>'+meta(a)+'</div>'+
+        it.slice(1,a.image?3:4).map(function(i){return '<div class="it"><div class="t">'+esc(i.title)+'</div>'+meta(i)+'</div>'}).join('')+'</div>';
     }).join('');
   }
   var newsData=null;
