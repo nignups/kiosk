@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Kiosk">
 <meta name="theme-color" content="#505156">
 <title>Kiosk</title>
-<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album, today's date with a dark analog clock with a metal bezel and a sweeping orange second hand, world clocks for New York, GMT and Tel Aviv, and a scrolling news ticker with lead headlines from six news sites.">
+<meta name="claude:search" content="A full-screen home kiosk for a tablet in landscape, styled like iPadOS widgets: frosted-glass cards over a polished silver metal wallpaper. Shows Ventura weather, Newcastle United's next game and last result, a rotating photo from a shared album, today's date with a dark analog clock with a metal bezel and a sweeping orange second hand, world clocks for New York, GMT and Tel Aviv, and shortcut buttons for Music, Podcasts, BBC Sounds and BBC iPlayer.">
 <style>
 :root{--ink:#1c1c1e;--dim:rgba(40,40,46,.72);--faint:rgba(60,60,67,.45);--glass:rgba(240,241,244,.86);--edge:rgba(255,255,255,.85);--line:rgba(40,40,46,.18);--red:#ff3b30;--orange:#ff9f0a}
 *{box-sizing:border-box;margin:0}
@@ -27,13 +27,14 @@ body.night #stage,body.night #bg{opacity:.5}
 /* Widgets */
 .card{background:var(--glass);border:1px solid var(--edge);border-radius:28px;box-shadow:0 10px 36px rgba(20,22,28,.22),inset 0 1px 0 rgba(255,255,255,.5);padding:22px 24px;overflow:hidden}
 .label{font-size:13px;font-weight:600;letter-spacing:.01em;color:var(--dim)}
-#widgets{flex:1;min-height:0;display:grid;grid-template-columns:var(--lw,minmax(0,1fr)) minmax(0,1fr);grid-template-rows:repeat(12,minmax(0,1fr));column-gap:20px;row-gap:0}
-/* Left: weather 1/3, photo 2/3 (square). Right: clock 1/2, Newcastle 1/4, empty 1/4. Margins make the 20px gaps. */
-#weather{grid-column:1;grid-row:1/5;margin-bottom:10px}
-#photo{grid-column:1;grid-row:5/13;margin-top:10px}
-#clock{grid-column:2;grid-row:1/7;margin-bottom:10px}
-#nufc{grid-column:2;grid-row:7/10;margin:10px 0}
-#tbd2{grid-column:2;grid-row:10/13;margin-top:10px}
+#widgets{flex:1;min-height:0;display:grid;grid-template-columns:var(--lw,minmax(0,2.6fr)) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto auto;gap:16px 20px}
+/* Left: the photo, full height (square, unless that leaves the right column under 260px). Right: clock, weather, Newcastle, shortcuts. */
+#photo{grid-column:1;grid-row:1/5}
+#clock{grid-column:2;grid-row:1}
+#weather{grid-column:2;grid-row:2}
+#nufc{grid-column:2;grid-row:3}
+#tbd2{grid-column:2;grid-row:4}
+.card{border-radius:24px}
 </style>
 </head>
 <body>
@@ -44,14 +45,14 @@ body.night #stage,body.night #bg{opacity:.5}
 <div id="widgets">
 
 <style>
-#weather{display:grid;grid-template-columns:auto auto minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);column-gap:14px;align-items:center;padding:16px 22px}
-#weather .loc{grid-column:1/-1;font-size:15px;font-weight:600;display:flex;align-items:center;gap:5px}
-#weather .temp{font-size:58px;font-weight:200;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+#weather{display:grid;grid-template-columns:auto auto minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:10px;row-gap:4px;align-items:center;padding:12px 16px}
+#weather .loc{grid-column:1/-1;font-size:14px;font-weight:600;display:flex;align-items:center;gap:5px}
+#weather .temp{font-size:42px;font-weight:200;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 #weather .wi{display:block;filter:drop-shadow(0 2px 6px rgba(40,44,52,.35))}
 #weather .info{min-width:0}
-#weather .cond{font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#weather .hl{font-size:14px;font-weight:500;color:var(--dim);margin-top:1px}
-#weather .stats{font-size:13px;font-weight:500;color:var(--dim);margin-top:3px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#weather .cond{font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#weather .hl{font-size:13px;font-weight:500;color:var(--dim);margin-top:1px}
+#weather .stats{grid-column:1/-1;font-size:12px;font-weight:500;color:var(--dim);line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style>
 <section class="card" id="weather">
   <div class="loc">Ventura <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M11 1 1 5.2l4.4 1.4L6.8 11z" fill="#1c1c1e"/></svg></div>
@@ -60,8 +61,8 @@ body.night #stage,body.night #bg{opacity:.5}
   <div class="info">
     <div class="cond" id="w-cond">Loading…</div>
     <div class="hl" id="w-hl"></div>
-    <div class="stats" id="w-stats"></div>
   </div>
+  <div class="stats" id="w-stats"></div>
 </section>
 
 <style>
@@ -69,20 +70,22 @@ body.night #stage,body.night #bg{opacity:.5}
 .ph span{font-size:15px;font-weight:500;color:var(--faint)}
 </style>
 <style>
-#nufc{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);column-gap:16px;align-items:center;padding:16px 22px}
-#nufc .mark{display:block;width:88px;height:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.15))}
-#nufc .col{min-width:0;padding-left:16px;border-left:1px solid var(--line)}
-#nufc .k{font-size:12px;font-weight:600;color:var(--dim);margin-bottom:3px;display:flex;align-items:center;gap:6px}
-#nufc .m{font-size:16px;font-weight:600;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#nufc{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;row-gap:8px;align-items:center;padding:12px 16px}
+#nufc .mark{grid-row:1/3;display:block;width:52px;height:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.15))}
+#nufc .col{min-width:0}
+#nufc #nu-last{padding-top:8px;border-top:1px solid var(--line)}
+#nufc .k{font-size:11px;font-weight:600;color:var(--dim);margin-bottom:3px;display:flex;align-items:center;gap:6px}
+#nufc .m{font-size:14px;font-weight:600;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #nufc .m b{font-weight:800}
 #nufc .sc{font-variant-numeric:tabular-nums;font-weight:800}
-#nufc .w{font-size:13px;font-weight:500;color:var(--dim);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#nufc .w+.w{display:none} /* competition line: no room in the narrow column */
+#nufc .w{font-size:12px;font-weight:500;color:var(--dim);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #nufc .ko{font-variant-numeric:tabular-nums}
 #nufc .res{display:inline-block;min-width:18px;padding:1px 5px;border-radius:5px;font-size:11px;font-weight:800;color:#fff;text-align:center}
 #nufc .W{background:#34c759}#nufc .D{background:#8e8e93}#nufc .L{background:#ff3b30}
 </style>
 <section class="card" id="nufc">
-  <img class="mark" src="football/nufc-crest.png" width="88" height="88" alt="Newcastle United">
+  <img class="mark" src="football/nufc-crest.png" width="52" height="52" alt="Newcastle United">
   <div class="col" id="nu-next"><div class="k">Next game</div><div class="m">–</div></div>
   <div class="col" id="nu-last"><div class="k">Last result</div><div class="m">–</div></div>
 </section>
@@ -102,43 +105,43 @@ body.night #stage,body.night #bg{opacity:.5}
 
 
 <style>
-#clock{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:18px;padding:18px 22px}
-#clock .side{display:flex;flex-direction:column;min-width:0}
-#clock .wd{font-size:15px;font-weight:600;color:var(--red)}
-#clock .dm{font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.15;white-space:nowrap}
+#clock{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;row-gap:8px;padding:14px 16px}
+#clock .top{grid-row:1;min-width:0}
+#clock .wd{font-size:14px;font-weight:600;color:var(--red)}
+#clock .dm{font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.15;white-space:nowrap}
 #clock .dm span{font-weight:300}
-#analog,#sec{grid-column:2;grid-row:1;display:block;height:100%;width:auto;max-height:250px;aspect-ratio:1/1;align-self:center}
+#analog,#sec{grid-column:1;grid-row:2;display:block;height:100%;width:auto;max-width:100%;max-height:230px;min-height:0;aspect-ratio:1/1;justify-self:center;align-self:center}
 #analog .city{font-size:9.5px;font-weight:600;fill:#8e8e93;letter-spacing:.12em}
 #analog{filter:drop-shadow(0 6px 16px rgba(20,22,28,.35))}
 #sec{position:relative;z-index:1;-webkit-transform:translateZ(0);will-change:transform;pointer-events:none}
-body.night #sec,body.night #ticker .run{-webkit-animation-play-state:paused;animation-play-state:paused}
+body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
 @keyframes sweep{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-#world{margin-top:auto}
-#world>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)}
-#world .city{font-size:14px;font-weight:600}
-#world .time{font-size:24px;font-weight:300;letter-spacing:-.01em;font-variant-numeric:tabular-nums;grid-row:1/3;grid-column:2;align-self:center}
-#world .rel{font-size:11px;font-weight:500;color:var(--dim)}
+#world{grid-row:3}
+#world>div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:6px;align-items:baseline;padding:3px 0;border-top:1px solid var(--line)}
+#world .city{font-size:13px;font-weight:600}
+#world .time{font-size:19px;font-weight:300;letter-spacing:-.01em;font-variant-numeric:tabular-nums;grid-row:1;grid-column:3}
+#world .rel{grid-row:1;grid-column:2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10.5px;font-weight:500;color:var(--dim)}
 </style>
 <section class="card" id="clock">
-  <div class="side">
+  <div class="top">
     <div class="wd" id="d-wd"></div>
     <div class="dm" id="d-dm"></div>
-    <div id="world"></div>
   </div>
+  <div id="world"></div>
   <svg id="analog" viewBox="0 0 200 200" aria-label="Ventura time"></svg>
   <svg id="sec" viewBox="0 0 200 200" aria-hidden="true"><rect x="99.3" y="15" width="1.4" height="113" rx=".7" fill="#ff9500"/><circle cx="100" cy="122" r="4.6" fill="#ff9500"/><circle cx="100" cy="100" r="3.4" fill="#ff9500"/><circle cx="100" cy="100" r="1.3" fill="#1c1c1e"/></svg>
 </section>
 
 <style>
-/* Shortcuts: four app buttons in one row, sized to the card (icon max 72px) */
-#tbd2{display:flex;align-items:center;padding:12px 22px}
-#tbd2 .apps{flex:1;display:flex;justify-content:center;gap:32px}
-#tbd2 .app{flex:1 1 0;max-width:72px;display:block;text-decoration:none;color:var(--ink);text-align:center;transition:transform .15s ease}
+/* Shortcuts: four app buttons in one row, sized to the card (icon max 60px) */
+#tbd2{display:flex;align-items:center;padding:12px 14px}
+#tbd2 .apps{flex:1;display:flex;justify-content:space-around;gap:10px}
+#tbd2 .app{flex:1 1 0;max-width:60px;display:block;text-decoration:none;color:var(--ink);text-align:center;transition:transform .15s ease}
 #tbd2 .app:active{transform:scale(.92)}
 #tbd2 .ic{display:block;position:relative;border-radius:23%;box-shadow:0 3px 10px rgba(20,22,28,.25),inset 0 1px 0 rgba(255,255,255,.3)}
 #tbd2 .ic:before{content:"";display:block;padding-top:100%}
 #tbd2 .ic svg{position:absolute;left:20%;top:20%;width:60%;height:60%}
-#tbd2 .nm{display:block;margin-top:6px;font-size:12px;font-weight:500;color:var(--dim);white-space:nowrap}
+#tbd2 .nm{display:block;margin-top:5px;font-size:11px;font-weight:500;color:var(--dim);white-space:nowrap}
 #tbd2 .music{background:linear-gradient(180deg,#ff5e73,#fa233b)}
 #tbd2 .pods{background:linear-gradient(180deg,#d56efc,#8a3ff7)}
 #tbd2 .sounds{background:linear-gradient(180deg,#ff8a2b,#f04e0b)}
@@ -147,29 +150,14 @@ body.night #sec,body.night #ticker .run{-webkit-animation-play-state:paused;anim
 <section class="card" id="tbd2" aria-label="Shortcuts"><div class="apps">
   <a class="app" href="music://"><span class="ic music"><svg viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" d="M9.2 17.5V6.4l9.8-2.2v11.3"/><ellipse cx="6.6" cy="17.6" rx="2.7" ry="2.3" fill="#fff"/><ellipse cx="16.4" cy="15.6" rx="2.7" ry="2.3" fill="#fff"/></svg></span><span class="nm">Music</span></a>
   <a class="app" href="podcasts://"><span class="ic pods"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"><path d="M7.2 16.8a7 7 0 1 1 9.6 0"/><path d="M9.4 13.9a3.6 3.6 0 1 1 5.2 0"/><circle cx="12" cy="11" r="1.4" fill="#fff" stroke="none"/><path d="M12 14.2v6" stroke-width="2.4"/></svg></span><span class="nm">Podcasts</span></a>
-  <a class="app" href="https://www.bbc.co.uk/sounds"><span class="ic sounds"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10.5v3"/></svg></span><span class="nm">BBC Sounds</span></a>
-  <a class="app" href="https://www.bbc.co.uk/iplayer"><span class="ic iplayer"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8.5 5.5v13l10.5-6.5z"/></svg></span><span class="nm">BBC iPlayer</span></a>
+  <a class="app" href="https://www.bbc.co.uk/sounds"><span class="ic sounds"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10.5v3"/></svg></span><span class="nm">Sounds</span></a>
+  <a class="app" href="https://www.bbc.co.uk/iplayer"><span class="ic iplayer"><svg viewBox="0 0 24 24"><path fill="#fff" d="M8.5 5.5v13l10.5-6.5z"/></svg></span><span class="nm">iPlayer</span></a>
 </div></section>
 
 
 
 </div>
 
-<style>
-#ticker{display:flex;align-items:stretch;padding:0;border-radius:20px;height:58px;flex:none}
-#ticker .tag{flex:none;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 18px;background:#ff3b30;color:#fff;font-size:14px;font-weight:800;letter-spacing:.04em;border-radius:20px 0 0 20px}
-#ticker .tag small{font-size:11px;font-weight:600;letter-spacing:0;opacity:.9;margin-top:1px;font-variant-numeric:tabular-nums}
-#ticker .view{flex:1;min-width:0;overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
-#ticker .run{position:absolute;top:0;bottom:0;left:0;display:flex;align-items:center;white-space:nowrap;will-change:transform}
-#ticker .it{font-size:18px;font-weight:500;padding-right:44px}
-#ticker .it b{font-weight:800;color:#c4271f;margin-right:8px}
-#ticker .it::after{content:'•';color:var(--faint);margin-left:44px;font-weight:700}
-@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-</style>
-<section class="card" id="ticker" aria-label="Headlines">
-  <div class="tag"><span>HEADLINES</span><small id="tk-upd"></small></div>
-  <div class="view"><div class="run" id="tk-run"><span class="it">Loading headlines…</span></div></div>
-</section>
 </div>
 
 <script>
@@ -277,11 +265,11 @@ body.night #sec,body.night #ticker .run{-webkit-animation-play-state:paused;anim
   function loadWeather(){
     fetch(WX,{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(w){
       var c=w.current,d=w.daily;
-      $('w-icon').innerHTML=icon(c.weather_code,c.is_day!==0,58);
+      $('w-icon').innerHTML=icon(c.weather_code,c.is_day!==0,44);
       $('w-temp').textContent=Math.round(c.temperature_2m)+'°';
       $('w-cond').textContent=CODES[c.weather_code]||'';
       $('w-hl').textContent='H:'+Math.round(d.temperature_2m_max[0])+'°  L:'+Math.round(d.temperature_2m_min[0])+'°';
-      $('w-stats').innerHTML='Feels like '+Math.round(c.apparent_temperature)+'° · Humidity '+Math.round(c.relative_humidity_2m)+'%<br>Wind '+compass(c.wind_direction_10m)+' '+Math.round(c.wind_speed_10m)+' km/h<br>Sunset '+d.sunset[0].slice(11,16);
+      $('w-stats').innerHTML='Feels '+Math.round(c.apparent_temperature)+'° · Humidity '+Math.round(c.relative_humidity_2m)+'%<br>Wind '+compass(c.wind_direction_10m)+' '+Math.round(c.wind_speed_10m)+' km/h · Sunset '+d.sunset[0].slice(11,16);
       lastOk=Date.now();
     }).catch(function(){if(!lastOk)$('w-cond').textContent='Weather unavailable'});
   }
@@ -325,24 +313,6 @@ body.night #sec,body.night #ticker .run{-webkit-animation-play-state:paused;anim
   setInterval(loadNufc,15*60*1000);
   setInterval(drawNufc,60*1000);
 
-  // ---------- Ticker: ticker/headlines.json, refreshed every 20 minutes by a GitHub job ----------
-  var tkKey='';
-  function drawTicker(items){
-    var key=JSON.stringify(items);if(key===tkKey)return;tkKey=key;
-    var one=items.map(function(i){return '<span class="it"><b>'+esc(i.source)+'</b>'+esc(i.title)+'</span>'}).join('');
-    var run=$('tk-run');run.style.animation='none';run.innerHTML=one+one; // two copies for a seamless loop
-    var half=run.scrollWidth/2,speed=70; // pixels per second
-    void run.offsetWidth;run.style.animation='tick '+Math.round(half/speed)+'s linear infinite';
-  }
-  function loadTicker(){
-    fetch('ticker/headlines.json?'+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(j){
-      if(j&&j.items&&j.items.length)drawTicker(j.items);
-      if(j&&j.updated){var u=new Date(j.updated);
-        $('tk-upd').textContent='Updated '+(ymdIn(TZ,u)===ymdIn(TZ,new Date())?'':new Intl.DateTimeFormat('en-GB',{timeZone:TZ,day:'numeric',month:'short'}).format(u)+' ')+new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(u);}
-    }).catch(function(){});
-  }
-  loadTicker();
-  setInterval(loadTicker,10*60*1000);
 
   // ---------- Photos: rotates through photos/index.json, kept up to date by the GitHub sync job ----------
   var photos=[],order=[],pi=0,front='ph-a';
@@ -374,7 +344,7 @@ body.night #sec,body.night #ticker .run{-webkit-animation-play-state:paused;anim
   setInterval(function(){if(!photos.length)loadPhotos()},60*1000); // while empty, check every minute
 
   // ---------- Keep the photo card square: the left column is as wide as the photo card is tall ----------
-  function squarePhoto(){var h=$('photo').getBoundingClientRect().height;if(h>0)$('widgets').style.setProperty('--lw',Math.round(h)+'px')}
+  function squarePhoto(){var w=$('widgets').getBoundingClientRect(),h=w.height;if(h>0)$('widgets').style.setProperty('--lw',Math.round(Math.min(h,w.width-20-260))+'px')}
   squarePhoto();window.addEventListener('resize',squarePhoto);window.addEventListener('orientationchange',function(){setTimeout(squarePhoto,300)});
 
   // ---------- Manual refresh: press and hold anywhere for 1.5 seconds ----------
