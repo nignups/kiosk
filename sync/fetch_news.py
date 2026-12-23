@@ -36,7 +36,9 @@ SECTIONS = [
     ]),
     ("nufc", "Newcastle United", [
         ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/teams/newcastle-united/rss.xml"),
+        ("Guardian", "https://www.theguardian.com/football/newcastleunited/rss"),
         ("Chronicle", "https://www.chroniclelive.co.uk/all-about/newcastle-united-fc?service=rss"),
+        ("Sky Sports", "https://www.skysports.com/rss/11678"),
     ]),
 ]
 
@@ -79,7 +81,8 @@ def image(it):
             best = e.get("url")
     return best
 
-def read_feed(source, url):
+def read_feed(source, url, max_age_h=None):
+    max_age_h = MAX_AGE_H if max_age_h is None else max_age_h
     root = ET.fromstring(fetch(url))
     now = datetime.now(timezone.utc)
     out = []
@@ -89,7 +92,7 @@ def read_feed(source, url):
         d = when(it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date"))
         if not title or len(title) < 12:
             continue
-        if not d or (now - d).total_seconds() > MAX_AGE_H * 3600:
+        if not d or (now - d).total_seconds() > max_age_h * 3600:
             continue
         out.append({"title": title, "source": source, "link": link,
                     "time": d.strftime("%Y-%m-%dT%H:%M:%SZ") if d else None, "image": image(it)})
@@ -105,8 +108,43 @@ if OUT.exists():
     except Exception:
         pass
 
+def nufc_section(name, feeds):
+    """Newcastle is the exception to the 2-hour rule (Simon): every story from the last
+    2 hours, plus the latest story from each source that has nothing that recent."""
+    now = datetime.now(timezone.utc)
+    fresh, fallback, seen = [], [], set()
+    for source, url in feeds:
+        try:
+            items = read_feed(source, url, max_age_h=24 * 30)
+        except Exception as exc:
+            print(f"{name} / {source}: {exc}")
+            continue
+        # Skip general roundups that are only tagged Newcastle (e.g. Guardian "10 talking points")
+        items = [i for i in items if re.search(r"newcastle|magpies|nufc|st james", i["title"], re.I)]
+        items.sort(key=lambda i: i["time"], reverse=True)
+        print(f"{name} / {source}: {len(items)} items")
+        got_fresh = False
+        for i in items:
+            k = key(i["title"])
+            if k in seen:
+                continue
+            age_h = (now - datetime.fromisoformat(i["time"].replace("Z", "+00:00"))).total_seconds() / 3600
+            if age_h <= MAX_AGE_H:
+                fresh.append(i); seen.add(k); got_fresh = True
+        if not got_fresh and items and key(items[0]["title"]) not in seen:
+            fallback.append(items[0]); seen.add(key(items[0]["title"]))
+    fresh.sort(key=lambda i: i["time"], reverse=True)
+    fallback.sort(key=lambda i: i["time"], reverse=True)
+    return (fresh + fallback)[:PER_SECTION]
+
 sections, taken_links = [], set()
 for sid, name, feeds in SECTIONS:
+    if sid == "nufc":
+        picked = nufc_section(name, feeds)
+        sections.append({"id": sid, "name": name, "items": picked})
+        for i in picked:
+            print("   ", i["source"], "|", i["time"], "|", i["title"])
+        continue
     lists = []
     for source, url in feeds:
         try:

@@ -135,6 +135,8 @@ body.night #stage,body.night #bg{opacity:.5}
 #news .it{padding-top:8px;margin-top:8px;border-top:1px solid rgba(26,26,26,.12)}
 #news .it .t{font-size:15.5px;font-weight:500;line-height:1.25;-webkit-line-clamp:3}
 #news .m{font-size:10px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:#9a9a9f;margin-top:3px}
+#news .nufc .it .t{-webkit-line-clamp:2}
+#news .nufc .lead .t{-webkit-line-clamp:3}
 #news .quiet{font-size:14px;font-style:italic;color:#9a9a9f;font-family:ui-serif,"New York",Georgia,serif}
 #news .israel .sn{color:#0b5ed7}#news .uspol .sn{color:#1d3c78}
 #news .uk .sn{color:#c8102e}#news .football .sn{color:#1a8f3c}#news .nufc .sn{color:#1a1a1a}
@@ -377,7 +379,7 @@ body.night #sec{-webkit-animation-play-state:paused;animation-play-state:paused}
     $('nw-upd').innerHTML=esc(fmt({weekday:'long',day:'numeric',month:'long'},nd))+(j&&j.updated?'<br>Updated '+fmt({hour:'2-digit',minute:'2-digit',hourCycle:'h23'},new Date(j.updated)):'');
     if(!secs.length){$('nw-grid').innerHTML='<div class="nempty">No headlines yet</div>';return}
     var fresh=function(i){return i.time&&Date.now()-new Date(i.time)<=2*3600*1000}; // nothing older than 2 hours
-    $('nw-grid').innerHTML=secs.map(function(sec){var it=(sec.items||[]).filter(fresh),n=sec.id==='israel'?5:3,a=it[0];
+    $('nw-grid').innerHTML=secs.map(function(sec){var nufc=sec.id==='nufc',it=nufc?(sec.items||[]):(sec.items||[]).filter(fresh),n=sec.id==='israel'?5:(nufc?4:3),a=it[0]; // Newcastle: always the latest from each source
       var meta=function(i){return '<div class="m">'+esc(i.source||'')+' · '+ago(i.time)+'</div>'};
       return '<div class="sec '+esc(sec.id)+'"><div class="sn">'+esc(sec.name)+'</div>'+
         (a?'<div class="lead"><div class="t">'+esc(a.title)+'</div>'+meta(a)+'</div>'+
