@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:09:00Z",
+ "updated": "2026-12-23T21:14:12Z",
  "sections": [
   {
    "id": "israel",
@@ -61,10 +61,10 @@
      "image": "https://i.guim.co.uk/img/media/cc1513c08ef3bcfafa90cb38ba82d0c7e6ef0e7e/333_0_3334_2667/master/3334.jpg?width=700&quality=85&auto=format&fit=max&s=c4ffa15a846fdb48b0dac0829e3962a5"
     },
     {
-     "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+     "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
      "source": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-     "time": "2026-12-23T20:42:49Z",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+     "time": "2026-12-23T20:45:07Z",
      "image": null
     },
     {
@@ -80,6 +80,47 @@
      "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
      "time": "2026-12-23T14:22:17Z",
      "image": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/164_70_1288_1030/master/1288.jpg?width=700&quality=85&auto=format&fit=max&s=872602ae3d39f5567b6f21af7c80e4fe"
+    }
+   ]
+  },
+  {
+   "id": "uspol",
+   "name": "US Politics",
+   "items": [
+    {
+     "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
+     "time": "2026-12-23T20:24:42Z",
+     "image": "https://static01.nyt.com/images/2026/12/23/us/23pol-rubio-vance/23pol-rubio-vance-mediumSquareAt3X.png"
+    },
+    {
+     "title": "‘Lawfare’ is coming",
+     "source": "Politico",
+     "link": "https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005",
+     "time": "2026-12-23T10:45:00Z",
+     "image": null
+    },
+    {
+     "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+     "time": "2026-12-23T15:15:40Z",
+     "image": null
+    },
+    {
+     "title": "Trump’s Hunt for Immigrant Voter Fraud Slows After Election",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html",
+     "time": "2026-12-23T19:16:08Z",
+     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-noncitizen-voters-kpqb/23dc-noncitizen-voters-kpqb-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "The electoral weakness Buttigieg is working to shore up",
+     "source": "Politico",
+     "link": "https://www.politico.com/news/2026/12/22/buttigieg-south-carolina-president-2028-01224483",
+     "time": "2026-12-22T19:19:30Z",
+     "image": "https://static.politico.com/c9/b3/090ae7604d849d66a66ff57d2d7d/https-delivery-gettyimages.com/downloads/2244163426"
     }
    ]
   },
@@ -121,47 +162,6 @@
      "link": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
      "time": "2026-12-23T19:08:16Z",
      "image": "https://i.guim.co.uk/img/media/fabad740b465768cfbe11c0c6f31620356c832fb/553_0_4878_3903/master/4878.jpg?width=700&quality=85&auto=format&fit=max&s=483a9f1b90297c649a4519c32e65c2d2"
-    }
-   ]
-  },
-  {
-   "id": "sport",
-   "name": "UK Sport",
-   "items": [
-    {
-     "title": "Doumbe charges Paul at chaotic weigh-in",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T17:53:47Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed03/live/6992b160-fef5-11f1-b2da-2b3f653cd9b4.jpg"
-    },
-    {
-     "title": "Ollie Robinson says England are a stronger team without Stokes in bowling lineup",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/sport/2026/dec/23/ollie-robinson-england-stronger-team-without-ben-stokes-cricket",
-     "time": "2026-12-23T15:00:35Z",
-     "image": "https://i.guim.co.uk/img/media/53e34220dbdc0e98f89854f4f18c0759920522c7/23_0_2056_1645/master/2056.jpg?width=700&quality=85&auto=format&fit=max&s=9ecef7aad28954640e451f99a8a350f0"
-    },
-    {
-     "title": "Firefighter & guide-dog raiser Soutar battles through",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T17:24:29Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b11/live/aa650050-fef3-11f1-b2da-2b3f653cd9b4.jpg"
-    },
-    {
-     "title": "Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
-     "time": "2026-12-23T08:00:27Z",
-     "image": "https://i.guim.co.uk/img/media/f71942d519e625bf77c80f1572737ef4d7983250/196_1306_3486_2789/master/3486.jpg?width=700&quality=85&auto=format&fit=max&s=917857a2ab8edfe4da363fb20bfc2ace"
-    },
-    {
-     "title": "Will Tour's super grand depart spark new golden era in UK?",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T12:07:40Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f365/live/60e1f410-fd5e-11f1-bba1-1dc7aaef0ea9.jpg"
     }
    ]
   },
