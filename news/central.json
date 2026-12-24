@@ -1,37 +1,30 @@
 {
- "updated": "2026-12-23T21:54:15Z",
+ "updated": "2026-12-24T01:44:49Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Anti-government rioters set fires, throw stones in southern Israel; 14 minors arrested",
+     "title": "Trump won't give Israel a free hand. That could be Eisenkot's opportunity",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/2026-12-23/ty-article/.premium/right-wing-rioters-set-fires-throw-stones-in-south-israel-14-minors-arrested/000001a2-a49b-de81-a5e2-a59bf9f30000",
-     "time": "2026-12-23T21:44:58Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-a49b-de81-a5e2-a59bfad10000/5a/f7/eacf65894cae898a044abd26f698/whatsapp-image-2026-12-23-at-22-18-20.jpeg?width=108&height=81"
+     "link": "https://www.haaretz.com/middle-east-news/2026-12-24/ty-article/.premium/trump-wont-give-israel-a-free-hand-that-could-be-eisenkots-opportunity/000001a2-a4d9-dcd0-adbf-bcddc25a0000",
+     "time": "2026-12-24T01:36:43Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-9fd6-dcd0-adbf-9fd73e250000/4a/b9/6ec9ea0a4edda24dc020eecb4b4b/570334.jpg?width=108&height=81"
     },
     {
-     "title": "Yair Golan tours Jerusalem with police chiefs, stresses freedom of worship ahead of Christmas",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919180",
-     "time": "2026-12-23T20:38:01Z",
-     "image": null
+     "title": "Two Palestinian detainees show the depths to which Israel has sunk",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/opinion/editorial/2026-12-24/ty-article-opinion/two-palestinian-detainees-show-the-depths-to-which-israel-has-sunk/000001a2-a4ca-da8c-a9e3-fefe883d0000",
+     "time": "2026-12-24T01:36:34Z",
+     "image": "https://img.haarets.co.il/bs/000001a1-f408-d175-abf5-fe3c0a890000/f4/68/52a146fd4822bd4153961d1feaf1/226052.jpg?width=108&height=81"
     },
     {
-     "title": "Police arrest 14 in Ofakim, including minors, after protesters throw rocks at officers, block roads",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919188",
-     "time": "2026-12-23T20:35:06Z",
-     "image": null
-    },
-    {
-     "title": "Sense of solidarity between Israelis returned to pre-Oct. 7 levels in 2026, IDI report finds",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919171",
-     "time": "2026-12-23T20:08:23Z",
-     "image": null
+     "title": "Israel can't promise human rights in English and abuse Palestinian prisoners",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/opinion/2026-12-24/ty-article-opinion/.premium/israel-cant-promise-human-rights-in-english-and-abuse-palestinian-prisoners/000001a2-a451-da91-afeb-ecdfe07a0000",
+     "time": "2026-12-23T23:54:38Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-a486-dcd0-adbf-bc9792760000/25/d4/1bfa47c04222904d197060044383/559699.jpg?width=108&height=81"
     }
    ]
   },
@@ -40,25 +33,18 @@
    "name": "US Politics",
    "items": [
     {
-     "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
-     "time": "2026-12-23T20:24:42Z",
-     "image": "https://static01.nyt.com/images/2026/12/23/us/23pol-rubio-vance/23pol-rubio-vance-mediumSquareAt3X.png"
-    },
-    {
      "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
      "source": "New York Times",
      "link": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-     "time": "2026-12-23T20:50:49Z",
+     "time": "2026-12-24T00:05:57Z",
      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-somalis-photo-hqjg/23dc-somalis-photo-hqjg-mediumSquareAt3X.jpg"
     },
     {
-     "title": "Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+     "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
      "source": "New York Times",
      "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-     "time": "2026-12-23T20:57:06Z",
-     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-farm-bill-photo-pgvh/23dc-farm-bill-photo-pgvh-mediumSquareAt3X.jpg"
+     "time": "2026-12-24T00:10:13Z",
+     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23evening-nl-farm-bill-pgvh/23evening-nl-farm-bill-pgvh-mediumSquareAt3X.jpg"
     }
    ]
   },
@@ -67,61 +53,46 @@
    "name": "UK",
    "items": [
     {
-     "title": "Lord offers £50k for ex-minister's stolen medals",
+     "title": "Drone restrictions introduced at over 150 UK defence sites",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T20:04:41Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png"
+     "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T00:00:08Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg"
     },
     {
-     "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation",
+     "title": "Burnham puts homelessness pledge at heart of first Christmas message",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
-     "time": "2026-12-23T20:00:41Z",
-     "image": "https://i.guim.co.uk/img/media/6546d8fcca76f6d283a52b83329cffda70d4ba7f/903_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=42f95f3066750bb1c23013e4e3b39902"
+     "link": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
+     "time": "2026-12-24T00:01:46Z",
+     "image": "https://i.guim.co.uk/img/media/ef16d1afec48a6b4f1d3aeeab40207a4bbb1bae7/17_0_4163_3333/master/4163.jpg?width=700&quality=85&auto=format&fit=max&s=960a95ec7d20a0131476df16377f54ea"
     },
     {
-     "title": "BBC appeals to UN against Iran after being called 'military target'",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T20:17:22Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg"
+     "title": "'Anti-drone zones' declared for more than 150 UK defence sites",
+     "source": "Sky News",
+     "link": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064",
+     "time": "2026-12-24T00:01:00Z",
+     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-drone-defence_7440516.jpg?20261223124544"
     },
     {
-     "title": "Student denies charge over World Cup horn honking",
+     "title": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c6reezd5rw4jo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T20:09:19Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86dd/live/555e9d70-fef6-11f1-b2da-2b3f653cd9b4.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T01:26:32Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+     "title": "The Papers: 'A fistful of memories and 'Have more babies'",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cm1jjr0825w9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T00:56:26Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07f5/live/193cd610-ff2b-11f1-b462-6bbda1ac84cb.jpg"
     }
    ]
   },
   {
    "id": "football",
    "name": "Football",
-   "items": [
-    {
-     "title": "West Brom 'great escape' hero Hoult dies aged 54",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T21:14:42Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg"
-    },
-    {
-     "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-     "time": "2026-12-23T19:54:29Z",
-     "image": "https://i.guim.co.uk/img/media/05cd2466bea4b88f39f4530f5d21cb190750eeaa/0_0_6254_5002/master/6254.jpg?width=700&quality=85&auto=format&fit=max&s=278eae80e7a3145d212ef9de3dcc590d"
-    },
-    {
-     "title": "Man Utd push for January Nunez deal - Thursday's gossip",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T21:39:20Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png"
-    }
-   ]
+   "items": []
   },
   {
    "id": "nufc",
