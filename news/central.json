@@ -1,109 +1,116 @@
 {
- "updated": "2026-12-24T01:44:49Z",
+ "updated": "2026-12-24T08:34:14Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Trump won't give Israel a free hand. That could be Eisenkot's opportunity",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/middle-east-news/2026-12-24/ty-article/.premium/trump-wont-give-israel-a-free-hand-that-could-be-eisenkots-opportunity/000001a2-a4d9-dcd0-adbf-bcddc25a0000",
-     "time": "2026-12-24T01:36:43Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-9fd6-dcd0-adbf-9fd73e250000/4a/b9/6ec9ea0a4edda24dc020eecb4b4b/570334.jpg?width=108&height=81"
+     "title": "Child welfare council calls for urgent action over youth violence at protests",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/article-919217",
+     "time": "2026-12-24T08:29:41Z",
+     "image": null
     },
     {
-     "title": "Two Palestinian detainees show the depths to which Israel has sunk",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/opinion/editorial/2026-12-24/ty-article-opinion/two-palestinian-detainees-show-the-depths-to-which-israel-has-sunk/000001a2-a4ca-da8c-a9e3-fefe883d0000",
-     "time": "2026-12-24T01:36:34Z",
-     "image": "https://img.haarets.co.il/bs/000001a1-f408-d175-abf5-fe3c0a890000/f4/68/52a146fd4822bd4153961d1feaf1/226052.jpg?width=108&height=81"
+     "title": "The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/commentisfree/2026/dec/24/the-best-year-umm-kulthum-cairo-1959",
+     "time": "2026-12-24T07:00:58Z",
+     "image": "https://i.guim.co.uk/img/media/11a0dfb8c741d1561fbb598f5290ab14ccd0e284/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=da6823ee9f96a56f3b10e7a6cf2e918b"
     },
     {
-     "title": "Israel can't promise human rights in English and abuse Palestinian prisoners",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/opinion/2026-12-24/ty-article-opinion/.premium/israel-cant-promise-human-rights-in-english-and-abuse-palestinian-prisoners/000001a2-a451-da91-afeb-ecdfe07a0000",
-     "time": "2026-12-23T23:54:38Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-a486-dcd0-adbf-bc9792760000/25/d4/1bfa47c04222904d197060044383/559699.jpg?width=108&height=81"
+     "title": "IDF kills Hamas terrorist linked to kidnapping three soldiers during Oct. 7 massacre",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/defense-news/article-919207",
+     "time": "2026-12-24T07:13:47Z",
+     "image": null
     }
    ]
   },
   {
    "id": "uspol",
    "name": "US Politics",
-   "items": [
-    {
-     "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-     "time": "2026-12-24T00:05:57Z",
-     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-somalis-photo-hqjg/23dc-somalis-photo-hqjg-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-     "time": "2026-12-24T00:10:13Z",
-     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23evening-nl-farm-bill-pgvh/23evening-nl-farm-bill-pgvh-mediumSquareAt3X.jpg"
-    }
-   ]
+   "items": []
   },
   {
    "id": "uk",
    "name": "UK",
    "items": [
     {
-     "title": "Drone restrictions introduced at over 150 UK defence sites",
+     "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T00:00:08Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T07:51:44Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cad/live/7c0b9800-f876-11f1-a11e-7d1d67700488.jpg"
     },
     {
-     "title": "Burnham puts homelessness pledge at heart of first Christmas message",
+     "title": "‘A weight has lifted,’ says British table football champion back home after detention by ICE",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
-     "time": "2026-12-24T00:01:46Z",
-     "image": "https://i.guim.co.uk/img/media/ef16d1afec48a6b4f1d3aeeab40207a4bbb1bae7/17_0_4163_3333/master/4163.jpg?width=700&quality=85&auto=format&fit=max&s=960a95ec7d20a0131476df16377f54ea"
+     "link": "https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation",
+     "time": "2026-12-24T08:00:57Z",
+     "image": "https://i.guim.co.uk/img/media/9f83bf70f92f334b954e5f996f123d3cb277491e/0_0_1206_965/master/1206.jpg?width=700&quality=85&auto=format&fit=max&s=a435c9c69ac88730d190b56d13ac9d78"
     },
     {
-     "title": "'Anti-drone zones' declared for more than 150 UK defence sites",
+     "title": "Sir Ben Wallace was set to appear in a Russian court today on terrorism charges",
      "source": "Sky News",
-     "link": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064",
-     "time": "2026-12-24T00:01:00Z",
-     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-drone-defence_7440516.jpg?20261223124544"
+     "link": "https://news.sky.com/story/sir-ben-wallace-told-he-is-set-to-appear-in-a-russian-court-today-sky-news-understands-13627177",
+     "time": "2026-12-24T07:18:00Z",
+     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440831.jpg?20261224073333"
     },
     {
-     "title": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T01:26:32Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "The Papers: 'A fistful of memories and 'Have more babies'",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm1jjr0825w9o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T00:56:26Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07f5/live/193cd610-ff2b-11f1-b462-6bbda1ac84cb.jpg"
+     "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+     "time": "2026-12-24T07:55:50Z",
+     "image": "https://i.guim.co.uk/img/media/f2be95fd2a9225524bf5490a3d90ea70d774ce60/333_0_3334_2668/master/3334.jpg?width=700&quality=85&auto=format&fit=max&s=9dd70c263289d86213edf6600c444188"
     }
    ]
   },
   {
    "id": "football",
    "name": "Football",
-   "items": []
+   "items": [
+    {
+     "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T07:57:18Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg"
+    },
+    {
+     "title": "The 100 best male footballers in the world 2026",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+     "time": "2026-12-24T08:00:07Z",
+     "image": "https://i.guim.co.uk/img/media/34a183eb8272dad9a716005ccdbf893f763de3cd/0_0_1250_1000/master/1250.jpg?width=700&quality=85&auto=format&fit=max&s=4421c03b4c8624153bf04dfb4366a273"
+    },
+    {
+     "title": "Triumph, heartache & towels - Welsh football's year",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T07:40:37Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a5/live/379d55f0-fec0-11f1-b629-6b90790b66f4.jpg"
+    }
+   ]
   },
   {
    "id": "nufc",
    "name": "Newcastle United",
    "items": [
     {
-     "title": "Five players Newcastle United could target for January transfer to ease 1437 minute burden",
+     "title": "Alan Shearer pinpoints Newcastle United transfer problem - and star having 'season of his life'",
      "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/transfer-news/five-players-newcastle-united-could-35094761",
-     "time": "2026-12-23T19:00:00Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35095488.ece/ALTERNATES/s615/0_Archie-Brown.jpg"
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/alan-shearer-pinpoints-newcastle-united-35094691",
+     "time": "2026-12-24T07:29:14Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article34983035.ece/ALTERNATES/s615/0_Brighton-Hove-Albion-v-Newcastle-United-Premier-League-202627.jpg"
+    },
+    {
+     "title": "Matthias Jaissle gets PIF answer on Newcastle United's January spending kitty",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/transfer-news/matthias-jaissle-gets-pif-answer-35097584",
+     "time": "2026-12-24T07:00:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35097696.ece/ALTERNATES/s615/0_Brentford-v-Newcastle-United-Premier-League-Gtech-Community-Stadium.jpg"
     },
     {
      "title": "Newcastle latest: Burn could miss Boxing Day match against Man City",
