@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-25T01:38:47Z",
+ "updated": "2026-12-25T08:49:18Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "There are Arabs in Israel? What a D-list celebrity's mind-blowing discovery says about today's Israelis",
+     "title": "IDF probe finds hostage Tamir Nimrodi was likely killed in Gaza airstrike two days after Oct. 7 abduction",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/life/2026-12-25/ty-article-magazine/.premium/what-a-d-list-celebritys-mind-blowing-discovery-says-about-israelis/000001a2-a1f3-d126-abef-f5ff642e0000",
-     "time": "2026-12-25T00:20:10Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-a1f3-d126-abef-f5ff67fb0000/09/0e/95ffe975410d88810980f77384f9/67761962.JPG?width=108&height=81"
+     "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-25/ty-article/.premium/idf-probe-finds-hostage-likely-killed-in-gaza-airstrike-two-days-after-october-7/000001a2-ac03-d5f3-a9f3-bfb35f4b0000",
+     "time": "2026-12-25T08:00:59Z",
+     "image": "https://img.haarets.co.il/bs/0000018c-2b10-d04a-af9f-fbb26e6b0006/8a/af/28cac470402fad3a0b4fee5b8c23/03311.jpg?width=108&height=81"
     },
     {
-     "title": "Former Mossad head Barnea shares details of Hezbollah pager operation, criticizes successor",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919337",
-     "time": "2026-12-25T00:18:56Z",
-     "image": null
+     "title": "Why Israel must become more Israeli than Jewish",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article-opinion/.highlight/why-israel-must-be-more-israeli-than-jewish/000001a2-abc6-dcd0-adbf-bfd78cef0000",
+     "time": "2026-12-25T07:47:59Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-abc6-dcd0-adbf-bfd78c160000/7f/a1/7b9b26f147efbfb40b2123d281b1/67797600.JPG?width=108&height=81"
     }
    ]
   },
@@ -31,36 +31,65 @@
    "name": "UK",
    "items": [
     {
-     "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+     "title": "Royal Family to attend traditional Christmas service at Sandringham",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T00:06:55Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d9/live/e3e56c70-fa2a-11f1-89f2-4ff09550d950.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-25T07:49:35Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e766/live/7429c120-ffab-11f1-942a-a1fbc94268d0.jpg"
     },
     {
-     "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
+     "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+     "time": "2026-12-25T08:00:47Z",
+     "image": "https://i.guim.co.uk/img/media/519ee920827aa928f2ba5165285edadda2d49722/933_0_5840_4672/master/5840.jpg?width=700&quality=85&auto=format&fit=max&s=c91571e2ebb20659b7fe9a58834eb036"
+    },
+    {
+     "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T00:27:01Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-25T08:19:46Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2189/live/3ba4a3d0-feb4-11f1-9254-ef00a0bb8b1e.png"
     }
    ]
   },
   {
    "id": "football",
    "name": "Football",
-   "items": []
+   "items": [
+    {
+     "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+     "time": "2026-12-25T08:00:48Z",
+     "image": "https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=700&quality=85&auto=format&fit=max&s=794c427df8fbf52012397aa73881c04d"
+    },
+    {
+     "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+     "time": "2026-12-25T08:00:49Z",
+     "image": "https://i.guim.co.uk/img/media/28182ef6ffed5b46aa965baca1b977b1e988f76a/1008_154_1831_1465/master/1831.jpg?width=700&quality=85&auto=format&fit=max&s=0c6e6fbfdf7df135111a892ea0713ed8"
+    }
+   ]
   },
   {
    "id": "nufc",
    "name": "Newcastle United",
    "items": [
     {
-     "title": "Bishop of Newcastle's Christmas message as Geordie generosity 'gives me hope for the future'",
+     "title": "'I scored almost 100 Premier League goals - now I run a coffee shop after quitting Newcastle'",
      "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/news/north-east-news/bishop-newcastles-christmas-message-geordie-35102233",
-     "time": "2026-12-25T00:11:00Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article27771518.ece/ALTERNATES/s615/1_CCP_NEC_220923HERRINGGIRL027JPG.jpg"
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-premier-league-career-35057575",
+     "time": "2026-12-25T08:30:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/sport/football/football-news/article35057574.ece/ALTERNATES/s615/0_Tottenham-Hotspur-v-Newcastle-United-Premier-League.jpg"
+    },
+    {
+     "title": "Newcastle United star's nightmare 2026 ends in typical fashion after training ground blow",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-stars-nightmare-2026-35099592",
+     "time": "2026-12-25T07:00:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35099806.ece/ALTERNATES/s615/0_Brighton-Hove-Albion-v-Newcastle-United-Premier-League-202627.jpg"
     },
     {
      "title": "Newcastle latest: Burn could miss Boxing Day match against Man City",
