@@ -1,29 +1,22 @@
 {
- "updated": "2026-12-25T16:23:46Z",
+ "updated": "2026-12-25T21:29:20Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Yair Golan to meet Justice Ministry officials to define limits of his power over police",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/golan-to-meet-justice-ministry-officials-to-define-his-power-limits-over-police/000001a2-ad45-da8c-a9e3-ffff0c000000",
-     "time": "2026-12-25T15:01:08Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-a486-dcd0-adbf-bc9792760000/25/d4/1bfa47c04222904d197060044383/559699.jpg?width=108&height=81"
-    },
-    {
-     "title": "Eisenkot tells protesters to avoid 'racist riots,' announces NSC-led discussion on violence",
+     "title": "More than three decades after Rwanda’s genocide, Israeli initiative gives survivor a new home",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919361",
-     "time": "2026-12-25T15:12:43Z",
+     "link": "https://www.jpost.com/israel-news/article-919376",
+     "time": "2026-12-25T20:12:26Z",
      "image": null
     },
     {
-     "title": "Eisenkot coalition fears protests, racist violence could cost government its Arab support",
+     "title": "Police to send 2,000 officers, some 250 undercover, to right-wing protest in Tel Aviv - report",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919362",
-     "time": "2026-12-25T14:58:22Z",
+     "link": "https://www.jpost.com/israel-news/article-919374",
+     "time": "2026-12-25T20:01:37Z",
      "image": null
     }
    ]
@@ -36,7 +29,7 @@
      "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
      "source": "New York Times",
      "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-     "time": "2026-12-25T15:49:03Z",
+     "time": "2026-12-25T20:18:49Z",
      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg"
     }
    ]
@@ -44,43 +37,7 @@
   {
    "id": "uk",
    "name": "UK",
-   "items": [
-    {
-     "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T15:33:54Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-     "time": "2026-12-25T15:10:36Z",
-     "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=4fdb7b79a4bc7cf573f73d5bccc737b0"
-    },
-    {
-     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T15:19:36Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg"
-    },
-    {
-     "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-     "time": "2026-12-25T15:30:56Z",
-     "image": "https://i.guim.co.uk/img/media/188b298e7c5b9059cee0867c204e5dc6f5a4c7d9/115_0_2391_1913/master/2391.jpg?width=700&quality=85&auto=format&fit=max&s=9c6f86a6c3f5465eb98ef6c8b192742c"
-    },
-    {
-     "title": "Watch: The King's Christmas message in full",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T15:10:04Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bcf/live/42ca33d0-0078-11f2-857b-116d6e26972c.jpg"
-    }
-   ]
+   "items": []
   },
   {
    "id": "football",
@@ -92,11 +49,11 @@
    "name": "Newcastle United",
    "items": [
     {
-     "title": "The Newcastle United transfer flop who signed on Christmas Day but was £16.5m unwanted gift",
+     "title": "Newcastle United players' wild Christmas presents to squad with sheep's heart and convict outfit",
      "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-transfer-henri-saivet-30651623",
-     "time": "2026-12-25T16:00:00Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/sport/football/football-news/article18221230.ece/ALTERNATES/s615/1_GettyImages-1210571298.jpg"
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-players-wild-christmas-35078496",
+     "time": "2026-12-25T18:54:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35090446.ece/ALTERNATES/s615/0_GettyImages-1860377595.jpg"
     },
     {
      "title": "Newcastle latest: Jaissle says Toon must stop Haaland on Boxing Day",
