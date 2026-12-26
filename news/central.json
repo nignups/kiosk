@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-25T21:29:20Z",
+ "updated": "2026-12-26T01:32:11Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "More than three decades after Rwanda’s genocide, Israeli initiative gives survivor a new home",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919376",
-     "time": "2026-12-25T20:12:26Z",
-     "image": null
+     "title": "Netanyahu's parting gift: A defense budget out of control",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/2026-12-26/ty-article/.premium/bibis-parting-gift-a-defense-budget-out-of-control/000001a2-a818-da91-afeb-e89f78970000",
+     "time": "2026-12-26T01:02:55Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-a818-da91-afeb-e89f77af0000/00/f7/4905699146419a010238d9cec0a7/67802823.JPG?width=108&height=81"
     },
     {
-     "title": "Police to send 2,000 officers, some 250 undercover, to right-wing protest in Tel Aviv - report",
+     "title": "Teenager caught attempting to sneak onto El Al flight at Ben-Gurion Airport for second time",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919374",
-     "time": "2026-12-25T20:01:37Z",
+     "link": "https://www.jpost.com/israel-news/article-919381",
+     "time": "2026-12-25T23:32:47Z",
      "image": null
     }
    ]
@@ -26,18 +26,47 @@
    "name": "US Politics",
    "items": [
     {
-     "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+     "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
      "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-     "time": "2026-12-25T20:18:49Z",
-     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg"
+     "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+     "time": "2026-12-26T01:21:41Z",
+     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg"
     }
    ]
   },
   {
    "id": "uk",
    "name": "UK",
-   "items": []
+   "items": [
+    {
+     "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T00:07:34Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg"
+    },
+    {
+     "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T00:00:32Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+     "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T00:00:55Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4181/live/907aa4d0-d3a4-11f1-a5cd-49637fcbd4e4.jpg"
+    },
+    {
+     "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-25T23:50:51Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00cf/live/776f9310-00b8-11f2-83aa-1be806eb3ef7.jpg"
+    }
+   ]
   },
   {
    "id": "football",
