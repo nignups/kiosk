@@ -5,11 +5,11 @@
   "home": "Newcastle",
   "away": "Man City",
   "homeId": "361",
-  "homeScore": null,
-  "awayScore": null,
-  "state": "pre",
+  "homeScore": 1,
+  "awayScore": 2,
+  "state": "in",
   "completed": false,
-  "detail": "12/26 - 3:00 PM EST",
+  "detail": "82'",
   "competition": "Premier League"
  },
  "last": {
