@@ -1,95 +1,123 @@
 {
- "updated": "2026-12-26T01:32:11Z",
+ "updated": "2026-12-26T07:42:51Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Netanyahu's parting gift: A defense budget out of control",
+     "title": "Iran-backed Iraqi militia says it struck U.S. base in Kuwait",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/2026-12-26/ty-article/.premium/bibis-parting-gift-a-defense-budget-out-of-control/000001a2-a818-da91-afeb-e89f78970000",
-     "time": "2026-12-26T01:02:55Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-a818-da91-afeb-e89f77af0000/00/f7/4905699146419a010238d9cec0a7/67802823.JPG?width=108&height=81"
+     "link": "https://www.haaretz.com/middle-east-news/2026-12-26/ty-article/.premium/iran-backed-iraqi-militia-says-it-struck-u-s-base-in-kuwait/000001a2-b133-da8c-a9e3-fbff610a0000",
+     "time": "2026-12-26T07:36:41Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-b141-dba8-a5f6-bddb53300000/5a/fc/74ab0f504e42bd051560c692c010/431300.jpg?width=108&height=81"
     },
     {
-     "title": "Teenager caught attempting to sneak onto El Al flight at Ben-Gurion Airport for second time",
+     "title": "Tel Aviv braces for renewed right-wing protests after week of riots, threats against politicians",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919381",
-     "time": "2026-12-25T23:32:47Z",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
+     "time": "2026-12-26T06:25:46Z",
      "image": null
+    },
+    {
+     "title": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
+     "time": "2026-12-26T07:00:16Z",
+     "image": "https://i.guim.co.uk/img/media/d2300862762ed8aa211b30ddd6761038c0586472/840_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=2bfcd3790122343200c7b66cfbf3e87e"
+    },
+    {
+     "title": "The settler shepherd who became a leader of a religious leftist anti-occupation movement",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/west-bank/2026-12-26/ty-article-magazine/.highlight/the-settler-shepherd-who-became-a-leader-of-a-religious-anti-occupation-movement/000001a2-a94e-dba8-a5f6-addefdad0000",
+     "time": "2026-12-26T06:52:46Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-a950-dba8-a5f6-adda9a970000/bc/fe/a348b95949f68f56cb8817b18403/67631117.JPG?width=108&height=81"
+    },
+    {
+     "title": "Israel's forests are drying up. A plan to save them will transform the landscape",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/2026-12-26/ty-article-magazine/.premium/israels-forests-are-drying-up-a-plan-to-save-them-will-transform-the-landscape/000001a2-a7f4-d43f-a1ae-a7fc72a40000",
+     "time": "2026-12-26T06:48:15Z",
+     "image": "https://gif.haarets.co.il/bs/000001a2-a8da-dcd0-adbf-bcdfebf70000/47/50/17c0c53c4b878a8cfc1ae4ca9ceb/cypressdry-promotion.gif?width=108&height=81"
+    },
+    {
+     "title": "Coexistence? Documentary series explores what life is really like in Israel's Jewish-Arab cities",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/life/2026-12-26/ty-article-magazine/.highlight/coexistence-docu-series-explores-what-life-is-really-like-in-jewish-arab-cities/000001a2-ac30-da8c-a9e3-fefe29410000",
+     "time": "2026-12-26T05:51:54Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-ac31-dcd0-adbf-bc359f970000/b4/2a/2c994bc349798eb09d0fce1cda9a/442441.jpg?width=108&height=81"
     }
    ]
   },
   {
    "id": "uspol",
    "name": "US Politics",
-   "items": [
-    {
-     "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-     "time": "2026-12-26T01:21:41Z",
-     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg"
-    }
-   ]
+   "items": []
   },
   {
    "id": "uk",
    "name": "UK",
    "items": [
     {
-     "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+     "title": "From backstabbing to books - Rachel Duffy on her year as a Traitor",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T00:07:34Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T06:37:09Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6cf8/live/b8fd9c10-fdf1-11f1-aeca-836e7cd560a6.jpg"
     },
     {
-     "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T00:00:32Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T00:00:55Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4181/live/907aa4d0-d3a4-11f1-a5cd-49637fcbd4e4.jpg"
-    },
-    {
-     "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T23:50:51Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00cf/live/776f9310-00b8-11f2-83aa-1be806eb3ef7.jpg"
+     "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+     "time": "2026-12-26T07:00:14Z",
+     "image": "https://i.guim.co.uk/img/media/624df28a1822542df9d2355d17703ff592481002/794_140_2957_2367/master/2957.jpg?width=700&quality=85&auto=format&fit=max&s=b0f222fa48279e64f5006b9179d86e66"
     }
    ]
   },
   {
    "id": "football",
    "name": "Football",
-   "items": []
+   "items": [
+    {
+     "title": "The reasons behind Liverpool's curious running stats",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T06:25:23Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg"
+    },
+    {
+     "title": "Unlicensed betting sponsors to be banned from Premier League",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T06:07:10Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg"
+    },
+    {
+     "title": "Who am I? Plus today's other quizzes",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T06:27:25Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    }
+   ]
   },
   {
    "id": "nufc",
    "name": "Newcastle United",
    "items": [
     {
-     "title": "Newcastle United players' wild Christmas presents to squad with sheep's heart and convict outfit",
-     "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-players-wild-christmas-35078496",
-     "time": "2026-12-25T18:54:00Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35090446.ece/ALTERNATES/s615/0_GettyImages-1860377595.jpg"
+     "title": "How to watch Newcastle vs Man City",
+     "source": "Sky Sports",
+     "link": "https://www.skysports.com/football/news/11678/13627045/newcastle-vs-man-city-how-to-watch-tv-channel-live-stream-now-tv-and-score-prediction",
+     "time": "2026-12-26T07:00:00Z",
+     "image": "https://e1.365dm.com/26/12/1920x1080/skysports-newcastle-man-city_7440454.jpg?20261223105731"
     },
     {
-     "title": "Newcastle latest: Jaissle says Toon must stop Haaland on Boxing Day",
-     "source": "Sky Sports",
-     "link": "https://www.skysports.com/football/live-blog/11678/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-     "time": "2026-12-25T09:45:00Z",
-     "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
+     "title": "My client joined Man City instead of Newcastle - I think Magpies will sign player from untapped area",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/transfer-news/client-joined-man-city-instead-35095391",
+     "time": "2026-12-26T06:00:00Z",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33224766.ece/ALTERNATES/s615/0_GettyImages-2255543847.jpg"
     },
     {
      "title": "'Faster than a brown bear' - Barnes and Newcastle's rapid attack",
