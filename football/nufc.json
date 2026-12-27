@@ -1,5 +1,18 @@
 {
  "next": {
+  "date": "2026-12-30T19:30Z",
+  "league": "eng.1",
+  "home": "Newcastle",
+  "away": "Nottm Forest",
+  "homeId": "361",
+  "homeScore": null,
+  "awayScore": null,
+  "state": "pre",
+  "completed": false,
+  "detail": "12/30 - 2:30 PM EST",
+  "competition": "Premier League"
+ },
+ "last": {
   "date": "2026-12-26T20:00Z",
   "league": "eng.1",
   "home": "Newcastle",
@@ -7,19 +20,6 @@
   "homeId": "361",
   "homeScore": 1,
   "awayScore": 2,
-  "state": "in",
-  "completed": false,
-  "detail": "82'",
-  "competition": "Premier League"
- },
- "last": {
-  "date": "2026-12-19T12:30Z",
-  "league": "eng.1",
-  "home": "Brentford",
-  "away": "Newcastle",
-  "homeId": "337",
-  "homeScore": 1,
-  "awayScore": 4,
   "state": "post",
   "completed": true,
   "detail": "FT",
