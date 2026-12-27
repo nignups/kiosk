@@ -1,37 +1,30 @@
 {
- "updated": "2026-12-27T02:23:07Z",
+ "updated": "2026-12-27T09:18:09Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "100 arrested, 31 officers wounded as Tel Aviv pro-Netanyahu rally erupts into riots",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/100-arrested-31-officers-wounded-as-pro-netanyahu-rally-erupts-into-riots/000001a2-b52a-da91-afeb-fdbfb5f50000",
-     "time": "2026-12-27T02:04:50Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-b53c-df37-aff6-bfbe3f660000/ae/b6/9b0482304540bf9b1b4ccadadba4/591057-2.jpg?width=108&height=81"
+     "title": "Man indicted for allegedly breaking police officer’s rib at right-wing anti-gov’t protest",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919454",
+     "time": "2026-12-27T08:30:28Z",
+     "image": null
     },
     {
-     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T00:38:41Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg"
+     "title": "'This gov't is dangerous': Likud MK Saada renews call for national unity amid growing unrest",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919444",
+     "time": "2026-12-27T08:09:02Z",
+     "image": null
     },
     {
-     "title": "Large protest against new government in Israel erupts into ‘severe violence’",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-     "time": "2026-12-27T01:52:53Z",
-     "image": "https://i.guim.co.uk/img/media/aa6aaa82ae21d8fea044ad57958fda212e451c48/1068_0_5417_4335/master/5417.jpg?width=700&quality=85&auto=format&fit=max&s=9a2b477355f9bd7e0fa1f9fc6a5a3008"
-    },
-    {
-     "title": "'Blatant erasure of Palestinian history': The battle playing out on Hebrew Wikipedia",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/blatant-erasure-of-palestinian-history-the-battle-waged-on-hebrew-wikipedia/000001a2-8370-d571-a7ff-eb7c8a800000",
-     "time": "2026-12-27T00:27:42Z",
-     "image": "https://gif.haarets.co.il/bs/000001a2-a382-dcd0-adbf-bf97c4650001/7d/56/560d889f444cb3b4e3f2074cc9a2/video.gif?width=108&height=81"
+     "title": "Number of enlisted haredi graduates tripled since 2022 as population surpasses 1.5m., IDI finds",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/article-919438",
+     "time": "2026-12-27T07:21:24Z",
+     "image": null
     }
    ]
   },
@@ -40,11 +33,11 @@
    "name": "US Politics",
    "items": [
     {
-     "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-     "time": "2026-12-27T00:43:01Z",
-     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg"
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "time": "2026-12-27T07:31:29Z",
+     "image": null
     }
    ]
   },
@@ -53,36 +46,93 @@
    "name": "UK",
    "items": [
     {
-     "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+     "title": "Man charged with murdering woman on Christmas Day",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T00:30:37Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/ckj00r3050rro?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T08:36:39Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6a4/live/0fcadf60-0128-11f2-b23c-992667df8a33.jpg"
+    },
+    {
+     "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+     "time": "2026-12-27T08:00:45Z",
+     "image": "https://i.guim.co.uk/img/media/4640c160f2282b57db248c2717cbba4689da4604/1297_522_3888_3110/master/3888.jpg?width=700&quality=85&auto=format&fit=max&s=fb2b25da33588b226f011b8b8da65b8a"
+    },
+    {
+     "title": "'My younger sister can win PDC World Championship'",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvwj8kl2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T07:19:22Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b10/live/824525b0-015e-11f2-bc13-2bdd798e3731.jpg"
+    },
+    {
+     "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+     "time": "2026-12-27T08:00:45Z",
+     "image": "https://i.guim.co.uk/img/media/df16cd028f6dff8000c7e1d24122a9695e134d26/608_0_4295_3436/master/4295.jpg?width=700&quality=85&auto=format&fit=max&s=12a12576f8f730f905fbaa8441db848e"
+    },
+    {
+     "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T07:25:52Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf51/live/5497fb00-01c8-11f2-9e32-c3993facf4d4.jpg"
+    },
+    {
+     "title": "How the 'Hanging Judge' helped a pub become an Instagram hit",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cjn5vnnpre0do?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T07:28:27Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5f0/live/e23b4010-f2f1-11f1-99b6-a35a62fa4264.png"
     }
    ]
   },
   {
    "id": "football",
    "name": "Football",
-   "items": []
+   "items": [
+    {
+     "title": "Five WSL players we should all know about for 2027",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T08:35:14Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png"
+    },
+    {
+     "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
+     "time": "2026-12-27T09:08:18Z",
+     "image": "https://i.guim.co.uk/img/media/5c7617eb2fd1d2e66d8b52cc07acdbd10e3ae4bd/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=da438b529e2d074abbef9a2826b241a2"
+    },
+    {
+     "title": "Chiakha ready for move amid links to Celtic - gossip",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T08:40:07Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png"
+    }
+   ]
   },
   {
    "id": "nufc",
    "name": "Newcastle United",
    "items": [
     {
+     "title": "Man City find Lewis Hall kryptonite and Matthias Jaissle screams to Newcastle duo a concern",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/man-city-find-lewis-hall-35107889",
+     "time": "2026-12-27T07:42:05Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35107987.ece/ALTERNATES/s615/0_GettyImages-2311825511.jpg"
+    },
+    {
      "title": "Newcastle latest: Magpies equal unwanted record in Man City defeat",
      "source": "Sky Sports",
      "link": "https://www.skysports.com/football/live-blog/11678/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
      "time": "2026-12-26T23:38:00Z",
      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
-    },
-    {
-     "title": "Newcastle United issue instant update on Malick Thiaw as veteran on standby for Forest clash",
-     "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-issue-instant-update-35107910",
-     "time": "2026-12-26T23:27:38Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35107998.ece/ALTERNATES/s615/0_GettyImages-2311826136.jpg"
     },
     {
      "title": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
