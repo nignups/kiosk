@@ -1,137 +1,88 @@
 {
- "updated": "2026-12-26T22:57:53Z",
+ "updated": "2026-12-27T02:23:07Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Israel says it killed head of Hamas' West Bank headquarters in Gaza strike",
+     "title": "100 arrested, 31 officers wounded as Tel Aviv pro-Netanyahu rally erupts into riots",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/israel-says-it-killed-head-of-hamas-west-bank-headquarters-in-gaza-strike/000001a2-b45b-da8c-a9e3-feffbf7b0000",
-     "time": "2026-12-26T22:01:42Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-b45e-dcd0-adbf-bc5fc8b90001/64/1d/a8ab9b674e05981a1ac39f676e20/585278-jpg-ycew-ywkmvft9rnlqa0a-qbjh5hqife.jpg?width=108&height=81"
+     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/100-arrested-31-officers-wounded-as-pro-netanyahu-rally-erupts-into-riots/000001a2-b52a-da91-afeb-fdbfb5f50000",
+     "time": "2026-12-27T02:04:50Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-b53c-df37-aff6-bfbe3f660000/ae/b6/9b0482304540bf9b1b4ccadadba4/591057-2.jpg?width=108&height=81"
     },
     {
      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
      "source": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T21:38:10Z",
+     "time": "2026-12-27T00:38:41Z",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-     "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+     "title": "Large protest against new government in Israel erupts into ‘severe violence’",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-     "time": "2026-12-26T21:51:28Z",
-     "image": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=700&quality=85&auto=format&fit=max&s=46c2427037fc2eccddaa0a72e3a758e7"
+     "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+     "time": "2026-12-27T01:52:53Z",
+     "image": "https://i.guim.co.uk/img/media/aa6aaa82ae21d8fea044ad57958fda212e451c48/1068_0_5417_4335/master/5417.jpg?width=700&quality=85&auto=format&fit=max&s=9a2b477355f9bd7e0fa1f9fc6a5a3008"
     },
     {
-     "title": "Chief rabbi of Western Wall pepper-sprayed by Haredi extremists in Jerusalem",
+     "title": "'Blatant erasure of Palestinian history': The battle playing out on Hebrew Wikipedia",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-crime/2026-12-26/ty-article/.premium/chief-rabbi-of-western-wall-pepper-sprayed-by-haredi-extremists-in-jerusalem/000001a2-b3bd-d93f-a5ee-f7ffc0a40000",
-     "time": "2026-12-26T21:07:54Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-b3bd-d93f-a5ee-f7ffc1190000/53/2c/214c5f5c4bc79f4d0221d67c12c4/548456.jpg?width=108&height=81"
+     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/blatant-erasure-of-palestinian-history-the-battle-waged-on-hebrew-wikipedia/000001a2-8370-d571-a7ff-eb7c8a800000",
+     "time": "2026-12-27T00:27:42Z",
+     "image": "https://gif.haarets.co.il/bs/000001a2-a382-dcd0-adbf-bf97c4650001/7d/56/560d889f444cb3b4e3f2074cc9a2/video.gif?width=108&height=81"
     }
    ]
   },
   {
    "id": "uspol",
    "name": "US Politics",
-   "items": []
+   "items": [
+    {
+     "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+     "time": "2026-12-27T00:43:01Z",
+     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg"
+    }
+   ]
   },
   {
    "id": "uk",
    "name": "UK",
    "items": [
     {
-     "title": "How the 'Hanging Judge' helped a pub become an Instagram hit",
+     "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cjn5vnnpre0do?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T21:51:30Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5f0/live/e23b4010-f2f1-11f1-99b6-a35a62fa4264.png"
+     "link": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T00:30:37Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg"
     }
    ]
   },
   {
    "id": "football",
    "name": "Football",
-   "items": [
-    {
-     "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T22:37:47Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-     "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-     "time": "2026-12-26T22:11:36Z",
-     "image": "https://i.guim.co.uk/img/media/9d7765e784cc778b55f3463efbd040d3dccc57fb/63_0_1384_1108/master/1384.jpg?width=700&quality=85&auto=format&fit=max&s=26387de99c5c3e04f17605df23d24e80"
-    },
-    {
-     "title": "Contentious Hull equaliser earns draw with Liverpool",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T22:37:30Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
-     "time": "2026-12-26T22:30:33Z",
-     "image": "https://i.guim.co.uk/img/media/e379f4d73ed56bb3070d518b7279a6015f51b5ea/360_95_2886_2309/master/2886.jpg?width=700&quality=85&auto=format&fit=max&s=ed151aeefba96b796611b05dcd88286e"
-    },
-    {
-     "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T22:37:14Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4859/live/69cdd280-014e-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-     "title": "Gruev howler condemns Leeds to defeat at Villa",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T22:37:06Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T22:37:25Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "Sunderland win at Everton as pressure mounts on Moyes",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T22:37:09Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/152a/live/db65d420-014d-11f2-83aa-1be806eb3ef7.jpg"
-    }
-   ]
+   "items": []
   },
   {
    "id": "nufc",
    "name": "Newcastle United",
    "items": [
     {
-     "title": "Jaissle post-match interview - Newcastle United 1-2 Manchester City",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c6p99r3yx5r2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T22:44:28Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b741/live/0220f200-017d-11f2-857b-116d6e26972c.jpg"
+     "title": "Newcastle latest: Magpies equal unwanted record in Man City defeat",
+     "source": "Sky Sports",
+     "link": "https://www.skysports.com/football/live-blog/11678/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+     "time": "2026-12-26T23:38:00Z",
+     "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
     },
     {
-     "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T22:37:47Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg"
+     "title": "Newcastle United issue instant update on Malick Thiaw as veteran on standby for Forest clash",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-issue-instant-update-35107910",
+     "time": "2026-12-26T23:27:38Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35107998.ece/ALTERNATES/s615/0_GettyImages-2311826136.jpg"
     },
     {
      "title": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
@@ -141,39 +92,11 @@
      "image": "https://i.guim.co.uk/img/media/748434b8cf1c0c48ebe4e04a8681ddf728947c21/116_0_1508_1206/master/1508.jpg?width=700&quality=85&auto=format&fit=max&s=4bd6d64c9f430f1520d4af9aa08f60be"
     },
     {
-     "title": "Newcastle United suffer 'billions' taunt as Elliot Anderson full-time moment sticks in throat",
-     "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/match-reports/newcastle-united-suffer-billions-taunt-35107375",
-     "time": "2026-12-26T22:19:03Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35107844.ece/ALTERNATES/s615/0_01MAT3V34R8J80NGWNYKGVW46J.jpg"
-    },
-    {
-     "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
-     "source": "Sky Sports",
-     "link": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
-     "time": "2026-12-26T22:15:00Z",
-     "image": "https://e2.365dm.com/26/12/1920x1080/skysports-newcastle-manchester-city_7442203.jpg?20261226221257"
-    },
-    {
-     "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-     "time": "2026-12-26T22:11:36Z",
-     "image": "https://i.guim.co.uk/img/media/9d7765e784cc778b55f3463efbd040d3dccc57fb/63_0_1384_1108/master/1384.jpg?width=700&quality=85&auto=format&fit=max&s=26387de99c5c3e04f17605df23d24e80"
-    },
-    {
-     "title": "Newcastle United 1-2 Man City LIVE: More Boxing Day woe as poor festive form continues",
-     "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-vs-man-city-live-35084035",
-     "time": "2026-12-26T22:09:12Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35101284.ece/ALTERNATES/s615/0_Blog-ManC.jpg"
-    },
-    {
-     "title": "Newcastle United player ratings as 4/10 man has festive nightmare in Boxing Day defeat",
-     "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-player-ratings-man-city-35107373",
-     "time": "2026-12-26T22:02:47Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35107799.ece/ALTERNATES/s615/0_GettyImages-2310821410.jpg"
+     "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T22:00:02Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg"
     }
    ]
   }
