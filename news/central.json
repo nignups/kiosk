@@ -1,64 +1,29 @@
 {
- "updated": "2026-12-27T16:29:59Z",
+ "updated": "2026-12-27T20:54:33Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Shin Bet joins police in monitoring far-right activists at pro-Netanyahu rallies",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/shin-bet-joins-police-in-monitoring-far-right-activists-at-pro-netanyahu-rallies/000001a2-b7a6-da73-abe6-f7ae6cec0000",
-     "time": "2026-12-27T16:08:52Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-b7ce-df37-aff6-bffe7a510000/ef/43/ecc62d924ba881593b7870a70629/592800-3.jpg?width=108&height=81"
-    },
-    {
-     "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T16:28:24Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
-    },
-    {
-     "title": "IAF reserve major indicted for using classified Iran operation intel to win $52,000 on Polymarket",
+     "title": "Israel Police seize weapons, arrest 12 suspects ahead of Tel Aviv Derby",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919507",
-     "time": "2026-12-27T15:53:10Z",
+     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919531",
+     "time": "2026-12-27T20:47:26Z",
      "image": null
     },
     {
-     "title": "The essential Haaretz interviews of 2026",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/the-essential-haaretz-interviews-of-2026/000001a2-b696-df37-aff6-bfb69bbc0000",
-     "time": "2026-12-27T16:01:12Z",
-     "image": "https://gif.haarets.co.il/bs/000001a2-b808-dcd0-adbf-bc1de5be0001/ad/f7/152b734641c39d22569ea20977b8/copy-of-copy-of-untitled-design.gif?width=108&height=81"
-    },
-    {
-     "title": "Government approves extension of IDF reserve mobilization amid push for haredi draft exemption",
+     "title": "Israel secures UNICEF board seat amid diplomatic tensions over Gaza, expands influence at UN",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/defense-news/article-919505",
-     "time": "2026-12-27T15:47:35Z",
+     "link": "https://www.jpost.com/israel-news/article-919530",
+     "time": "2026-12-27T20:42:45Z",
      "image": null
     },
     {
-     "title": "Lapid, Kushnir meet to coordinate efforts to combat antisemitism, strengthen Diaspora ties",
+     "title": "Scariolo ushers in new era at Hapoel Tel Aviv, demanding defensive commitment, smarter basketball",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919504",
-     "time": "2026-12-27T15:37:20Z",
-     "image": null
-    },
-    {
-     "title": "Israel intensifies strikes on Hezbollah in Lebanon following killing of top military commander",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919503",
-     "time": "2026-12-27T14:41:55Z",
-     "image": null
-    },
-    {
-     "title": "Youngest MK in Israel’s history says his generation has earned a seat at the decision-making table",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919502",
-     "time": "2026-12-27T14:32:09Z",
+     "link": "https://www.jpost.com/israel-news/sports/article-919527",
+     "time": "2026-12-27T19:51:00Z",
      "image": null
     }
    ]
@@ -66,75 +31,32 @@
   {
    "id": "uspol",
    "name": "US Politics",
-   "items": [
-    {
-     "title": "Secret Report Found Air Force Was Unprepared for Iran War",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
-     "time": "2026-12-27T15:53:20Z",
-     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26dc-iran-study-top-mgvw/26dc-iran-study-top-mgvw-mediumSquareAt3X.jpg"
-    }
-   ]
+   "items": []
   },
   {
    "id": "uk",
    "name": "UK",
    "items": [
     {
+     "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T19:16:26Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg"
+    },
+    {
+     "title": "Tributes to men killed in Christmas Day house fire",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T19:27:49Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63d3/live/602c88c0-022a-11f2-9eef-01f5550737bf.jpg"
+    },
+    {
      "title": "Two police motorcyclists seriously injured in M40 crash",
      "source": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T16:16:47Z",
+     "time": "2026-12-27T19:55:12Z",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/973e/live/c6070a80-020c-11f2-8da9-0d258fad57f6.png"
-    },
-    {
-     "title": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london",
-     "time": "2026-12-27T16:20:26Z",
-     "image": "https://i.guim.co.uk/img/media/05bdb36b95db08fdd3881ae59d140c4e45da4e97/0_513_1079_861/master/1079.jpg?width=700&quality=85&auto=format&fit=max&s=cf23cf4650889cb3adbe94ba1e9d8caa"
-    },
-    {
-     "title": "Two police officers seriously injured in double motorcycle crash",
-     "source": "Sky News",
-     "link": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857",
-     "time": "2026-12-27T14:47:00Z",
-     "image": "https://e3.365dm.com/25/07/1920x1080/skynews-m40-motorway_6963685.jpg?20250712212448"
-    },
-    {
-     "title": "Man charged with murder of teen stabbed in Eltham",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T15:14:10Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b854/live/6065cb90-0206-11f2-a9ee-63164e9a10c6.jpg"
-    },
-    {
-     "title": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
-     "time": "2026-12-27T16:00:55Z",
-     "image": "https://i.guim.co.uk/img/media/18c0e7cfbfacea6a3605755f1c0f8799b67ea904/0_87_1307_1044/master/1307.jpg?width=700&quality=85&auto=format&fit=max&s=1bd50af3d18c80cf89c64214d4ebe26e"
-    },
-    {
-     "title": "Man in his 30s dies after Christmas Eve house fire",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T14:50:27Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/539b/live/b89f2970-0204-11f2-a9ee-63164e9a10c6.jpg"
-    },
-    {
-     "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-     "time": "2026-12-27T15:28:41Z",
-     "image": "https://i.guim.co.uk/img/media/c6fc989eba21f3d77168bdf4281c4a09eea56b1a/70_0_4201_3361/master/4201.jpg?width=700&quality=85&auto=format&fit=max&s=7c87006ee863b2eaa919ce4356cdb69a"
-    },
-    {
-     "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
-     "time": "2026-12-27T15:25:24Z",
-     "image": "https://i.guim.co.uk/img/media/423579ddcc293ddb07b94194c953fac7949f7732/0_1054_1022_817/master/1022.jpg?width=700&quality=85&auto=format&fit=max&s=c250aab51935a2f0d4cf801021f97215"
     }
    ]
   },
@@ -143,39 +65,46 @@
    "name": "Football",
    "items": [
     {
-     "title": "Hearts find away amid derby bedlam as Hibs' troubles laid bare",
+     "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T16:20:12Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg"
+     "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T20:11:58Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6001/live/0f25d4d0-0230-11f2-b0d5-f1fb5f5cb783.jpg"
     },
     {
-     "title": "Manchester United v Nottingham Forest: Premier League – live",
+     "title": "Crystal Palace v Arsenal: Premier League – live",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
-     "time": "2026-12-27T16:17:55Z",
-     "image": "https://i.guim.co.uk/img/media/2339691c09698d611415b1716705089382f38b41/402_0_4895_3916/master/4895.jpg?width=700&quality=85&auto=format&fit=max&s=ef005e9cebab62e1954b672bab0c5bae"
+     "link": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+     "time": "2026-12-27T20:49:23Z",
+     "image": "https://i.guim.co.uk/img/media/38d486a8f4cf6adc134551bf4b0ba9cd151ab476/528_0_2332_1865/master/2332.jpg?width=700&quality=85&auto=format&fit=max&s=8ef3ef79afa34440e4b1cbaa83074768"
     },
     {
-     "title": "Sportsound: Reaction as Hearts edge by Hibs in the Edinburgh derby",
+     "title": "Inter weigh up Donnarumma move - Monday's gossip",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sounds/play/p0pwb7xc?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T15:31:00Z",
-     "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg"
+     "link": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T20:48:13Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png"
     },
     {
-     "title": "Coventry 1-3 Chelsea: Premier League – as it happened",
+     "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
-     "time": "2026-12-27T16:17:51Z",
-     "image": "https://i.guim.co.uk/img/media/0d23401e0f468e0b9ab04e798393ebd382712b30/282_83_2730_2185/master/2730.jpg?width=700&quality=85&auto=format&fit=max&s=4a412d3de21ae997d931a77777707de4"
+     "link": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+     "time": "2026-12-27T19:37:18Z",
+     "image": "https://i.guim.co.uk/img/media/6ec8e60ece87375904366288616dfa5b27e99b5b/464_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=8120e717720d997e50e820fa0d93f9e3"
     },
     {
-     "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
-     "time": "2026-12-27T14:47:35Z",
-     "image": "https://i.guim.co.uk/img/media/b0577129c6c6d40a296c29d612a3c73c8d669eec/366_0_2839_2273/master/2839.jpg?width=700&quality=85&auto=format&fit=max&s=dbfe133fead6db7a638579f98c15f5a7"
+     "title": "Pochettino 'so happy' with win over Forest",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T19:14:52Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1ca/live/d7740900-0228-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+     "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T19:13:56Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01ce/live/6558df90-0227-11f2-83aa-1be806eb3ef7.jpg"
     }
    ]
   },
@@ -184,11 +113,11 @@
    "name": "Newcastle United",
    "items": [
     {
-     "title": "Newcastle United hand Sven Botman lifeline as star given gruelling extra training session",
+     "title": "Newcastle United have a problem Nottingham Forest are set up to exploit",
      "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-hand-sven-botman-35108518",
-     "time": "2026-12-27T16:00:00Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35108687.ece/ALTERNATES/s615/0_Newcastle-United-v-Manchester-City-Premier-League-202627.jpg"
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-problem-nottingham-forest-35108100",
+     "time": "2026-12-27T18:00:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35108214.ece/ALTERNATES/s615/0_Newcastle-United-v-Manchester-City-Premier-League-202627.jpg"
     },
     {
      "title": "‘With Woltemade we'd be in a title race’ says Newcastle fan",
