@@ -1,62 +1,112 @@
 {
- "updated": "2026-12-27T20:54:33Z",
+ "updated": "2026-12-28T00:50:16Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Israel Police seize weapons, arrest 12 suspects ahead of Tel Aviv Derby",
+     "title": "Report: Three Israeli strikes target Beirut overnight",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-28/ty-article/.premium/report-three-israeli-strikes-target-beirut-overnight/000001a2-ba05-dba8-a5f6-bfdfc4e10000",
+     "time": "2026-12-28T00:43:34Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-ba18-da91-afeb-fa9f8aaa0000/71/1d/aa4d105647b1af046e61d9943d46/595619.jpg?width=108&height=81"
+    },
+    {
+     "title": "IDF denies attacking Lebanon after reports of strikes on Hezbollah stronghold in Beirut",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919531",
-     "time": "2026-12-27T20:47:26Z",
+     "link": "https://www.jpost.com/israel-news/defense-news/article-919538",
+     "time": "2026-12-27T23:59:06Z",
      "image": null
     },
     {
-     "title": "Israel secures UNICEF board seat amid diplomatic tensions over Gaza, expands influence at UN",
+     "title": "Daily Cartoon, December 28, 2026",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/opinion/daily-cartoon/2026-12-28/ty-article-opinion/daily-cartoon-december-28-2026/000001a2-b9e6-dcd0-adbf-bdf77d780000",
+     "time": "2026-12-27T23:49:10Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-b9e7-da91-afeb-f9ff24a40001/5c/9b/9699bf2547039353f8c5d3b08678/screenshot-2026-12-28-at-1-45-58.png?width=108&height=81"
+    },
+    {
+     "title": "From Gaza to Lebanon: Israel's military operations under Eisenkot's government",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919530",
-     "time": "2026-12-27T20:42:45Z",
+     "link": "https://www.jpost.com/israel-news/defense-news/article-919537",
+     "time": "2026-12-27T23:36:39Z",
      "image": null
     },
     {
-     "title": "Scariolo ushers in new era at Hapoel Tel Aviv, demanding defensive commitment, smarter basketball",
+     "title": "Prosecutors to weigh bribery, fraud charges against former Netanyahu minister May Golan",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/israel-crime/2026-12-28/ty-article/.premium/prosecutors-to-weigh-bribery-fraud-charges-against-former-netanyahu-minister/000001a2-b7fc-dd7b-a3aa-b7ff81af0000",
+     "time": "2026-12-27T23:34:53Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-b7fc-dd7b-a3aa-b7ff83690000/c6/06/391f89d94de6bcea6705fa6aac27/455133.jpg?width=108&height=81"
+    },
+    {
+     "title": "Modi'in Illit yeshiva students suspected in assault on Arab bus driver arrested in southern Israel",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/sports/article-919527",
-     "time": "2026-12-27T19:51:00Z",
+     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919534",
+     "time": "2026-12-27T22:57:18Z",
      "image": null
+    },
+    {
+     "title": "Police seek to keep in custody just 12 of 74 arrested at anti-government protests",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/israel-crime/2026-12-28/ty-article/.premium/police-seek-to-keep-in-custody-just-12-of-74-arrested-at-anti-government-riots/000001a2-b93d-df37-aff6-bbbf7d390000",
+     "time": "2026-12-27T23:04:49Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-b9b8-da8c-a9e3-fbfe8f0a0000/ff/bb/ddf3e11d4f568fd0d987b8930caa/596998.jpg?width=108&height=81"
     }
    ]
   },
   {
    "id": "uspol",
    "name": "US Politics",
-   "items": []
+   "items": [
+    {
+     "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+     "time": "2026-12-28T00:26:20Z",
+     "image": null
+    },
+    {
+     "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+     "time": "2026-12-27T23:32:15Z",
+     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-trump-chips-gvwt/27dc-trump-chips-gvwt-mediumSquareAt3X.jpg"
+    }
+   ]
   },
   {
    "id": "uk",
    "name": "UK",
    "items": [
     {
-     "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+     "title": "Greaves makes history with win to reach last 16",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T19:16:26Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg"
+     "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T23:45:03Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f72/live/2d03b9f0-0243-11f2-857b-116d6e26972c.jpg"
     },
     {
-     "title": "Tributes to men killed in Christmas Day house fire",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T19:27:49Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63d3/live/602c88c0-022a-11f2-9eef-01f5550737bf.jpg"
+     "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+     "time": "2026-12-28T00:01:05Z",
+     "image": "https://i.guim.co.uk/img/media/8943148b5130aa34a06ae757584d1fc4bf18de3e/1155_0_6004_4802/master/6004.jpg?width=700&quality=85&auto=format&fit=max&s=c5f0655285220dfbaee377c8bed6fb9a"
     },
     {
-     "title": "Two police motorcyclists seriously injured in M40 crash",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T19:55:12Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/973e/live/c6070a80-020c-11f2-8da9-0d258fad57f6.png"
+     "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
+     "time": "2026-12-28T00:01:04Z",
+     "image": "https://i.guim.co.uk/img/media/80eb2d8fc6a2b82e65363e8fd8aed839b3cf03dc/42_0_1964_1571/master/1964.jpg?width=700&quality=85&auto=format&fit=max&s=ca1ad959e85a6dbd744809628b1ed151"
+    },
+    {
+     "title": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
+     "time": "2026-12-28T00:01:04Z",
+     "image": "https://i.guim.co.uk/img/media/11e4c5f2c95edee073492535ad0b31ee61c6e01d/231_0_2585_2069/master/2585.jpg?width=700&quality=85&auto=format&fit=max&s=3b93dad4de12434dc00203ea8832e5fc"
     }
    ]
   },
@@ -65,46 +115,46 @@
    "name": "Football",
    "items": [
     {
-     "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+     "title": "Should Arsenal's goal have been ruled out for handball?",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T20:11:58Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6001/live/0f25d4d0-0230-11f2-b0d5-f1fb5f5cb783.jpg"
+     "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T23:01:18Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-     "title": "Crystal Palace v Arsenal: Premier League – live",
+     "title": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
-     "time": "2026-12-27T20:49:23Z",
-     "image": "https://i.guim.co.uk/img/media/38d486a8f4cf6adc134551bf4b0ba9cd151ab476/528_0_2332_1865/master/2332.jpg?width=700&quality=85&auto=format&fit=max&s=8ef3ef79afa34440e4b1cbaa83074768"
+     "link": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
+     "time": "2026-12-27T23:24:49Z",
+     "image": "https://i.guim.co.uk/img/media/e8f984ebf609cc28b41a29206945b43f9133a575/0_0_4064_3253/master/4064.jpg?width=700&quality=85&auto=format&fit=max&s=afdfcb429fa97cc035bb371bf477b1f0"
     },
     {
-     "title": "Inter weigh up Donnarumma move - Monday's gossip",
+     "title": "How Rashford gave Man Utd something different in number nine role",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T20:48:13Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png"
+     "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T23:21:05Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-     "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-     "time": "2026-12-27T19:37:18Z",
-     "image": "https://i.guim.co.uk/img/media/6ec8e60ece87375904366288616dfa5b27e99b5b/464_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=8120e717720d997e50e820fa0d93f9e3"
-    },
-    {
-     "title": "Pochettino 'so happy' with win over Forest",
+     "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T19:14:52Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1ca/live/d7740900-0228-11f2-857b-116d6e26972c.jpg"
+     "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T23:21:56Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg"
     },
     {
-     "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+     "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T19:13:56Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01ce/live/6558df90-0227-11f2-83aa-1be806eb3ef7.jpg"
+     "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T23:01:46Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg"
+    },
+    {
+     "title": "Who has made Troy's Premier League team of the week?",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T23:56:04Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png"
     }
    ]
   },
