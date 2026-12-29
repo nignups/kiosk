@@ -1,34 +1,63 @@
 {
- "updated": "2026-12-29T02:16:14Z",
+ "updated": "2026-12-29T09:54:44Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
-   "items": []
+   "items": [
+    {
+     "title": "Top court allows Yair Golan's defamation suit against Sara Netanyahu to proceed",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-29/ty-article/.premium/top-court-allows-golans-defamation-suit-against-sara-netanyahu-to-proceed/000001a2-c0e0-d347-a7a3-c5e03c450000",
+     "time": "2026-12-29T09:46:11Z",
+     "image": "https://img.haarets.co.il/bs/000001a0-5c7f-d9b7-abaf-fe7f37820001/c3/a5/35d8085a4bfc8301fbfd69c76aa7/sara-netanyahu.PNG?width=108&height=81"
+    },
+    {
+     "title": "Most Israelis want IDF to stay in Gaza, Lebanon, Syria buffer zones, JCFA poll finds",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/article-919663",
+     "time": "2026-12-29T09:34:35Z",
+     "image": null
+    },
+    {
+     "title": "Dozens arrested in northern Arab town following illegal protest amid fear of foreign influence",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-29/ty-article/.premium/dozens-arrested-in-arab-town-following-protest-amid-fear-of-foreign-influence/000001a2-c096-d9ea-a3f6-dfdfeb580000",
+     "time": "2026-12-29T08:50:09Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-c0d6-d347-a7a3-c5d626650000/42/03/769f34d2497295463be93d09bbe4/583988.jpg?width=108&height=81"
+    },
+    {
+     "title": "'Grave and despicable': IDF legal chief condemns rising nationalist crime in West Bank",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/article-919662",
+     "time": "2026-12-29T09:30:39Z",
+     "image": null
+    },
+    {
+     "title": "Bennett submits bill to declare Qatar 'enemy state' of Israel, accuses Doha of funding terrorism",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919658",
+     "time": "2026-12-29T08:49:59Z",
+     "image": null
+    },
+    {
+     "title": "Netanyahu seeks new haredi alliance that could break up United Torah Judaism",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919656",
+     "time": "2026-12-29T08:24:53Z",
+     "image": null
+    }
+   ]
   },
   {
    "id": "uspol",
    "name": "US Politics",
    "items": [
     {
-     "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
-     "time": "2026-12-29T01:52:30Z",
-     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-assess-pfjv/28dc-assess-pfjv-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
-     "source": "Politico",
-     "link": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
-     "time": "2026-12-29T01:30:00Z",
-     "image": "https://static.politico.com/18/16/4609b03a4cb9ba2cb6be2af47245/u-s-congress-71279.jpg"
-    },
-    {
-     "title": "Meet the first Hmong American elected to statewide office in the U.S.",
+     "title": "4 million Americans lack a vote in Congress. Their delegates want change",
      "source": "NPR",
-     "link": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
-     "time": "2026-12-29T00:45:06Z",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change",
+     "time": "2026-12-29T09:43:07Z",
      "image": null
     }
    ]
@@ -36,23 +65,81 @@
   {
    "id": "uk",
    "name": "UK",
-   "items": []
+   "items": [
+    {
+     "title": "Firefighters tackle blaze in derelict hotel",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/creddlygvpvxo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T09:12:47Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0748/live/ef396c70-0358-11f2-b101-2b2b0c7800fe.png"
+    },
+    {
+     "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+     "time": "2026-12-29T09:05:45Z",
+     "image": "https://i.guim.co.uk/img/media/7e3f4286894c0d7bc1033696c12da3820a9ae07f/1131_0_6465_5172/master/6465.jpg?width=700&quality=85&auto=format&fit=max&s=0c15f99bd4d7785ecf07fab7cec5dc40"
+    },
+    {
+     "title": "Man arrested over murder of woman in Dulwich",
+     "source": "Sky News",
+     "link": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
+     "time": "2026-12-29T09:15:00Z",
+     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-delawyk-crescent-dulwich_7443520.jpg?20261229093506"
+    },
+    {
+     "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+     "time": "2026-12-29T09:00:45Z",
+     "image": "https://i.guim.co.uk/img/media/7cc25ae3aaed5bfba951ba831ac75b0401c86de5/998_0_5002_4002/master/5002.jpg?width=700&quality=85&auto=format&fit=max&s=e641dd944e0afba2aaa117d7dfee7f12"
+    }
+   ]
   },
   {
    "id": "football",
    "name": "Football",
-   "items": []
+   "items": [
+    {
+     "title": "The potential striker signings that could save a club's season",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T08:21:46Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093a/live/08a23be0-02b6-11f2-8f7a-674c63c71558.jpg"
+    },
+    {
+     "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+     "time": "2026-12-29T08:00:43Z",
+     "image": "https://i.guim.co.uk/img/media/4c178a50d00c81b7e5a755cd565c14261782e028/337_0_2442_1953/master/2442.jpg?width=700&quality=85&auto=format&fit=max&s=40fec586c97796055dabc637c52b9851"
+    },
+    {
+     "title": "Listen: Why do Celtic's numbers not add up? And what now for Hibs?",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sounds/play/p0pwhpmk?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T08:00:00Z",
+     "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwhpn4.jpg"
+    },
+    {
+     "title": "'Hibs eye Tottenham centre-back Dorrington' - gossip",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T09:12:12Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a488/live/79fb3dd0-0367-11f2-857b-116d6e26972c.png"
+    }
+   ]
   },
   {
    "id": "nufc",
    "name": "Newcastle United",
    "items": [
     {
-     "title": "Ex-Liverpool chief fears Newcastle could sell key duo next month after 'signal to the marketplace'",
+     "title": "Six players who could miss Newcastle vs Nottingham Forest as striker decision made",
      "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/transfer-news/ex-liverpool-chief-fears-newcastle-35110446",
-     "time": "2026-12-28T19:45:00Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/sport/football/football-news/article34708275.ece/ALTERNATES/s615/0_GettyImages-2295432034.jpg"
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/six-players-who-could-miss-35110855",
+     "time": "2026-12-29T08:00:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35110955.ece/ALTERNATES/s615/0_Ipswich-Town-v-Nottingham-Forest-Premier-League-Football-Portman-Road-Ipswich-UK-23-Oct-2026.jpg"
     },
     {
      "title": "‘With Woltemade we'd be in a title race’ says Newcastle fan",
