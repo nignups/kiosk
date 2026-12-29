@@ -1,194 +1,58 @@
 {
- "updated": "2026-12-28T18:49:43Z",
+ "updated": "2026-12-29T02:16:14Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
-   "items": [
-    {
-     "title": "'Europe is done for': An Israeli slogan takes an ironic turn after pro-Netanyahu riots",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-28/ty-article/.highlight/europe-is-done-for-israeli-slogan-takes-an-ironic-turn-after-racist-riots/000001a2-bd8d-d02c-affb-bf8f2f5d0000",
-     "time": "2026-12-28T17:57:53Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-b30d-dba8-a5f6-bfdf801a0000/d3/3c/cbb9555844959aa66cacc3df44b7/547904-2.jpg?width=108&height=81"
-    },
-    {
-     "title": "Eisenkot warns domestic divisions are Israel's greatest vulnerability as Iran threat looms",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919620",
-     "time": "2026-12-28T18:35:30Z",
-     "image": null
-    },
-    {
-     "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-     "time": "2026-12-28T17:16:46Z",
-     "image": "https://i.guim.co.uk/img/media/37da827a7fde9fcc45f2f360ef8b15fba09a9804/0_87_5606_4487/master/5606.jpg?width=700&quality=85&auto=format&fit=max&s=991b60c7d390de736534580a52ddd2a7"
-    },
-    {
-     "title": "Tally Gotliv reindicted for revealing Shin Bet operative's name after immunity expires",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-28/ty-article/.premium/tally-gotliv-reindicted-for-revealing-shin-bet-operatives-name/000001a2-bd94-dcd0-adbf-bd9522a00000",
-     "time": "2026-12-28T17:15:02Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-bd98-dcd0-adbf-bd9d5fb00000/82/76/e3b62da04d9981583484aa951e16/434143.jpg?width=108&height=81"
-    },
-    {
-     "title": "What is Hamas’ next move? - analysis",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919619",
-     "time": "2026-12-28T18:24:47Z",
-     "image": null
-    },
-    {
-     "title": "Eisenkot: Pro-Netanyahu protests fuel divisions our enemies could exploit",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-28/ty-article/.premium/netanyahu-calls-government-dictatorial-as-arab-leaders-warn-of-incitement/000001a2-bd77-dcd0-adbf-bd77ca390000",
-     "time": "2026-12-28T17:09:53Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-bd9c-dcd0-adbf-bd9d6fe30000/6e/b3/52c66e334adb88ad2e6f127b0f45/605128.jpg?width=108&height=81"
-    },
-    {
-     "title": "Defending champs Maccabi Tel Aviv, Hapoel Beersheba crash out of State Cup",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/culture/article-919613",
-     "time": "2026-12-28T18:07:50Z",
-     "image": null
-    },
-    {
-     "title": "Trump takes on Cuba: What it means for Israel - analysis",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919615",
-     "time": "2026-12-28T18:02:42Z",
-     "image": null
-    }
-   ]
+   "items": []
   },
   {
    "id": "uspol",
    "name": "US Politics",
    "items": [
     {
-     "title": "Bill Gates Has Donated at Least $10 Billion to a New Nonprofit",
+     "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
      "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html",
-     "time": "2026-12-28T18:28:40Z",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29pol-gates-fund-nyt-kvlh/29pol-gates-fund-nyt-kvlh-mediumSquareAt3X.jpg"
+     "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+     "time": "2026-12-29T01:52:30Z",
+     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-assess-pfjv/28dc-assess-pfjv-mediumSquareAt3X.jpg"
     },
     {
-     "title": "As Trump Defends U.S. Strikes on Cuba, He Offers Scant Evidence",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html",
-     "time": "2026-12-28T18:22:40Z",
-     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-pzml/28dc-trump-pzml-mediumSquareAt3X.jpg"
+     "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+     "source": "Politico",
+     "link": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
+     "time": "2026-12-29T01:30:00Z",
+     "image": "https://static.politico.com/18/16/4609b03a4cb9ba2cb6be2af47245/u-s-congress-71279.jpg"
     },
     {
-     "title": "Trump Asks Supreme Court to Allow Changes to Homelessness Program",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html",
-     "time": "2026-12-28T17:56:02Z",
-     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-scotus-homeless-wjlz/28dc-scotus-homeless-wjlz-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
-     "time": "2026-12-28T17:00:05Z",
-     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-tiktok-thmv/28dc-tiktok-thmv-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
-     "time": "2026-12-28T18:18:04Z",
-     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-public-power--01-blfm/20biz-public-power--01-blfm-mediumSquareAt3X.jpg"
+     "title": "Meet the first Hmong American elected to statewide office in the U.S.",
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
+     "time": "2026-12-29T00:45:06Z",
+     "image": null
     }
    ]
   },
   {
    "id": "uk",
    "name": "UK",
-   "items": [
-    {
-     "title": "British couple in Iran sign letter appealing for help",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-28T18:24:06Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df05/live/89b9de10-6a7a-11f1-8e56-530bbb41ec43.jpg"
-    },
-    {
-     "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-     "time": "2026-12-28T18:37:22Z",
-     "image": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=700&quality=85&auto=format&fit=max&s=0be0224ef37f28fd947e7bf116e83085"
-    },
-    {
-     "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-     "time": "2026-12-28T17:46:51Z",
-     "image": "https://i.guim.co.uk/img/media/3523308c7677b1792f54d2146bc1f1e8ab342db6/1341_0_6726_5381/master/6726.jpg?width=700&quality=85&auto=format&fit=max&s=d3c8175bf29640076db6fd1f069dc320"
-    },
-    {
-     "title": "Mike Watts obituary",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/politics/2026/dec/28/mike-watts-obituary",
-     "time": "2026-12-28T17:44:45Z",
-     "image": "https://i.guim.co.uk/img/media/e61ada95901e61c3b299958a67d7056c2c7d3b33/38_180_927_742/master/927.jpg?width=700&quality=85&auto=format&fit=max&s=9f0d7ab0140cf733ebffc56ba8e36a73"
-    }
-   ]
+   "items": []
   },
   {
    "id": "football",
    "name": "Football",
-   "items": [
-    {
-     "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-28T17:40:29Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg"
-    },
-    {
-     "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
-     "time": "2026-12-28T18:00:26Z",
-     "image": "https://i.guim.co.uk/img/media/13f345546cb61325fe0ad9f4fb905950a45540c8/1443_1361_4238_3392/master/4238.jpg?width=700&quality=85&auto=format&fit=max&s=dfc674108bd12d9671dcbda3da0c2216"
-    },
-    {
-     "title": "Man Utd transfer stance could open door to Amad exit",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-28T17:25:57Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg"
-    },
-    {
-     "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
-     "time": "2026-12-28T17:54:04Z",
-     "image": "https://i.guim.co.uk/img/media/749be34512640a5766748fa289228d3d59861042/136_159_2361_1889/master/2361.jpg?width=700&quality=85&auto=format&fit=max&s=59f7ea4794b3e6db15e62b54db4900fa"
-    }
-   ]
+   "items": []
   },
   {
    "id": "nufc",
    "name": "Newcastle United",
    "items": [
     {
-     "title": "False dawn, not fooling anyone, best in Europe - Newcastle United's 4 winners and 4 losers in 2026",
+     "title": "Ex-Liverpool chief fears Newcastle could sell key duo next month after 'signal to the marketplace'",
      "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/false-dawn-not-fooling-anyone-35084899",
-     "time": "2026-12-28T18:00:00Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35092190.ece/ALTERNATES/s615/0_Winslose.jpg"
-    },
-    {
-     "title": "Newcastle United's next six fixtures compared to Euro rivals with huge challenge",
-     "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-uniteds-next-six-fixtures-35110445",
-     "time": "2026-12-28T17:00:00Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35110649.ece/ALTERNATES/s615/0_Newcastle-United-v-Manchester-City-Premier-League-202627.jpg"
+     "link": "https://www.chroniclelive.co.uk/sport/football/transfer-news/ex-liverpool-chief-fears-newcastle-35110446",
+     "time": "2026-12-28T19:45:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/sport/football/football-news/article34708275.ece/ALTERNATES/s615/0_GettyImages-2295432034.jpg"
     },
     {
      "title": "‘With Woltemade we'd be in a title race’ says Newcastle fan",
