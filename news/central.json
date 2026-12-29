@@ -1,50 +1,57 @@
 {
- "updated": "2026-12-29T09:54:44Z",
+ "updated": "2026-12-29T17:49:34Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Top court allows Yair Golan's defamation suit against Sara Netanyahu to proceed",
+     "title": "Israel's state prosecutor urges court to reject election fraud allegations",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-29/ty-article/.premium/top-court-allows-golans-defamation-suit-against-sara-netanyahu-to-proceed/000001a2-c0e0-d347-a7a3-c5e03c450000",
-     "time": "2026-12-29T09:46:11Z",
-     "image": "https://img.haarets.co.il/bs/000001a0-5c7f-d9b7-abaf-fe7f37820001/c3/a5/35d8085a4bfc8301fbfd69c76aa7/sara-netanyahu.PNG?width=108&height=81"
+     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-29/ty-article/.premium/israels-state-prosecutor-urges-court-to-reject-election-fraud-allegations/000001a2-c26d-da91-afeb-eaff55fb0000",
+     "time": "2026-12-29T17:17:04Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-c281-da91-afeb-ea9f08940000/a0/2e/9b1795844bf5a2719abb2b72ec96/482903.jpg?width=108&height=81"
     },
     {
-     "title": "Most Israelis want IDF to stay in Gaza, Lebanon, Syria buffer zones, JCFA poll finds",
+     "title": "‘The Survivor in a Tuxedo’ examines Elie Wiesel’s choices, legacy",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919663",
-     "time": "2026-12-29T09:34:35Z",
+     "link": "https://www.jpost.com/israel-news/culture/article-919727",
+     "time": "2026-12-29T17:38:08Z",
      "image": null
     },
     {
-     "title": "Dozens arrested in northern Arab town following illegal protest amid fear of foreign influence",
+     "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+     "time": "2026-12-29T16:58:14Z",
+     "image": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=85cef7cbd89c9ecc8f6638c4740b4865"
+    },
+    {
+     "title": "New Israeli settlement would 'destroy natural habitats,' environmentalists warn",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-29/ty-article/.premium/dozens-arrested-in-arab-town-following-protest-amid-fear-of-foreign-influence/000001a2-c096-d9ea-a3f6-dfdfeb580000",
-     "time": "2026-12-29T08:50:09Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-c0d6-d347-a7a3-c5d626650000/42/03/769f34d2497295463be93d09bbe4/583988.jpg?width=108&height=81"
+     "link": "https://www.haaretz.com/science-and-health/nature-environment/2026-12-29/ty-article/.premium/new-israeli-settlement-would-destroy-natural-habitats-environmentalists-warn/000001a2-c1ed-dd7b-a3aa-e3ff8f170000",
+     "time": "2026-12-29T17:05:22Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-c220-d02c-affb-ef26fa900000/80/cd/1c2481b4499c875a866b04b9b63a/609261-2.jpg?width=108&height=81"
     },
     {
-     "title": "'Grave and despicable': IDF legal chief condemns rising nationalist crime in West Bank",
+     "title": "NSC head Nitzan Alon to meet Vance, Witkoff in Ohio as US weighs possible Iran deal",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919662",
-     "time": "2026-12-29T09:30:39Z",
+     "link": "https://www.jpost.com/israel-news/article-919725",
+     "time": "2026-12-29T17:36:23Z",
      "image": null
     },
     {
-     "title": "Bennett submits bill to declare Qatar 'enemy state' of Israel, accuses Doha of funding terrorism",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919658",
-     "time": "2026-12-29T08:49:59Z",
-     "image": null
+     "title": "Israel's national security adviser Nitzan Alon to meet U.S. Vice President Vance",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-29/ty-article/.premium/israels-national-security-adviser-nitzan-alon-to-meet-u-s-vice-president-vance/000001a2-c284-da8c-a9e3-dafed8db0000",
+     "time": "2026-12-29T16:14:51Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-c2ba-d32d-adea-f6fb0ee90000/7a/7b/ef00a456497cb9bafc85c3a15d17/nitzan-alon-jd-vance.PNG?width=108&height=81"
     },
     {
-     "title": "Netanyahu seeks new haredi alliance that could break up United Torah Judaism",
+     "title": "State urges court to reject Likud, Otzma Yehudit appeals against election results",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919656",
-     "time": "2026-12-29T08:24:53Z",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919718",
+     "time": "2026-12-29T16:22:08Z",
      "image": null
     }
    ]
@@ -54,11 +61,25 @@
    "name": "US Politics",
    "items": [
     {
-     "title": "4 million Americans lack a vote in Congress. Their delegates want change",
+     "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
+     "time": "2026-12-29T17:19:06Z",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-portland-recycling-1-ptgh/29nat-portland-recycling-1-ptgh-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
      "source": "NPR",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change",
-     "time": "2026-12-29T09:43:07Z",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+     "time": "2026-12-29T15:52:49Z",
      "image": null
+    },
+    {
+     "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+     "time": "2026-12-29T15:53:48Z",
+     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg"
     }
    ]
   },
@@ -67,32 +88,60 @@
    "name": "UK",
    "items": [
     {
-     "title": "Firefighters tackle blaze in derelict hotel",
+     "title": "UK 'can't support' US strikes on Cuba, says Burnham",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/creddlygvpvxo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T09:12:47Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0748/live/ef396c70-0358-11f2-b101-2b2b0c7800fe.png"
+     "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T15:51:58Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20f2/live/386033c0-0381-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-     "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+     "title": "New AI tool spots heart inflammation years before it can cause heart attack",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-     "time": "2026-12-29T09:05:45Z",
-     "image": "https://i.guim.co.uk/img/media/7e3f4286894c0d7bc1033696c12da3820a9ae07f/1131_0_6465_5172/master/6465.jpg?width=700&quality=85&auto=format&fit=max&s=0c15f99bd4d7785ecf07fab7cec5dc40"
+     "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+     "time": "2026-12-29T17:00:03Z",
+     "image": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=016faa23a3e55fd09ba4b2ad526ee7a6"
     },
     {
-     "title": "Man arrested over murder of woman in Dulwich",
-     "source": "Sky News",
-     "link": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
-     "time": "2026-12-29T09:15:00Z",
-     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-delawyk-crescent-dulwich_7443520.jpg?20261229093506"
+     "title": "Discount retailer Poundstretcher on brink of administration",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T16:18:28Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg"
     },
     {
-     "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+     "title": "Tell us: have you left the south of England and moved to Scotland to escape the heat?",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
-     "time": "2026-12-29T09:00:45Z",
-     "image": "https://i.guim.co.uk/img/media/7cc25ae3aaed5bfba951ba831ac75b0401c86de5/998_0_5002_4002/master/5002.jpg?width=700&quality=85&auto=format&fit=max&s=e641dd944e0afba2aaa117d7dfee7f12"
+     "link": "https://www.theguardian.com/uk-news/2026/dec/29/left-south-england-moved-house-scotland-heat-climate-change",
+     "time": "2026-12-29T16:06:25Z",
+     "image": "https://i.guim.co.uk/img/media/bb9f80aaa85935c9bdc4d577e47f7fef2f604cec/300_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=f03606c8404aff861556cd32a26489fb"
+    },
+    {
+     "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T16:09:29Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6830/live/1bec0c70-039d-11f2-95fd-433a5331e6e7.jpg"
+    },
+    {
+     "title": "More than 18,000 cases of children attacking parents recorded by police in England last year",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england",
+     "time": "2026-12-29T16:00:01Z",
+     "image": "https://i.guim.co.uk/img/media/9d05b9985e3530001e7ff7c67c8d2302aaa60497/0_0_4176_3341/master/4176.jpg?width=700&quality=85&auto=format&fit=max&s=f382ebb2c3dd0b55b439c72bfb37a132"
+    },
+    {
+     "title": "Tribute to dad stabbed outside home on Christmas Day",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/crd6653ew5eno?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T16:06:35Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a04f/live/d237dcf0-039a-11f2-961e-b970dd85c568.jpg"
+    },
+    {
+     "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
+     "time": "2026-12-29T16:00:02Z",
+     "image": "https://i.guim.co.uk/img/media/aac694b53a356c8d8c3e2c4f577dfa0a4cfbc1f4/809_1190_5050_4042/master/5050.jpg?width=700&quality=85&auto=format&fit=max&s=482677bc68f4ceb4dac234a9d9feb5cf"
     }
    ]
   },
@@ -101,32 +150,18 @@
    "name": "Football",
    "items": [
     {
-     "title": "The potential striker signings that could save a club's season",
+     "title": "Aluko likely to lead Ipswich in next two games",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T08:21:46Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093a/live/08a23be0-02b6-11f2-8f7a-674c63c71558.jpg"
+     "link": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T17:20:53Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d367/live/9b04ead0-03a3-11f2-9391-51c9875fea60.jpg"
     },
     {
-     "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
-     "time": "2026-12-29T08:00:43Z",
-     "image": "https://i.guim.co.uk/img/media/4c178a50d00c81b7e5a755cd565c14261782e028/337_0_2442_1953/master/2442.jpg?width=700&quality=85&auto=format&fit=max&s=40fec586c97796055dabc637c52b9851"
-    },
-    {
-     "title": "Listen: Why do Celtic's numbers not add up? And what now for Hibs?",
+     "title": "Celtic not in 'bad shape' for title run-in - Forrest",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sounds/play/p0pwhpmk?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T08:00:00Z",
-     "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwhpn4.jpg"
-    },
-    {
-     "title": "'Hibs eye Tottenham centre-back Dorrington' - gossip",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T09:12:12Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a488/live/79fb3dd0-0367-11f2-857b-116d6e26972c.png"
+     "link": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T16:47:20Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d7c/live/70233ed0-03a2-11f2-9391-51c9875fea60.jpg"
     }
    ]
   },
@@ -135,11 +170,18 @@
    "name": "Newcastle United",
    "items": [
     {
-     "title": "Six players who could miss Newcastle vs Nottingham Forest as striker decision made",
+     "title": "William Osula gets two-word Newcastle United transfer message ahead of January window",
      "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/six-players-who-could-miss-35110855",
-     "time": "2026-12-29T08:00:00Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35110955.ece/ALTERNATES/s615/0_Ipswich-Town-v-Nottingham-Forest-Premier-League-Football-Portman-Road-Ipswich-UK-23-Oct-2026.jpg"
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/william-osula-gets-two-word-35114048",
+     "time": "2026-12-29T17:00:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35032249.ece/ALTERNATES/s615/0_Newcastle-United-v-Manchester-United-Premier-League-202627.jpg"
+    },
+    {
+     "title": "Matthias Jaissle grilled on Sean Steur axe as Newcastle United star mystery addressed",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/matthias-jaissle-grilled-sean-steur-35114196",
+     "time": "2026-12-29T16:00:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35025152.ece/ALTERNATES/s615/0_SS.jpg"
     },
     {
      "title": "‘With Woltemade we'd be in a title race’ says Newcastle fan",
