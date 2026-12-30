@@ -1,92 +1,21 @@
 {
- "updated": "2026-12-29T23:19:57Z",
+ "updated": "2026-12-30T03:41:02Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
-   "items": [
-    {
-     "title": "Netanyahu's greatest political trick was making himself seem invincible",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/opinion/2026-12-30/ty-article-opinion/.premium/netanyahus-greatest-political-trick-was-making-himself-seem-invincible/000001a2-c345-d02c-affb-ef47684e0000",
-     "time": "2026-12-29T22:47:30Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-c376-da91-afeb-ebff4ee40000/8d/c1/af0a97ce4931990ee92b438ff014/577591-2.jpg?width=108&height=81"
-    },
-    {
-     "title": "Anti-government riots cause NIS 1.8 million in damage to Ayalon Highway in two weeks",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919752",
-     "time": "2026-12-29T22:31:07Z",
-     "image": null
-    },
-    {
-     "title": "Jewish, Arab activists march in Jaffa against far-right attacks on Arab citizens",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/2026-12-30/ty-article/.premium/jewish-arab-activists-march-in-jaffa-against-far-right-attacks-on-arab-citizens/000001a2-c30e-d02c-affb-ef0e08030000",
-     "time": "2026-12-29T22:44:03Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-c340-d347-a7a3-c7c04beb0001/57/f1/121c506a4263b6ad5f56509c7290/whatsapp-image-2026-12-29-at-7-45-06-pm.jpeg?width=108&height=81"
-    },
-    {
-     "title": "Israeli intelligence told Trump that Cuba received drones from Iran which could be used against US",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919751",
-     "time": "2026-12-29T21:58:00Z",
-     "image": null
-    },
-    {
-     "title": "Israel's Education Ministry summons teacher over social media posts critical of Netanyahu",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/2026-12-30/ty-article/.premium/israels-education-ministry-summons-teacher-over-posts-critical-of-netanyahu/000001a2-c297-d347-a7a3-c797b8440000",
-     "time": "2026-12-29T22:00:21Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-c2ca-d347-a7a3-c7cadfae0000/a5/f9/cbf549174530b218cb1e3ea5f3b5/803386.jpg?width=108&height=81"
-    },
-    {
-     "title": "Netanyahu refuses to vacate PM’s residence until security upgrades at private home are completed",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919750",
-     "time": "2026-12-29T21:54:16Z",
-     "image": null
-    },
-    {
-     "title": "Trump was briefed on Israeli intel about Iranian drones in Cuba, sources say",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/us-news/2026-12-29/ty-article/trump-was-briefed-on-israeli-intel-about-iranian-drones-in-cuba-sources-say/000001a2-c3c4-df37-aff6-dbf637060000",
-     "time": "2026-12-29T21:54:33Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-c23b-da91-afeb-eabf561b0000/0c/7e/6499bb2c45bca1a261f947747070/605442.jpg?width=108&height=81"
-    },
-    {
-     "title": "Israeli police strip-search 16-year-old girl arrested at anti-government protest",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-29/ty-article/.premium/israeli-police-strip-search-16-year-old-girl-arrested-at-anti-government-protest/000001a2-c325-dd7b-a3aa-e3f7ab4d0000",
-     "time": "2026-12-29T21:43:55Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-c325-dd7b-a3aa-e3f7ac800000/ba/8c/a7a03b4c465e9f18e0aefc86219e/510665.jpg?width=108&height=81"
-    }
-   ]
+   "items": []
   },
   {
    "id": "uspol",
    "name": "US Politics",
    "items": [
     {
-     "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
+     "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
      "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
-     "time": "2026-12-29T22:49:36Z",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-americans-voices-2-tmgw/29nat-americans-voices-2-tmgw-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
-     "source": "NPR",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
-     "time": "2026-12-29T22:10:55Z",
-     "image": null
-    },
-    {
-     "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
-     "time": "2026-12-29T22:11:31Z",
-     "image": "https://static01.nyt.com/images/2026/12/29/arts/29vid-shooting-timmerman-v/29vid-shooting-timmerman-v-mediumSquareAt3X.jpg"
+     "link": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+     "time": "2026-12-30T02:25:00Z",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-rubio-castro-gjtp/29dc-rubio-castro-gjtp-mediumSquareAt3X.jpg"
     }
    ]
   },
@@ -95,103 +24,25 @@
    "name": "UK",
    "items": [
     {
-     "title": "Electric Cross ends Greaves' dream run",
+     "title": "Will shops open on New Year's Day and are trains running? Your festive guide",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T22:29:51Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ee1/live/120ab0e0-03d3-11f2-9789-d34d7df2383c.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T02:22:06Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg"
     },
     {
-     "title": "First woman to reach fourth round of World Darts Championship knocked out",
-     "source": "Sky News",
-     "link": "https://news.sky.com/story/first-woman-to-reach-fourth-round-of-world-darts-championship-knocked-out-13628488",
-     "time": "2026-12-29T21:48:00Z",
-     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-beau-greaves-world-darts-championship_7444041.jpg?20261229221216"
-    },
-    {
-     "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T22:12:18Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c2a/live/8b692a40-03d1-11f2-9789-d34d7df2383c.jpg"
-    },
-    {
-     "title": "Cyber attacks are a question of 'when, not if', expert warns",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/crx277q3d048o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T21:39:00Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3261/live/1c1f0e10-f9ff-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-     "title": "Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cjx2rvxr6969o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T22:49:40Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9954/live/e15b18b0-0399-11f2-961e-b970dd85c568.jpg"
+     "title": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast",
+     "time": "2026-12-30T03:00:09Z",
+     "image": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/1_0_2499_2000/master/2499.jpg?width=700&quality=85&auto=format&fit=max&s=7b0950c348879144b99d984f7a3fe2c4"
     }
    ]
   },
   {
    "id": "football",
    "name": "Football",
-   "items": [
-    {
-     "title": "Leeds in dreamland as Farke 'inspired' by 'massive club'",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T23:12:26Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg"
-    },
-    {
-     "title": "Manchester City drop Donnarumma then two points at improved Everton",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-     "time": "2026-12-29T22:22:14Z",
-     "image": "https://i.guim.co.uk/img/media/a1ebea8a10aa9c901e2bbb5a50eabff9882db199/432_117_3739_2991/master/3739.jpg?width=700&quality=85&auto=format&fit=max&s=380931c8272e796bab2d92f7e8b0042c"
-    },
-    {
-     "title": "Everton left to rue missed chances in goalless draw against Man City",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T22:58:30Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dd0/live/87e7dca0-03da-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-     "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
-     "time": "2026-12-29T21:37:02Z",
-     "image": "https://i.guim.co.uk/img/media/ff969e12cefbce51a451d87b35b184392890a800/862_198_3368_2694/master/3368.jpg?width=700&quality=85&auto=format&fit=max&s=dcec9981ff490c70819f10cda941e23e"
-    },
-    {
-     "title": "Five star Leeds thrash Hull to move into top four",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T22:29:08Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
-     "time": "2026-12-29T21:42:01Z",
-     "image": "https://i.guim.co.uk/img/media/48dcb460303b436dd56b50ef88104d75ab0a02af/1150_205_1874_1499/master/1874.jpg?width=700&quality=85&auto=format&fit=max&s=f25161bb3057d9e45f6d802c585c6501"
-    },
-    {
-     "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T22:12:39Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1992/live/e7b82580-03d1-11f2-9789-d34d7df2383c.jpg"
-    },
-    {
-     "title": "Premier League news: Arteta keen to play Dowman more, Pochettino avoids the table",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-     "time": "2026-12-29T22:44:54Z",
-     "image": "https://i.guim.co.uk/img/media/f81d811dbf637976eb1326750ce34b5cd504a410/925_144_1137_910/master/1137.jpg?width=700&quality=85&auto=format&fit=max&s=36cab74e7bbe347cde07889c8cd97e70"
-    }
-   ]
+   "items": []
   },
   {
    "id": "nufc",
