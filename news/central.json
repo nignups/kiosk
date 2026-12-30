@@ -1,21 +1,113 @@
 {
- "updated": "2026-12-30T03:41:02Z",
+ "updated": "2026-12-30T11:40:36Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
-   "items": []
+   "items": [
+    {
+     "title": "Sports minister condemns soccer fans' chants targeting Arab lawmaker Ahmad Tibi",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/sports/2026-12-30/ty-article/.premium/fifa-racism-ruling-hangs-over-israeli-soccer-chiefs-rebuke-of-anti-arab-chants/000001a2-c661-da8c-a9e3-deffdc320000",
+     "time": "2026-12-30T10:43:32Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-c675-db46-a1aa-ef7db9140000/42/45/ffa621f74f60b7301bd1a7eba92e/612284.jpg?width=108&height=81"
+    },
+    {
+     "title": "Israel set to have welcomed 1.2 million tourists in 2026 as postwar recovery gathers pace",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/article-919798",
+     "time": "2026-12-30T10:45:55Z",
+     "image": null
+    },
+    {
+     "title": "A fond farewell, scales and all: Israel's first crocodile farm closes after 45 years",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/2026-12-30/ty-article/.premium/a-fond-farewell-scales-and-all-israels-first-crocodile-farm-closes/000001a2-c5c2-d46a-a9f7-fdde2d610000",
+     "time": "2026-12-30T10:26:52Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-c5c2-d46a-a9f7-fdde30090000/7d/c4/79cb1897ef2aa3a425010369382e/1578935622.jpg?width=108&height=81"
+    },
+    {
+     "title": "'Neither a peace agreement nor a security agreement': Eisenkot confirms dialogue with US on Syria",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/article-919797",
+     "time": "2026-12-30T10:41:35Z",
+     "image": null
+    },
+    {
+     "title": "Israel detains Palestinian American citizen, drawing backlash from U.S. Democrats",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/2026-12-30/ty-article/.premium/israels-detention-of-u-s-citizen-draws-backlash-from-democratic-lawmakers/000001a2-c60a-da91-afeb-ee9fdc8c0000",
+     "time": "2026-12-30T10:13:07Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-c672-d02c-affb-ef76d4d80001/66/1c/b125a088477e951214aaf0d6dfb8/havwl9twiaejwkr.webp?width=108&height=81"
+    },
+    {
+     "title": "Arab Israeli government adviser quits after backlash over 2021 pro-Palestine posts",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-30/ty-article/.premium/deputy-ministers-arab-spokesperson-quits-amid-backlash-over-past-comments/000001a2-c62a-d386-a7b7-e6ae183b0000",
+     "time": "2026-12-30T09:52:46Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-c62a-d386-a7b7-e6ae19210000/e6/05/89477ee6441689a6fb455b24320e/599633.jpg?width=108&height=81"
+    }
+   ]
   },
   {
    "id": "uspol",
    "name": "US Politics",
    "items": [
     {
-     "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+     "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
      "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
-     "time": "2026-12-30T02:25:00Z",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-rubio-castro-gjtp/29dc-rubio-castro-gjtp-mediumSquareAt3X.jpg"
+     "link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+     "time": "2026-12-30T10:03:19Z",
+     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-dsa-cuba-01-zwft/30pol-dsa-cuba-01-zwft-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "Five moments that defined the U.S.-Cuba relationship",
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+     "time": "2026-12-30T10:45:00Z",
+     "image": null
+    },
+    {
+     "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+     "time": "2026-12-30T10:18:27Z",
+     "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+     "time": "2026-12-30T10:00:00Z",
+     "image": null
+    },
+    {
+     "title": "After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
+     "time": "2026-12-30T10:01:53Z",
+     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-hamilton-tmlc/30dc-hamilton-tmlc-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "How the social safety net has shrunk under Trump",
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+     "time": "2026-12-30T10:00:00Z",
+     "image": null
+    },
+    {
+     "title": "A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html",
+     "time": "2026-12-30T10:01:21Z",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/2026-12-18-surprise-billing-errors-index/2026-12-18-surprise-billing-errors-index-mediumSquareAt3X.png"
+    },
+    {
+     "title": "Over 1,000 small businesses ask new Democrat-led Congress for tariff relief",
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
+     "time": "2026-12-30T09:43:15Z",
+     "image": null
     }
    ]
   },
@@ -24,36 +116,128 @@
    "name": "UK",
    "items": [
     {
-     "title": "Will shops open on New Year's Day and are trains running? Your festive guide",
+     "title": "Man charged with murder of woman in Dulwich",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T02:22:06Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T10:28:17Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-     "title": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
+     "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast",
-     "time": "2026-12-30T03:00:09Z",
-     "image": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/1_0_2499_2000/master/2499.jpg?width=700&quality=85&auto=format&fit=max&s=7b0950c348879144b99d984f7a3fe2c4"
+     "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+     "time": "2026-12-30T11:32:07Z",
+     "image": "https://i.guim.co.uk/img/media/d4d3190de977ac69d734cfc431916a140032d1de/692_0_4588_3670/master/4588.jpg?width=700&quality=85&auto=format&fit=max&s=9f667aa577442d560db9aba6168da724"
+    },
+    {
+     "title": "Murder investigation launched after man stabbed to death",
+     "source": "Sky News",
+     "link": "https://news.sky.com/story/murder-investigation-after-man-stabbed-to-death-in-london-13628604",
+     "time": "2026-12-30T10:20:00Z",
+     "image": "https://e3.365dm.com/26/12/1920x1080/skynews-maysoule-road-london_7444280.jpg?20261230103537"
+    },
+    {
+     "title": "Man in his 30s stabbed to death in south London",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T10:02:41Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg"
+    },
+    {
+     "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
+     "time": "2026-12-30T10:58:37Z",
+     "image": "https://i.guim.co.uk/img/media/50d4376ff1b4301c72fe1706e6d884132cde0ff3/373_0_6713_5370/master/6713.jpg?width=700&quality=85&auto=format&fit=max&s=821440b63b71f5da15e99e58d63ec459"
+    },
+    {
+     "title": "Barra faces empty supermarket shelves into the new year as ferries cancelled",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T10:47:17Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9c2/live/7dd14e30-043a-11f2-867a-3f6d23f2a099.jpg"
+    },
+    {
+     "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+     "time": "2026-12-30T10:49:18Z",
+     "image": "https://i.guim.co.uk/img/media/0f22f8d4a9fe1bf2427889753ad338156f3b557f/460_1076_1876_1499/master/1876.jpg?width=700&quality=85&auto=format&fit=max&s=e3ce44491d52612d163cc08c1cbc3544"
+    },
+    {
+     "title": "Stolen Christmas presents returned to family",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cm79982l7r3yo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T10:54:22Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ae/live/83684650-043a-11f2-867a-3f6d23f2a099.jpg"
     }
    ]
   },
   {
    "id": "football",
    "name": "Football",
-   "items": []
+   "items": [
+    {
+     "title": "Fifa said NI players needed British passport in 2006",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T10:31:39Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97ce/live/5e56fdc0-0390-11f2-961e-b970dd85c568.jpg"
+    },
+    {
+     "title": "The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/2026/dec/30/match-of-the-day-extract-football-look-away-now",
+     "time": "2026-12-30T10:00:17Z",
+     "image": "https://i.guim.co.uk/img/media/a0c2d61fbd95a16a69ceff4d4bbf9c96ab034270/38_0_3130_2505/master/3130.jpg?width=700&quality=85&auto=format&fit=max&s=a73b555120dd2682d00d6be127cba743"
+    },
+    {
+     "title": "Mackay leaves Hibs amid recruitment restructure",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T11:22:04Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fa/live/41fcb5e0-0442-11f2-b2f2-99ab563de293.jpg"
+    },
+    {
+     "title": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
+     "time": "2026-12-30T10:00:18Z",
+     "image": "https://i.guim.co.uk/img/media/edbbea511137608c2da32a7f9fdbfdf89a85cdf7/420_0_4295_3438/master/4295.jpg?width=700&quality=85&auto=format&fit=max&s=ebb20f06cd7af7cd2f15a76c65a2dfaa"
+    },
+    {
+     "title": "Cardiff's Moylan living the dream amid transfer talk",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T11:15:08Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33cd/live/dfce0fd0-0438-11f2-867a-3f6d23f2a099.jpg"
+    },
+    {
+     "title": "Rangers set to offer Raskin new deal - Gossip",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T09:43:08Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47ef/live/1c55a7a0-0435-11f2-b462-6bbda1ac84cb.png"
+    }
+   ]
   },
   {
    "id": "nufc",
    "name": "Newcastle United",
    "items": [
     {
-     "title": "Two failed transfers loom large but Newcastle may have found one to banish Alexander Isak ghost",
+     "title": "Newcastle United's Player of 2026 decided as trio in frame after tight vote",
      "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/two-failed-transfers-loom-large-35112788",
-     "time": "2026-12-29T18:30:00Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35113269.ece/ALTERNATES/s615/0_imagemaker-2026-12-29T102707833.jpg"
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-uniteds-player-2026-decided-35113388",
+     "time": "2026-12-30T11:00:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35116849.ece/ALTERNATES/s615/0_imagemaker-2026-12-30T081035963.jpg"
+    },
+    {
+     "title": "Nick Woltemade informs Newcastle United he intends to quit in 2027 with candid statement",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/nick-woltemade-informs-newcastle-united-35117116",
+     "time": "2026-12-30T10:00:22Z",
+     "image": "https://i2-prod.football.london/incoming/article34762942.ece/ALTERNATES/s615/0_Juventus-v-NEC-Nijmegen-UEFA-Europa-League.jpg"
     },
     {
      "title": "‘With Woltemade we'd be in a title race’ says Newcastle fan",
