@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-31T00:36:35Z",
+ "updated": "2026-12-31T07:13:26Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Delivery robot firm backed by Sam Altman sets its sights on Tel Aviv sidewalks",
+     "title": "Three IDF commanders questioned over Gaza human shields for first time since Haaretz exposé",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/tech-news/2026-12-31/ty-article/.premium/delivery-robot-firm-backed-by-sam-altman-sets-its-sights-on-tel-aviv-sidewalks/000001a2-c947-d607-a7ff-fb5f03a10000",
-     "time": "2026-12-30T23:35:45Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-c94c-dc56-a5ef-df7d63df0000/35/c2/8089cf074376a49299dd552564ec/258110.jpg?width=108&height=81"
+     "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-31/ty-article/.premium/three-idf-battalion-commanders-probed-over-use-of-human-shields-in-gaza/000001a2-cac7-d295-a7ef-decf6f970000",
+     "time": "2026-12-31T06:31:00Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-cacc-dc56-a5ef-dffd6f4b0001/05/16/7b103f894292b6cd677de3951751/509232.webp?width=108&height=81"
     },
     {
-     "title": "Lapid instructs Miami consul not to assist MKs, families without approval",
+     "title": "Golan announces crime cabinet, accuses Ben-Gvir of abandoning Arab society amid rising crime rates",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919883",
-     "time": "2026-12-31T00:07:12Z",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919892",
+     "time": "2026-12-31T06:11:38Z",
      "image": null
     },
     {
-     "title": "Even for Israel's most liberal voices, war in Gaza is the only solution",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/opinion/2026-12-31/ty-article-opinion/.premium/even-for-israels-most-liberal-voices-war-in-gaza-is-the-only-solution/000001a2-c91b-de77-a7e7-fbbb723f0000",
-     "time": "2026-12-30T23:12:25Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-7a8e-d2a0-a7f3-7bae68aa0000/91/f7/2204796a4db98b3c13d75b1f1886/490971.jpg?width=108&height=81"
+     "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+     "time": "2026-12-31T07:00:46Z",
+     "image": "https://i.guim.co.uk/img/media/de7ecebb4a517c0f0778bf85a2e97ae366d9b955/310_60_7382_5913/master/7382.jpg?width=700&quality=85&auto=format&fit=max&s=4153fd40433b6a5ca14fa5ea76d50708"
     },
     {
-     "title": "Eisenkot, you're wrong. Replace the Shin Bet chief",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/opinion/editorial/2026-12-31/ty-article-opinion/eisenkot-youre-wrong-replace-the-shin-bet-chief/000001a2-c91a-d04a-a5fe-df1ae6a90000",
-     "time": "2026-12-30T22:54:47Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-94ce-d329-a1a6-bfce441e0000/50/1d/a45f382343a19ccb0f7bf8bdbbd2/713683.jpg?width=108&height=81"
+     "title": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars | Simon Tisdall",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
+     "time": "2026-12-31T07:00:43Z",
+     "image": "https://i.guim.co.uk/img/media/b022fca9e4528051d95a61a54d48f4bcb7523a44/406_0_4742_3792/master/4742.jpg?width=700&quality=85&auto=format&fit=max&s=5ff55ba147ca4bc9c2ab0db024a481aa"
     }
    ]
   },
@@ -40,11 +40,11 @@
    "name": "US Politics",
    "items": [
     {
-     "title": "Trump Weighing New Round of Major Strikes Against Iran",
+     "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
      "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-     "time": "2026-12-31T00:28:42Z",
-     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-trump-iran-gkmh/30dc-trump-iran-gkmh-mediumSquareAt3X.jpg"
+     "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+     "time": "2026-12-31T06:23:13Z",
+     "image": "https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg"
     },
     {
      "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
@@ -52,20 +52,6 @@
      "link": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
      "time": "2026-12-31T14:00:09Z",
      "image": "https://static.politico.com/e7/a3/881323df4084ab8e62b9906217d4/tpp-issues-dealbreakers.png"
-    },
-    {
-     "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-     "source": "NPR",
-     "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-     "time": "2026-12-30T22:44:09Z",
-     "image": null
-    },
-    {
-     "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
-     "time": "2026-12-30T23:00:58Z",
-     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-encryption-tmkq/30dc-encryption-tmkq-mediumSquareAt3X.jpg"
     }
    ]
   },
@@ -74,39 +60,60 @@
    "name": "UK",
    "items": [
     {
-     "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+     "title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T00:07:05Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/cqkgg8exx9p4o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T06:02:50Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd95/live/d368ff60-0399-11f2-961e-b970dd85c568.jpg"
     },
     {
-     "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+     "title": "Wildcats breed in English countryside for first time in more than a century",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
-     "time": "2026-12-31T00:01:34Z",
-     "image": "https://i.guim.co.uk/img/media/d70bd652d69fd7948ba84b902ad63cdf8fc9c80c/909_0_2881_2305/master/2881.jpg?width=700&quality=85&auto=format&fit=max&s=12af4cec66286596b3494392cfa69865"
+     "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+     "time": "2026-12-31T07:00:45Z",
+     "image": null
     },
     {
-     "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+     "title": "Astronaut wants to inspire more girls into space",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T00:10:50Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d14/live/a1b81590-fd46-11f1-846a-eb263a05727a.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T06:14:43Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2f4/live/cc0233c0-045e-11f2-b858-7d969661e661.jpg"
     },
     {
-     "title": "UK study finds Black and Asian women much less likely to have successful IVF",
+     "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
-     "time": "2026-12-30T23:44:12Z",
-     "image": "https://i.guim.co.uk/img/media/171752763d9dea4a49e357b1b4cb457ab558112d/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=e4a366fcf68b25c5679f61ee981feb52"
+     "link": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
+     "time": "2026-12-31T07:00:45Z",
+     "image": "https://i.guim.co.uk/img/media/47c5913a19041d4a74ca4606c3dd6c3c415b1746/250_0_2624_2100/master/2624.jpg?width=700&quality=85&auto=format&fit=max&s=3bb71e29b564b7a552022c21551f90c4"
     },
     {
-     "title": "The dogs that survived a house of 'horror' and found loving homes",
+     "title": "WW1 soldier to get headstone a century after death",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T00:03:27Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbdd/live/786b1100-febe-11f1-b629-6b90790b66f4.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/c6177q810lnko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T05:50:53Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96b8/live/09d2cdb0-0458-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+     "title": "‘I take it personally’: safeguarding minister on weight of tackling violence against women",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/society/2026/dec/31/satvir-kaur-tackling-violence-against-women-responsibility",
+     "time": "2026-12-31T07:00:44Z",
+     "image": "https://i.guim.co.uk/img/media/32d3e65c908fe14398acdcc13b7cbaee5960a887/143_0_2749_2199/master/2749.jpg?width=700&quality=85&auto=format&fit=max&s=d24884417356a9580fca66057f306dbd"
+    },
+    {
+     "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T06:03:37Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8375/live/de621a60-0451-11f2-b858-7d969661e661.jpg"
+    },
+    {
+     "title": "‘Everything was smashed and broken’: the aftermath of June’s racist attacks in Belfast",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath",
+     "time": "2026-12-31T06:00:42Z",
+     "image": "https://i.guim.co.uk/img/media/fba16d8e1aa353006a58ca9399dfc7a80100a52c/52_0_2895_2317/master/2895.jpg?width=700&quality=85&auto=format&fit=max&s=9c85d9ee45dbc269e7829954d7d2cdf9"
     }
    ]
   },
@@ -115,60 +122,11 @@
    "name": "Football",
    "items": [
     {
-     "title": "Liverpool score five as they fight back to beat 10-man Villa",
+     "title": "Who am I? Plus today's other quizzes",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T23:10:31Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/957f/live/b06886c0-04a2-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "Nottingham Forest fight back to snatch draw against Newcastle",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T22:42:19Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/133d/live/3a4a99c0-04a1-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-     "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T22:36:52Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a888/live/3d57cf30-04a0-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "Why Man Utd's January agenda hangs on Rashford's future",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T00:08:49Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg"
-    },
-    {
-     "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T23:45:38Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e81f/live/12a85290-04a6-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T23:56:42Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d43/live/d20458e0-04a2-11f2-86c3-c5a2ba69f4de.jpg"
-    },
-    {
-     "title": "Who has made Troy's Premier League team of the week?",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T00:09:06Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/929c/live/e78eb460-04a9-11f2-a004-aba7af5787ba.png"
-    },
-    {
-     "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T00:06:24Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f06/live/37d01850-04ab-11f2-a639-f138f1fbb03c.jpg"
+     "link": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T06:29:03Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
     }
    ]
   },
@@ -177,25 +135,18 @@
    "name": "Newcastle United",
    "items": [
     {
+     "title": "Matthias Jaissle trust issue rears ugly head as Newcastle United boss must change - 5 things",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/matthias-jaissle-trust-issue-rears-35118703",
+     "time": "2026-12-31T06:00:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35120910.ece/ALTERNATES/s615/1_GettyImages-2312315267.jpg"
+    },
+    {
      "title": "Oliver Glasner post-match interview - Newcastle United v Nottingham Forest",
      "source": "BBC Sport",
      "link": "https://www.bbc.co.uk/sport/football/videos/c6wyy9gg3envo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-30T23:21:32Z",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3393/live/46b8ab20-04a1-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "Furious Matthias Jaissle blows his top as Newcastle United complain about fourth official clanger",
-     "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/furious-matthias-jaissle-blows-top-35120826",
-     "time": "2026-12-30T22:46:33Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35108214.ece/ALTERNATES/s615/0_Newcastle-United-v-Manchester-City-Premier-League-202627.jpg"
-    },
-    {
-     "title": "Nottingham Forest fight back to snatch draw against Newcastle",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T22:42:19Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/133d/live/3a4a99c0-04a1-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
      "title": "Newcastle let two-goal lead slip and Burns sees red in draw with Forest",
