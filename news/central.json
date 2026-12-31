@@ -1,65 +1,30 @@
 {
- "updated": "2026-12-31T15:38:21Z",
+ "updated": "2026-12-31T21:46:16Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Actress Ninette Dinar, who starred in classic Israeli films, dies at 98",
+     "title": "Trump says Israeli intelligence warned of possible Cuban drone attack on Mar-a-Lago",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/life/2026-12-31/ty-article-magazine/.premium/actress-ninette-dinar-who-starred-in-classic-israeli-films-dies-at-98/000001a2-cc08-db56-a3aa-cdadd0500000",
-     "time": "2026-12-31T15:20:45Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-cc88-d295-a7ef-dec9596c0001/e0/db/d95cb86247929307d82af9a08676/20261231-101439.jpg?width=108&height=81"
+     "link": "https://www.haaretz.com/us-news/2026-12-31/ty-article/trump-says-israel-warned-cuba-could-target-his-mar-a-lago-estate/000001a2-cdbf-dc56-a5ef-dfbf31950000",
+     "time": "2026-12-31T21:07:55Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-c241-da8c-a9e3-daffbaef0000/f5/5c/5b2790f24884a9ed5f0879d7ea26/605148.jpg?width=108&height=81"
     },
     {
-     "title": "Suspect wounded by Ben-Gurion Airport security after apparent car ramming, terror motive unlikely",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919968",
-     "time": "2026-12-31T14:21:06Z",
-     "image": null
+     "title": "Israeli deputy FM: Mistake to assume military strikes will make Iran surrender",
+     "source": "Haaretz",
+     "link": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/israeli-deputy-fm-mistake-to-assume-military-strikes-will-make-iran-surrender/000001a2-cdca-d607-a7ff-ffdf9d1d0000",
+     "time": "2026-12-31T20:33:13Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-cdcc-de77-a7e7-fffd785f0000/60/e6/597a3ca94914b1d5a2a0d92aee43/117397.jpg?width=108&height=81"
     },
     {
-     "title": "El Al drops flight attendants' makeup requirement after discrimination suit",
+     "title": "Israel's security cabinet convenes as Iran vows 'unlimited' response to any attack",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/el-al-drops-makeup-requirement-for-flight-attendants-following-lawsuit/000001a2-cbff-de77-a7e7-fbff0de30000",
-     "time": "2026-12-31T15:01:34Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-cc9d-de77-a7e7-febd2b970000/ce/c4/f76947514d9ea9f6c24e11eebe1b/624824-2.jpg?width=108&height=81"
-    },
-    {
-     "title": "Right-wing activists threatens Tel Aviv 'chaos' as police plan no extra forces ahead of planned Saturday night protests",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-31/ty-article/.premium/right-wing-activists-threatens-tel-aviv-chaos-as-police-plan-no-extra-forces/000001a2-cc2b-d607-a7ff-fe3fd1360000",
-     "time": "2026-12-31T14:58:05Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-cc3b-de77-a7e7-febb87310000/b5/bd/0982244e414fab26b5ab255f55ba/615599.jpg?width=108&height=81"
-    },
-    {
-     "title": "An AI family tree craze is pushing Europe's archivists to the brink",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/jewish/2026-12-31/ty-article/.premium/an-ai-family-tree-craze-is-pushing-europes-archivists-to-the-brink/000001a2-cc2f-d295-a7ef-deef751a0000",
-     "time": "2026-12-31T14:43:15Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-c255-dbd1-a3e7-ee779c810001/3b/7b/9431e65a41bdaae0dace8c1ac2bd/mishpaha-mag.jpg?width=108&height=81"
-    },
-    {
-     "title": "Report: Ben-Gurion Airport guards shoot, lightly wound man who tried to cross barrier",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-security/2026-12-31/ty-article/.premium/report-ben-gurion-airport-guards-shoot-man-who-tried-to-cross-barrier/000001a2-cc76-d295-a7ef-deff61630000",
-     "time": "2026-12-31T14:37:42Z",
-     "image": "https://img.haarets.co.il/bs/0000017f-dc17-db5a-a57f-dc7f3aa90000/59/6a/1b5e9a998ec52f9db559d2d863a3/1018316866.jpg?width=108&height=81"
-    },
-    {
-     "title": "Can Israel's main airport handle 23 million passengers in 2027?",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/can-israels-main-airport-handle-23-million-passengers-in-2027/000001a2-cbae-db56-a3aa-cbafe6290000",
-     "time": "2026-12-31T14:25:50Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-cbae-db56-a3aa-cbaff2b00000/ff/aa/1d36d78549a4839a8ae540cdfd8e/456402.jpg?width=108&height=81"
-    },
-    {
-     "title": "Netanyahu aide linked to smear campaign against former Bar Association chief before Likud's primary",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/israel-politics/2026-12-31/ty-article/.premium/netanyahu-aide-linked-to-pre-likud-primary-smear-campaign-against-ex-bar-chief/000001a2-cbb7-d295-a7ef-dfff68730000",
-     "time": "2026-12-31T13:51:22Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-cbba-dc56-a5ef-dfbb03120000/1b/0b/57f9f8aa4cdf85d875b562361e40/whatsapp-image-2026-12-30-at-21-51-46.jpeg?width=108&height=81"
+     "link": "https://www.haaretz.com/us-news/2026-12-31/ty-article/israels-cabinet-meets-as-iran-vows-unlimited-response-to-any-strike/000001a2-cd52-d295-a7ef-dfdba2b60000",
+     "time": "2026-12-31T19:58:43Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-cdab-d304-a5e7-fdef633d0000/4f/99/35c187a1494b992a06fae0cf7eda/467469.jpg?width=108&height=81"
     }
    ]
   },
@@ -68,18 +33,25 @@
    "name": "US Politics",
    "items": [
     {
-     "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
+     "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
      "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-     "time": "2026-12-31T15:15:54Z",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-dc-planning-01-lfpz/31xp-dc-planning-01-lfpz-mediumSquareAt3X.jpg"
+     "link": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html",
+     "time": "2026-12-31T20:33:34Z",
+     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31thedocket-nl-top-qgph/31thedocket-nl-top-qgph-mediumSquareAt3X.jpg"
     },
     {
-     "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
-     "source": "Politico",
-     "link": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
-     "time": "2026-12-31T14:00:09Z",
-     "image": "https://static.politico.com/e7/a3/881323df4084ab8e62b9906217d4/tpp-issues-dealbreakers.png"
+     "title": "In a Washington Suburb, an End to a War Over Décor",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
+     "time": "2026-12-31T20:21:55Z",
+     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/dc-frank-update-2-vhcm/dc-frank-update-2-vhcm-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
+     "time": "2026-12-31T21:40:59Z",
+     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-90miles/30xp-90miles-mediumSquareAt3X.jpg"
     }
    ]
   },
@@ -88,60 +60,18 @@
    "name": "UK",
    "items": [
     {
-     "title": "Family pay tribute to 'fearless' mother found dead in Dulwich home",
+     "title": "Child killer Mary Bell has died",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T15:34:11Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T21:33:51Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5176/live/cf7977f0-0555-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-     "title": "Millions of UK households face ‘intolerable’ rise in energy bills",
+     "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-     "time": "2026-12-31T15:06:16Z",
-     "image": "https://i.guim.co.uk/img/media/47354e3dd1e94f3768a788d2170d68d8adaf78ed/555_3276_6577_5265/master/6577.jpg?width=700&quality=85&auto=format&fit=max&s=c6251213b38a30bbb9c21e44082eab60"
-    },
-    {
-     "title": "Father 'shocked' as childminder who left more than 20 children alone eligible for early release",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/ckdddergn52do?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T14:07:42Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea7a/live/a9071b50-0504-11f2-b979-8da7a3a83feb.jpg"
-    },
-    {
-     "title": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family",
-     "time": "2026-12-31T15:02:37Z",
-     "image": "https://i.guim.co.uk/img/media/1514c56ca8f4851525f6f18e73228fd0250a9162/0_227_952_761/master/952.jpg?width=700&quality=85&auto=format&fit=max&s=a54a03810af4a45f395f54ee62c437b7"
-    },
-    {
-     "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T14:57:33Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg"
-    },
-    {
-     "title": "Teenage driver dies after car collides with bus in Dudley",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/31/boy-teenager-dies-after-crashing-renault-clio-car-bus-dudley",
-     "time": "2026-12-31T14:36:56Z",
-     "image": "https://i.guim.co.uk/img/media/7bc12d291b540ee6381abbec4653550c272653ee/266_0_2658_2126/master/2658.jpg?width=700&quality=85&auto=format&fit=max&s=218236b75d83089bf19859f8e6b68f20"
-    },
-    {
-     "title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cqkgg8exx9p4o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T14:53:37Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd95/live/d368ff60-0399-11f2-961e-b970dd85c568.jpg"
-    },
-    {
-     "title": "Reform UK challenged over BBC paywall plans",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
-     "time": "2026-12-31T13:49:49Z",
-     "image": "https://i.guim.co.uk/img/media/35ad656208256e83d1fab79ed4575184173aa5b4/516_0_5160_4128/master/5160.jpg?width=700&quality=85&auto=format&fit=max&s=ba8a1c62aeabb619c828fe7460460e1d"
+     "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+     "time": "2026-12-31T21:27:09Z",
+     "image": "https://i.guim.co.uk/img/media/2b654ad872620eb284bd68c699ce84f0e076bb36/0_22_2921_2336/master/2921.jpg?width=700&quality=85&auto=format&fit=max&s=8e04d7bfd814999f00f0014c738eee9d"
     }
    ]
   },
@@ -150,39 +80,32 @@
    "name": "Football",
    "items": [
     {
-     "title": "Farke signs new Leeds deal until 2029",
+     "title": "Everton to open talks with Espanyol striker Fernandez",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T13:59:50Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg"
+     "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T20:03:49Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-     "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+     "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-     "time": "2026-12-31T13:38:59Z",
-     "image": "https://i.guim.co.uk/img/media/5432b2b66b3e98dcb39779c0e7eb08cde562b937/0_0_4975_3980/master/4975.jpg?width=700&quality=85&auto=format&fit=max&s=330a2a0296deee6ead6f92b66c1aacce"
+     "link": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+     "time": "2026-12-31T21:00:19Z",
+     "image": "https://i.guim.co.uk/img/media/723800460ce8599b18fa2e1f7b857ad00ea3e53f/532_128_3046_2437/master/3046.jpg?width=700&quality=85&auto=format&fit=max&s=c6482132da8a616a7d657d828e362058"
     },
     {
-     "title": "EFL preview: New year, new beginnings?",
+     "title": "Black football pioneer Stacey dies aged 82",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T15:05:56Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56d3/live/5e0680c0-0525-11f2-83aa-1be806eb3ef7.png"
+     "link": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T19:48:17Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg"
     },
     {
-     "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
-     "time": "2026-12-31T14:06:04Z",
-     "image": "https://i.guim.co.uk/img/media/bb8459d6af35375bcdc325805572852835220ff9/278_0_1344_1075/master/1344.jpg?width=700&quality=85&auto=format&fit=max&s=0ea749de8bb752bbfcfd1be0ba584a6c"
-    },
-    {
-     "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+     "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T15:32:45Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"
+     "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T20:39:11Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png"
     }
    ]
   },
@@ -191,18 +114,18 @@
    "name": "Newcastle United",
    "items": [
     {
+     "title": "Newcastle United dare not pass up transfer chance after shooting themselves in the foot",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-dare-not-pass-35121361",
+     "time": "2026-12-31T18:00:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35122188.ece/ALTERNATES/s615/0_Newcastle-United-v-Nottingham-Forest-FC-Premier-League-202627.jpg"
+    },
+    {
      "title": "Newcastle 'tactically outwitted' by Forest, says fan",
      "source": "BBC Sport",
      "link": "https://www.bbc.co.uk/sport/football/videos/c6vgg91e52neo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-31T14:37:47Z",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25bb/live/5ffac4c0-0527-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-     "title": "The top 10 Newcastle United long reads of 2026",
-     "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-best-long-reads-35092380",
-     "time": "2026-12-31T14:00:00Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35092493.ece/ALTERNATES/s615/0_premium-canvas-1797954246916.png"
     },
     {
      "title": "Newcastle latest: Jaissle sees ‘no difference between home and away form",
