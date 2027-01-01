@@ -1,30 +1,37 @@
 {
- "updated": "2026-12-31T21:46:16Z",
+ "updated": "2027-01-01T02:33:47Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Trump says Israeli intelligence warned of possible Cuban drone attack on Mar-a-Lago",
+     "title": "Daily Cartoon, January 1, 2027",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/us-news/2026-12-31/ty-article/trump-says-israel-warned-cuba-could-target-his-mar-a-lago-estate/000001a2-cdbf-dc56-a5ef-dfbf31950000",
-     "time": "2026-12-31T21:07:55Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-c241-da8c-a9e3-daffbaef0000/f5/5c/5b2790f24884a9ed5f0879d7ea26/605148.jpg?width=108&height=81"
+     "link": "https://www.haaretz.com/opinion/daily-cartoon/2027-01-01/ty-article-opinion/daily-cartoon-january-1-2027/000001a2-ceaf-de77-a7e7-febf77030000",
+     "time": "2027-01-01T00:40:28Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-ceb0-d304-a5e7-fff72ca40001/b0/d3/589643f44d66b207305cc816036b/cartoon.jpg?width=108&height=81"
     },
     {
-     "title": "Israeli deputy FM: Mistake to assume military strikes will make Iran surrender",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/israeli-deputy-fm-mistake-to-assume-military-strikes-will-make-iran-surrender/000001a2-cdca-d607-a7ff-ffdf9d1d0000",
-     "time": "2026-12-31T20:33:13Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-cdcc-de77-a7e7-fffd785f0000/60/e6/597a3ca94914b1d5a2a0d92aee43/117397.jpg?width=108&height=81"
+     "title": "Israel's population reaches 10.37 million in 2026 as growth accelerates despite ongoing emigration",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/article-920021",
+     "time": "2027-01-01T01:19:16Z",
+     "image": null
     },
     {
-     "title": "Israel's security cabinet convenes as Iran vows 'unlimited' response to any attack",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/us-news/2026-12-31/ty-article/israels-cabinet-meets-as-iran-vows-unlimited-response-to-any-strike/000001a2-cd52-d295-a7ef-dfdba2b60000",
-     "time": "2026-12-31T19:58:43Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-cdab-d304-a5e7-fdef633d0000/4f/99/35c187a1494b992a06fae0cf7eda/467469.jpg?width=108&height=81"
+     "title": "One person murdered every 33 hours in Israel in 2026 as annual toll falls to 268, police data shows",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-920009",
+     "time": "2027-01-01T00:46:04Z",
+     "image": null
+    },
+    {
+     "title": "Mansour Abbas: Hamas 'absolutely' a terrorist group, Israel a Jewish, democratic state - report",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920019",
+     "time": "2027-01-01T00:36:15Z",
+     "image": null
     }
    ]
   },
@@ -33,25 +40,25 @@
    "name": "US Politics",
    "items": [
     {
-     "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
+     "title": "Ethics Review Faults Nancy Mace Over Charges for Housing Expenses",
      "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html",
-     "time": "2026-12-31T20:33:34Z",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31thedocket-nl-top-qgph/31thedocket-nl-top-qgph-mediumSquareAt3X.jpg"
+     "link": "https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
+     "time": "2027-01-01T02:28:27Z",
+     "image": "https://static01.nyt.com/images/2026/03/25/multimedia/31xp-mace/31xp-mace-mediumSquareAt3X.jpg"
     },
     {
-     "title": "In a Washington Suburb, an End to a War Over Décor",
+     "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
      "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
-     "time": "2026-12-31T20:21:55Z",
-     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/dc-frank-update-2-vhcm/dc-frank-update-2-vhcm-mediumSquareAt3X.jpg"
+     "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+     "time": "2027-01-01T02:10:06Z",
+     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31pol-gop-iran-qkvg/31pol-gop-iran-qkvg-mediumSquareAt3X.jpg"
     },
     {
-     "title": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
+     "title": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
      "source": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
-     "time": "2026-12-31T21:40:59Z",
-     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-90miles/30xp-90miles-mediumSquareAt3X.jpg"
+     "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+     "time": "2027-01-01T02:27:32Z",
+     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg"
     }
    ]
   },
@@ -60,54 +67,46 @@
    "name": "UK",
    "items": [
     {
-     "title": "Child killer Mary Bell has died",
+     "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T21:33:51Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5176/live/cf7977f0-0555-11f2-83aa-1be806eb3ef7.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T02:07:11Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9509/live/bf008420-053e-11f2-857b-116d6e26972c.jpg"
     },
     {
-     "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
-     "time": "2026-12-31T21:27:09Z",
-     "image": "https://i.guim.co.uk/img/media/2b654ad872620eb284bd68c699ce84f0e076bb36/0_22_2921_2336/master/2921.jpg?width=700&quality=85&auto=format&fit=max&s=8e04d7bfd814999f00f0014c738eee9d"
+     "title": "Born in 2009? You'll never be able to buy tobacco in the UK",
+     "source": "Sky News",
+     "link": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967",
+     "time": "2027-01-01T02:01:00Z",
+     "image": "https://e3.365dm.com/23/07/1920x1080/skynews-smoking-cigarette_6219189.jpg?20240101112744"
+    },
+    {
+     "title": "Four things to consider as energy prices soar",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T01:34:37Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg"
+    },
+    {
+     "title": "Will I get the £100 energy payment and when will I receive it?",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T01:36:19Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c06e/live/66b0c920-d2ed-11f1-8d86-83eebc838351.jpg"
+    },
+    {
+     "title": "Why your hangover might feel especially bad - and food swaps to try today",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T01:43:13Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6047/live/4a9a2dd0-051f-11f2-857b-116d6e26972c.jpg"
     }
    ]
   },
   {
    "id": "football",
    "name": "Football",
-   "items": [
-    {
-     "title": "Everton to open talks with Espanyol striker Fernandez",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T20:03:49Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-     "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
-     "time": "2026-12-31T21:00:19Z",
-     "image": "https://i.guim.co.uk/img/media/723800460ce8599b18fa2e1f7b857ad00ea3e53f/532_128_3046_2437/master/3046.jpg?width=700&quality=85&auto=format&fit=max&s=c6482132da8a616a7d657d828e362058"
-    },
-    {
-     "title": "Black football pioneer Stacey dies aged 82",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T19:48:17Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg"
-    },
-    {
-     "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T20:39:11Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png"
-    }
-   ]
+   "items": []
   },
   {
    "id": "nufc",
