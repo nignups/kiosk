@@ -1,36 +1,50 @@
 {
- "updated": "2027-01-01T10:07:49Z",
+ "updated": "2027-01-01T18:26:34Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Jerusalem grants tax breaks to right-wing groups while rejecting leftist NGOs",
+     "title": "Israeli defense official: Decision on war with Iran rests entirely with Trump",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/2027-01-01/ty-article/.premium/jerusalem-grants-tax-breaks-to-right-wing-groups-while-rejecting-leftist-ngos/000001a2-cc32-d295-a7ef-defb603e0000",
-     "time": "2027-01-01T09:07:30Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-cc3d-de77-a7e7-febd7e0d0000/62/09/a03be124497e99c6d3dcf7d1024f/296083.jpg?width=108&height=81"
+     "link": "https://www.haaretz.com/middle-east-news/iran/2027-01-01/ty-article/u-k-says-it-evacuated-diplomatic-staff-from-iran-over-security-situation/000001a2-d246-dc56-a5ef-d777c5540000",
+     "time": "2027-01-01T17:23:03Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-d24c-dc56-a5ef-d77d4fea0000/93/1c/f4e09d5c42fba8386d6a323feb0e/413866.jpg?width=108&height=81"
     },
     {
-     "title": "A year of paradoxes: Four lessons from 2026 that will shape Israel in 2027",
+     "title": "Eisenkot, Trump held New Year’s Eve call to discuss potential strikes on Iran",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919994",
-     "time": "2027-01-01T10:03:57Z",
+     "link": "https://www.jpost.com/israel-news/article-920059",
+     "time": "2027-01-01T17:42:22Z",
      "image": null
     },
     {
-     "title": "UAE official says military escalation has failed to resolve the Iran crisis",
+     "title": "Education, transportation, taxation: finance minister unveils major financial reforms",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/middle-east-news/2027-01-01/ty-article/.premium/uae-adviser-says-escalation-has-failed-to-resolve-iran-crisis/000001a2-d051-dc56-a5ef-d77133690000",
-     "time": "2027-01-01T08:43:23Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-d05a-d295-a7ef-dedbcba30000/26/6a/2e79aaf24664aea9c75ea69ec3ad/470502-2.jpg?width=108&height=81"
+     "link": "https://www.haaretz.com/israel-news/business/economy-finance/2027-01-01/ty-article/.premium/education-transportation-taxation-coalition-unveils-major-financial-reforms/000001a2-d10b-d607-a7ff-fb1fccc90000",
+     "time": "2027-01-01T17:00:12Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-d126-de77-a7e7-f3b7c3db0000/5a/b6/6b61b0f44a3b976404affcf2d3b7/559798.jpg?width=108&height=81"
     },
     {
-     "title": "Barnea: More hostages could have returned alive, Netanyahu ordered Qatar funds to continue",
+     "title": "IDF kills five Hamas, PIJ terrorists in first strikes on Gaza of 2027",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-920025",
-     "time": "2027-01-01T09:32:29Z",
+     "link": "https://www.jpost.com/israel-news/defense-news/article-920058",
+     "time": "2027-01-01T17:36:45Z",
+     "image": null
+    },
+    {
+     "title": "Teachers Union Sec.-Gen. calls draft of Arrangements Law 'educational, social disaster'",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920055",
+     "time": "2027-01-01T17:03:46Z",
+     "image": null
+    },
+    {
+     "title": "Looking beyond tourist tensions, Thailand's ambassador sees untapped potential in Israel ties",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/article-919981",
+     "time": "2027-01-01T16:53:27Z",
      "image": null
     }
    ]
@@ -40,25 +54,18 @@
    "name": "US Politics",
    "items": [
     {
+     "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+     "source": "New York Times",
+     "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+     "time": "2027-01-01T18:18:52Z",
+     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00dc-kc-board-pvbh/00dc-kc-board-pvbh-mediumSquareAt3X.jpg"
+    },
+    {
      "title": "How One Democrat Overcame Attacks on Transgender Issues",
      "source": "New York Times",
      "link": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
-     "time": "2027-01-01T10:00:54Z",
+     "time": "2027-01-01T16:33:26Z",
      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-trans-mcvw/30pol-trans-mcvw-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "The nation’s cartoonists on the week in politics",
-     "source": "Politico",
-     "link": "https://www.politico.com/gallery/2027/01/01/the-nations-cartoonists-on-the-week-in-politics-01231920",
-     "time": "2027-01-01T10:00:00Z",
-     "image": null
-    },
-    {
-     "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
-     "source": "NPR",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
-     "time": "2027-01-01T09:16:06Z",
-     "image": null
     }
    ]
   },
@@ -67,53 +74,39 @@
    "name": "UK",
    "items": [
     {
-     "title": "Energy bills rise for millions as price cap jumps by 26%",
+     "title": "Second teen charged with 17-year-old's murder",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T09:24:42Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg"
+     "link": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T16:35:37Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d54/live/5b64a230-02b3-11f2-8f7a-674c63c71558.jpg"
     },
     {
-     "title": "Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out",
+     "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
-     "time": "2027-01-01T09:00:15Z",
-     "image": "https://i.guim.co.uk/img/media/7db7725f9c1a6c9f138d4759c5ab69fcbcaaf14a/499_0_5018_4016/master/5018.jpg?width=700&quality=85&auto=format&fit=max&s=aa28e3d09dabee0fa8a2a3250a4a2a6d"
+     "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+     "time": "2027-01-01T17:06:05Z",
+     "image": "https://i.guim.co.uk/img/media/12aeea9aeaea41f07d564b437b4cfb8bfdc9ba11/622_0_6195_4959/master/6195.jpg?width=700&quality=85&auto=format&fit=max&s=528ba8dd2d5f15ee960d5e04368bfd53"
     },
     {
-     "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T09:03:55Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9420/live/44911d40-05bf-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-     "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
+     "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
-     "time": "2027-01-01T08:45:36Z",
-     "image": "https://i.guim.co.uk/img/media/084a90b0b31a0a7b7a38dd8a2c6918603bcff5f8/270_0_2834_2268/master/2834.jpg?width=700&quality=85&auto=format&fit=max&s=cc64cef7cc1302a4d3dfea582f4f90ef"
+     "link": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+     "time": "2027-01-01T16:54:55Z",
+     "image": "https://i.guim.co.uk/img/media/b88495d8437b219046b7aea397d8ebf9d8ea6663/185_0_3145_2515/master/3145.jpg?width=700&quality=85&auto=format&fit=max&s=09e545e1f2ed5837cfeca4a93fd96fba"
     },
     {
-     "title": "It's now easier to end a subscription - here's how to do it",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T08:59:50Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cab8/live/33a6f690-fa6f-11f1-840a-f72beed61013.jpg"
+     "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
+     "time": "2027-01-01T16:46:48Z",
+     "image": "https://i.guim.co.uk/img/media/43a7d385471b3407210102d3c5ba870961226164/657_521_3812_3050/master/3812.jpg?width=700&quality=85&auto=format&fit=max&s=b8d282ce53d675c8daf992d0eed4eb76"
     },
     {
-     "title": "Energy bills are soaring - here are four things you can do",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T09:15:44Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg"
-    },
-    {
-     "title": "Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T09:22:34Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a0c/live/89193430-c301-11f1-9955-5d2e13ff2bea.jpg"
+     "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+     "time": "2027-01-01T17:05:16Z",
+     "image": "https://i.guim.co.uk/img/media/21d950599e1e88fc691ba4e1cbe808fed9d28df2/441_0_4677_3742/master/4677.jpg?width=700&quality=85&auto=format&fit=max&s=a6e8515eb408ed4ebc1fabec3cde7e0b"
     }
    ]
   },
@@ -122,32 +115,46 @@
    "name": "Football",
    "items": [
     {
-     "title": "Europe's overperformers - who will last the pace?",
+     "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T09:50:10Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg"
+     "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T17:25:08Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg"
     },
     {
-     "title": "Transfer window opens, full EFL programme, Premier League news and more: football – live",
+     "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-     "time": "2027-01-01T09:40:51Z",
-     "image": "https://i.guim.co.uk/img/media/67be5dcae6a5e4aa4acec0d2a248377b671f175e/682_0_6055_4845/master/6055.jpg?width=700&quality=85&auto=format&fit=max&s=6aff72bb56680273ee8748bf2f94d9eb"
+     "link": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+     "time": "2027-01-01T17:10:35Z",
+     "image": "https://i.guim.co.uk/img/media/c8afd274602218848534d3b6aa9ede1c9fa5fe77/243_0_4008_3205/master/4008.jpg?width=700&quality=85&auto=format&fit=max&s=451205abdeb736b3a45bba944f23d081"
     },
     {
-     "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
+     "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T08:50:27Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e6/live/6099e5c0-0539-11f2-b462-6bbda1ac84cb.png"
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T16:52:59Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg"
     },
     {
-     "title": "The key player who never gets Wrexham headlines",
-     "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T08:25:39Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13a5/live/9f3d9d40-0529-11f2-99bc-6bc8f8b395ce.jpg"
+     "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+     "time": "2027-01-01T16:51:59Z",
+     "image": "https://i.guim.co.uk/img/media/9048d5a5d541de736367a9c328814d86628a6c45/781_281_3817_3053/master/3817.jpg?width=700&quality=85&auto=format&fit=max&s=4fcccc7ee1e69bd00e917bd6c27fff12"
+    },
+    {
+     "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+     "time": "2027-01-01T17:53:33Z",
+     "image": "https://i.guim.co.uk/img/media/757bc3198b4b906abd3ef14b2576ae2cf66e17ac/212_0_4582_3665/master/4582.jpg?width=700&quality=85&auto=format&fit=max&s=df531adf919c3bb5140a6532851dac0a"
+    },
+    {
+     "title": "Premier League team news: predicted lineups for the weekend action",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+     "time": "2027-01-01T17:06:44Z",
+     "image": "https://i.guim.co.uk/img/media/a92913ea7e2f75c6cb47f4f6b33cc1c93cb31f1c/339_248_6315_5051/master/6315.jpg?width=700&quality=85&auto=format&fit=max&s=c10db0b55ee2026e2908a07250bae290"
     }
    ]
   },
@@ -156,11 +163,11 @@
    "name": "Newcastle United",
    "items": [
     {
-     "title": "Matthias Jaissle opens up on Newcastle blueprint for 2027 as he begins phase two of revolution",
+     "title": "Roberto Fernandez agent causes Newcastle United stir as Magpies block January exit",
      "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/matthias-jaissle-opens-up-newcastle-35124948",
-     "time": "2027-01-01T09:38:16Z",
-     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35048692.ece/ALTERNATES/s615/0_GettyImages-2309525254.jpg"
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/roberto-fernandez-agent-causes-newcastle-35125814",
+     "time": "2027-01-01T17:00:00Z",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35112484.ece/ALTERNATES/s615/0_GettyImages-2298647780.jpg"
     },
     {
      "title": "Newcastle 'tactically outwitted' by Forest, says fan",
@@ -170,7 +177,7 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25bb/live/5ffac4c0-0527-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-     "title": "Newcastle latest: Jaissle sees ‘no difference between home and away form",
+     "title": "Newcastle latest: Jaissle admits Burn suspension a 'big loss'",
      "source": "Sky Sports",
      "link": "https://www.skysports.com/football/live-blog/11678/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
      "time": "2026-12-31T13:02:00Z",
