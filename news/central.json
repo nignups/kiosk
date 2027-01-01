@@ -1,51 +1,58 @@
 {
- "updated": "2027-01-01T18:26:34Z",
+ "updated": "2027-01-01T23:59:05Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "Israeli defense official: Decision on war with Iran rests entirely with Trump",
+     "title": "Israel, U.S. launch strikes on Iran; IDF orders Israelis to stay near shelters",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/middle-east-news/iran/2027-01-01/ty-article/u-k-says-it-evacuated-diplomatic-staff-from-iran-over-security-situation/000001a2-d246-dc56-a5ef-d777c5540000",
-     "time": "2027-01-01T17:23:03Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-d24c-dc56-a5ef-d77d4fea0000/93/1c/f4e09d5c42fba8386d6a323feb0e/413866.jpg?width=108&height=81"
+     "link": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article-live/israel-on-alert-for-possible-iran-strike-explosions-reported-in-iran/000001a2-d324-d607-a7ff-fb3d311a0000",
+     "time": "2027-01-01T22:24:06Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-d383-d295-a7ef-dfcb94650001/8d/b3/421edcac46f991a0e809a48287cf/whatsapp-image-2027-01-02-at-00-18-52.webp?width=108&height=81"
     },
     {
-     "title": "Eisenkot, Trump held New Year’s Eve call to discuss potential strikes on Iran",
+     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T22:20:53Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+    },
+    {
+     "title": "Israel closes airspace, suspends flights as sirens sound nationwide amid Iran strikes",
      "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-920059",
-     "time": "2027-01-01T17:42:22Z",
+     "link": "https://www.jpost.com/israel-news/article-920068",
+     "time": "2027-01-01T23:19:02Z",
      "image": null
     },
     {
-     "title": "Education, transportation, taxation: finance minister unveils major financial reforms",
-     "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/business/economy-finance/2027-01-01/ty-article/.premium/education-transportation-taxation-coalition-unveils-major-financial-reforms/000001a2-d10b-d607-a7ff-fb1fccc90000",
-     "time": "2027-01-01T17:00:12Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-d126-de77-a7e7-f3b7c3db0000/5a/b6/6b61b0f44a3b976404affcf2d3b7/559798.jpg?width=108&height=81"
+     "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "time": "2027-01-01T23:56:39Z",
+     "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=154e2bd8aa2b326a7f8c951ae174cada"
     },
     {
-     "title": "IDF kills five Hamas, PIJ terrorists in first strikes on Gaza of 2027",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/defense-news/article-920058",
-     "time": "2027-01-01T17:36:45Z",
-     "image": null
+     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T23:42:46Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-     "title": "Teachers Union Sec.-Gen. calls draft of Arrangements Law 'educational, social disaster'",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920055",
-     "time": "2027-01-01T17:03:46Z",
-     "image": null
+     "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+     "time": "2027-01-01T23:53:12Z",
+     "image": "https://i.guim.co.uk/img/media/b6a2802aae92c4fa1a50530a23c7cdd26ff016a1/477_0_4773_3819/master/4773.jpg?width=700&quality=85&auto=format&fit=max&s=a90a5d86478c9d2ea40823ade75e07f9"
     },
     {
-     "title": "Looking beyond tourist tensions, Thailand's ambassador sees untapped potential in Israel ties",
-     "source": "Jerusalem Post",
-     "link": "https://www.jpost.com/israel-news/article-919981",
-     "time": "2027-01-01T16:53:27Z",
-     "image": null
+     "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+     "time": "2027-01-01T22:48:52Z",
+     "image": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=5746e4cf6ee089894a1a7879c759b6fc"
     }
    ]
   },
@@ -54,18 +61,18 @@
    "name": "US Politics",
    "items": [
     {
-     "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+     "title": "Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind",
      "source": "New York Times",
-     "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
-     "time": "2027-01-01T18:18:52Z",
-     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00dc-kc-board-pvbh/00dc-kc-board-pvbh-mediumSquareAt3X.jpg"
+     "link": "https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html",
+     "time": "2027-01-01T23:04:55Z",
+     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-gitmo-vmjt/01dc-gitmo-vmjt-mediumSquareAt3X.jpg"
     },
     {
-     "title": "How One Democrat Overcame Attacks on Transgender Issues",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
-     "time": "2027-01-01T16:33:26Z",
-     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-trans-mcvw/30pol-trans-mcvw-mediumSquareAt3X.jpg"
+     "title": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+     "source": "NPR",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
+     "time": "2027-01-01T22:42:56Z",
+     "image": null
     }
    ]
   },
@@ -74,39 +81,11 @@
    "name": "UK",
    "items": [
     {
-     "title": "Second teen charged with 17-year-old's murder",
+     "title": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T16:35:37Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d54/live/5b64a230-02b3-11f2-8f7a-674c63c71558.jpg"
-    },
-    {
-     "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
-     "time": "2027-01-01T17:06:05Z",
-     "image": "https://i.guim.co.uk/img/media/12aeea9aeaea41f07d564b437b4cfb8bfdc9ba11/622_0_6195_4959/master/6195.jpg?width=700&quality=85&auto=format&fit=max&s=528ba8dd2d5f15ee960d5e04368bfd53"
-    },
-    {
-     "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
-     "time": "2027-01-01T16:54:55Z",
-     "image": "https://i.guim.co.uk/img/media/b88495d8437b219046b7aea397d8ebf9d8ea6663/185_0_3145_2515/master/3145.jpg?width=700&quality=85&auto=format&fit=max&s=09e545e1f2ed5837cfeca4a93fd96fba"
-    },
-    {
-     "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
-     "time": "2027-01-01T16:46:48Z",
-     "image": "https://i.guim.co.uk/img/media/43a7d385471b3407210102d3c5ba870961226164/657_521_3812_3050/master/3812.jpg?width=700&quality=85&auto=format&fit=max&s=b8d282ce53d675c8daf992d0eed4eb76"
-    },
-    {
-     "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
-     "time": "2027-01-01T17:05:16Z",
-     "image": "https://i.guim.co.uk/img/media/21d950599e1e88fc691ba4e1cbe808fed9d28df2/441_0_4677_3742/master/4677.jpg?width=700&quality=85&auto=format&fit=max&s=a6e8515eb408ed4ebc1fabec3cde7e0b"
+     "link": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T23:21:41Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f86/live/4dbe5f40-0632-11f2-8d28-5bc5d2f98eb5.jpg"
     }
    ]
   },
@@ -115,46 +94,60 @@
    "name": "Football",
    "items": [
     {
-     "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+     "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T17:25:08Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg"
+     "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T23:51:39Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg"
     },
     {
-     "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+     "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
-     "time": "2027-01-01T17:10:35Z",
-     "image": "https://i.guim.co.uk/img/media/c8afd274602218848534d3b6aa9ede1c9fa5fe77/243_0_4008_3205/master/4008.jpg?width=700&quality=85&auto=format&fit=max&s=451205abdeb736b3a45bba944f23d081"
+     "link": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+     "time": "2027-01-01T23:20:45Z",
+     "image": "https://i.guim.co.uk/img/media/16fd7bd8ea71041ef883e6cafc6555fd02501d72/381_0_3232_2586/master/3232.jpg?width=700&quality=85&auto=format&fit=max&s=fca4d68f2c1550a5764866bd6337ac46"
     },
     {
-     "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+     "title": "My family received death threats - Calvert-Lewin",
      "source": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T16:52:59Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg"
+     "link": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T23:00:55Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg"
     },
     {
-     "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+     "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
-     "time": "2027-01-01T16:51:59Z",
-     "image": "https://i.guim.co.uk/img/media/9048d5a5d541de736367a9c328814d86628a6c45/781_281_3817_3053/master/3817.jpg?width=700&quality=85&auto=format&fit=max&s=4fcccc7ee1e69bd00e917bd6c27fff12"
+     "link": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+     "time": "2027-01-01T22:30:46Z",
+     "image": "https://i.guim.co.uk/img/media/9446096e9212b2e4be0d5cef8f5cb7f47ad6b406/1025_86_4265_3412/master/4265.jpg?width=700&quality=85&auto=format&fit=max&s=e2fac739f7fafc60109283f7986d19f1"
     },
     {
-     "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
-     "time": "2027-01-01T17:53:33Z",
-     "image": "https://i.guim.co.uk/img/media/757bc3198b4b906abd3ef14b2576ae2cf66e17ac/212_0_4582_3665/master/4582.jpg?width=700&quality=85&auto=format&fit=max&s=df531adf919c3bb5140a6532851dac0a"
+     "title": "Leeds beat struggling Everton to jump into top four",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T22:39:12Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-     "title": "Premier League team news: predicted lineups for the weekend action",
-     "source": "Guardian",
-     "link": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action",
-     "time": "2027-01-01T17:06:44Z",
-     "image": "https://i.guim.co.uk/img/media/a92913ea7e2f75c6cb47f4f6b33cc1c93cb31f1c/339_248_6315_5051/master/6315.jpg?width=700&quality=85&auto=format&fit=max&s=c10db0b55ee2026e2908a07250bae290"
+     "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T23:17:56Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg"
+    },
+    {
+     "title": "Everton have been in more difficult positions before - Moyes",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T22:55:23Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4841/live/3f9ef790-0636-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+     "title": "I'm happy to have Calvert-Lewin - Farke",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T22:46:49Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg"
     }
    ]
   },
