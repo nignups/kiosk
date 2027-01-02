@@ -1,37 +1,65 @@
 {
- "updated": "2027-01-02T05:38:57Z",
+ "updated": "2027-01-02T13:22:11Z",
  "sections": [
   {
    "id": "israel",
    "name": "Israel & Middle East",
    "items": [
     {
-     "title": "In the Holy Land, crusaders turned sugar into an industry. The world would never be the same",
+     "title": "Hezbollah condemns strikes on Iran but does not say if it will join renewed war",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/israel-news/culture/2027-01-02/ty-article-magazine/.highlight/crusaders-turned-sugar-into-an-industry-the-world-would-never-the-same/000001a2-c1a3-df37-aff6-dbb3af530000",
-     "time": "2027-01-02T04:57:31Z",
-     "image": "https://img.haarets.co.il/bs/000001a2-c1d6-d02c-affb-efd6c76a0000/6e/ea/d051cd29498a913f7df28385025b/54353453.jpg?width=108&height=81"
+     "link": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article/hezbollah-condemns-strikes-on-iran-but-does-not-say-if-it-will-join-renewed-war/000001a2-d667-de77-a7e7-f6f76fae0000",
+     "time": "2027-01-02T12:42:00Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-d1c4-d295-a7ef-dfcd9c010000/4d/e9/323ee21845c6ad5f68d550064fb5/595171.jpg?width=108&height=81"
     },
     {
-     "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-02T12:31:31Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
+    },
+    {
+     "title": "Shin Bet warns of intensified Iranian efforts to recruit Israeli spies amid renewed strikes",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/defense-news/article-920111",
+     "time": "2027-01-02T13:05:12Z",
+     "image": null
+    },
+    {
+     "title": "Fate of Iran’s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks – live",
      "source": "Guardian",
      "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-     "time": "2027-01-02T05:35:38Z",
-     "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=154e2bd8aa2b326a7f8c951ae174cada"
+     "time": "2027-01-02T13:16:00Z",
+     "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=700&quality=85&auto=format&fit=max&s=c5ed23fa1edf1b18a8d3e44639dd3a03"
     },
     {
-     "title": "Being cynical is ruining your life. But there is a way out",
+     "title": "This is Trump's Iran war – and Israel faces a tougher fight than ever before",
      "source": "Haaretz",
-     "link": "https://www.haaretz.com/science-and-health/2027-01-02/ty-article-magazine/being-cynical-is-ruining-your-life-but-there-is-a-way-out/000001a2-c0cd-d347-a7a3-c5cd76fb0000",
-     "time": "2027-01-02T04:47:58Z",
-     "image": "https://gif.haarets.co.il/bs/000001a2-c0ce-da8c-a9e3-dafe747e0000/0c/a7/bf020b524725885ef693c8139d4c/cynical-promotion.gif?width=108&height=81"
+     "link": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article/.premium/this-is-trumps-iran-war-and-israel-faces-a-tougher-fight-than-ever-before/000001a2-d628-de76-abbb-f66bc0650000",
+     "time": "2027-01-02T12:39:32Z",
+     "image": "https://img.haarets.co.il/bs/000001a2-b640-da70-a9bf-f7dcd7910000/6c/f7/101c83524f34922c8e9508404b37/574417-3.jpg?width=108&height=81"
     },
     {
-     "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-02T12:43:59Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+     "title": "Hagari: No immediate chemical threat from Iran, schools to close nationwide Sunday",
+     "source": "Jerusalem Post",
+     "link": "https://www.jpost.com/israel-news/defense-news/article-920112",
+     "time": "2027-01-02T13:03:07Z",
+     "image": null
+    },
+    {
+     "title": "White House intelligence release offers little to back Trump justification for Iran attack",
      "source": "Guardian",
-     "link": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
-     "time": "2027-01-02T03:52:06Z",
-     "image": "https://i.guim.co.uk/img/media/e34d24719437665f3190d0a9c2e77dda6aec3ec2/1033_214_3038_2432/master/3038.jpg?width=700&quality=85&auto=format&fit=max&s=ca676bef63948843444673aa27dfa01d"
+     "link": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
+     "time": "2027-01-02T13:15:23Z",
+     "image": "https://i.guim.co.uk/img/media/4efa1e4452519c2329b5809e4733ff3b6336402d/126_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=a6bf3a6c8b47c7ff4dae32931c6e5e5d"
     }
    ]
   },
@@ -40,11 +68,32 @@
    "name": "US Politics",
    "items": [
     {
-     "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
-     "source": "New York Times",
-     "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
-     "time": "2027-01-02T05:03:33Z",
-     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-prexy-gqmp/01dc-prexy-gqmp-mediumSquareAt3X.jpg"
+     "title": "‘A cancer’: The Groyper movement can no longer be ignored, Republicans say",
+     "source": "Politico",
+     "link": "https://www.politico.com/news/2027/01/02/groypers-fuentes-gop-young-men-2028-01231672",
+     "time": "2027-01-02T12:00:00Z",
+     "image": "https://static.politico.com/2a/27/0dbf42574f08812507d36532974e/https-delivery-gettyimages.com/downloads/2252641851"
+    },
+    {
+     "title": "Trump to hold news conference on renewed attacks on Iran",
+     "source": "NPR",
+     "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+     "time": "2027-01-02T13:06:16Z",
+     "image": null
+    },
+    {
+     "title": "NPR special coverage: Trump holds press conference on renewed Iran strikes",
+     "source": "NPR",
+     "link": "https://www.npr.org/2027/01/02/nx-s1-6099705/npr-special-coverage-trump-holds-press-conference-on-renewed-iran-strikes",
+     "time": "2027-01-02T12:40:42Z",
+     "image": null
+    },
+    {
+     "title": "Week in Politics: Democratic-led Congress; Iran strikes; Trump tariffs; high costs",
+     "source": "NPR",
+     "link": "https://www.npr.org/2027/01/02/nx-s1-6095303/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs",
+     "time": "2027-01-02T12:40:27Z",
+     "image": null
     }
    ]
   },
@@ -53,29 +102,107 @@
    "name": "UK",
    "items": [
     {
-     "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+     "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+     "time": "2027-01-02T13:00:48Z",
+     "image": "https://i.guim.co.uk/img/media/1de633a37f63706bfa1bf28ef313ee24ceddf3a2/279_0_4874_3900/master/4874.jpg?width=700&quality=85&auto=format&fit=max&s=740520b2fdfba44a63f3a46e7e302180"
+    },
+    {
+     "title": "New snow and ice warnings issued as cold weather continues to grip UK",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-02T05:27:29Z",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df0e/live/74773660-0665-11f2-857b-116d6e26972c.jpg"
+     "link": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-02T12:55:59Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75d7/live/1f1166e0-0693-11f2-8018-9be350f8c68e.jpg"
+    },
+    {
+     "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+     "time": "2027-01-02T12:46:06Z",
+     "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=623c67f614e21b86621652396f8b86b9"
+    },
+    {
+     "title": "Arrests after 52 dogs stolen from research site",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-02T13:04:37Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c53c/live/ba1a3d10-06ac-11f2-990c-bfd8ecac6246.jpg"
+    },
+    {
+     "title": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+     "time": "2027-01-02T12:00:48Z",
+     "image": "https://i.guim.co.uk/img/media/5830ad6b300a7da9139dfdf470a229a960ad1193/500_0_3760_3008/master/3760.jpg?width=700&quality=85&auto=format&fit=max&s=9004a93558271e14c5d7dec2a62ad55a"
+    },
+    {
+     "title": "Ex-Liverpool manager Rafael Benitez appointed Ipswich boss",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-02T12:48:39Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg"
     }
    ]
   },
   {
    "id": "football",
    "name": "Football",
-   "items": []
+   "items": [
+    {
+     "title": "Brighton v Manchester United: Premier League – live",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+     "time": "2027-01-02T13:04:02Z",
+     "image": "https://i.guim.co.uk/img/media/70b52aacf7c379e00ef5577dcf8b5e1d7867bf6b/232_0_2310_1849/master/2310.jpg?width=700&quality=85&auto=format&fit=max&s=eef741dc3ae24269523ba13730740c34"
+    },
+    {
+     "title": "Fleetwood fired Neal for 'discriminatory behaviour'",
+     "source": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-02T12:29:50Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33c/live/c3613e80-06a4-11f2-b95c-3b742ce37f43.jpg"
+    },
+    {
+     "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
+     "source": "Guardian",
+     "link": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+     "time": "2027-01-02T13:03:28Z",
+     "image": "https://i.guim.co.uk/img/media/c176b7c4fb49fb673d3de1ad659f1a4dca8d0060/14_84_3032_2424/master/3032.jpg?width=700&quality=85&auto=format&fit=max&s=fe54695f780442db0cf1f5163cf671f6"
+    }
+   ]
   },
   {
    "id": "nufc",
    "name": "Newcastle United",
    "items": [
     {
-     "title": "Roberto Fernandez agent causes Newcastle United stir as Magpies block January exit",
+     "title": "Xabi Alonso knows Newcastle United strength in Chelsea warning - 'Quite clear'",
      "source": "Chronicle",
-     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/roberto-fernandez-agent-causes-newcastle-35125814",
-     "time": "2027-01-01T17:00:00Z",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35112484.ece/ALTERNATES/s615/0_GettyImages-2298647780.jpg"
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/xabi-alonso-knows-newcastle-united-35128156",
+     "time": "2027-01-02T13:00:00Z",
+     "image": "https://i2-prod.football.london/incoming/article35126639.ece/ALTERNATES/s615/0_GettyImages-2312306165.jpg"
+    },
+    {
+     "title": "Newcastle United make first January transfer move as decision made on striker",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/transfer-news/newcastle-united-make-first-january-35128435",
+     "time": "2027-01-02T12:29:11Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35126973.ece/ALTERNATES/s615/0_Millwall-v-Wolverhampton-Wanderers-EFL-Sky-Bet-Championship-Football-The-Den-London-UK-01-Jan.jpg"
+    },
+    {
+     "title": "Newcastle United issue grim five-word update as Tino Livramento suffers Chelsea setback",
+     "source": "Chronicle",
+     "link": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-issue-grim-five-35127986",
+     "time": "2027-01-02T12:00:00Z",
+     "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35032510.ece/ALTERNATES/s615/0_Tino.jpg"
+    },
+    {
+     "title": "Newcastle latest: 'Bamba needs time to adjust,' says Jaissle",
+     "source": "Sky Sports",
+     "link": "https://www.skysports.com/football/live-blog/11678/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+     "time": "2027-01-02T09:29:00Z",
+     "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
     },
     {
      "title": "Newcastle 'tactically outwitted' by Forest, says fan",
@@ -83,13 +210,6 @@
      "link": "https://www.bbc.co.uk/sport/football/videos/c6vgg91e52neo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-31T14:37:47Z",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25bb/live/5ffac4c0-0527-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-     "title": "Newcastle latest: Jaissle admits Burn suspension a 'big loss'",
-     "source": "Sky Sports",
-     "link": "https://www.skysports.com/football/live-blog/11678/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-     "time": "2026-12-31T13:02:00Z",
-     "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
     },
     {
      "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
